@@ -213,15 +213,36 @@ def fetch_holdings_kr(t: str) -> dict:
     return rec
 
 
+def previous_holdings() -> dict[str, dict]:
+    """Holdings from the last published data-etf.json — the fallback when a fetch fails."""
+    p = HERE / "data-etf.json"
+    try:
+        prev = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return {e["ticker"]: {"top": e.get("holdings") or [], "expense": e.get("expense")}
+            for e in prev.get("etfs", []) if e.get("holdings")}
+
+
 def fetch_holdings(tickers: list[str]) -> dict[str, dict]:
-    """Best-effort: a miss leaves [] / None."""
+    """Best-effort. Yahoo intermittently refuses funds_data from CI (2026-11: runs flipped between
+    63/63 and 26/63 ETFs), so a miss or an empty answer keeps the previously published holdings
+    instead of blanking the modal. Holdings change slowly (monthly disclosure), so stale beats empty."""
+    prev = previous_holdings()
     out: dict[str, dict] = {}
+    kept = 0
     for t in tickers:
         try:
-            out[t] = fetch_holdings_kr(t) if is_kr(t) else fetch_holdings_us(t)
+            rec = fetch_holdings_kr(t) if is_kr(t) else fetch_holdings_us(t)
         except Exception as e:  # noqa: BLE001
             print(f"  holdings miss {t}: {e}", file=sys.stderr)
-            out[t] = {"top": [], "expense": None}
+            rec = {"top": [], "expense": None}
+        if not rec["top"] and t in prev:
+            rec = prev[t]
+            kept += 1
+        out[t] = rec
+    if kept:
+        print(f"  holdings: kept previous for {kept} ETFs (fetch failed or empty)", file=sys.stderr)
     return out
 
 
