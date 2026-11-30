@@ -10,18 +10,54 @@ Accuracy notes:
 - Each period anchors on the latest trading day and looks back to the nearest
   trading day on or before the target calendar date (holiday-safe via asof).
 - YTD anchors on the last trading day of the previous calendar year.
+
+KR prices (2026-11-30~): Daum Finance daily rows, refereed by Yahoo — see fetch_kr_daum().
+- Target = KRX official close (regular session, 15:30). Naver's chart (= pykrx
+  adjusted=True, FDR DataReader) is NOT that: it carries the last after-hours/NXT trade
+  (Naver's own 전일대비 is measured from the official close). KRX's data portal now
+  needs a login, so pykrx's KRX path is dead.
+- Why not Yahoo alone: on GitHub's US runners Yahoo serves the KR daily bar ~a day late
+  (11/27 run at 02:20 KST next day: 2 of 1,247 names had the 11/27 bar), and some of
+  its split factors are wrong (080720, 011810 off by 3x–100x).
+- Why not Daum alone: ~0.1% of Daum rows miss the closing auction (close = last
+  continuous trade; the next day's KRX 기준가 and Yahoo both show the real close).
+- Method, per ticker, oldest → newest. base(D) = KRX 기준가 (prevClosingPrice, or
+  close − changePrice). Normally base(D) == close(D−1). When it isn't, either
+    (a) Daum's close(D−1) is wrong → replace it with base(D) (the official close), or
+    (b) a corporate action (split, bonus/rights issue, stock dividend, capital
+        reduction, spin-off relisting) → multiply every earlier bar by base/close(D−1)
+        (= KRX 수정주가; cash dividends never move 기준가, so they stay excluded).
+  Yahoo decides which: with r = Yahoo(D−2)/close(D−2) (Yahoo's own adjustment level),
+  (a) predicts Yahoo(D−1) = r·base(D), (b) predicts Yahoo(D−1) = r·close(D−1); the
+  closer one wins (12 months back: 289 (a) / 112 (b), almost all at distance 0). (a) is
+  only allowed for |base/close − 1| ≤ 3% (a missed auction is never bigger; Yahoo
+  sometimes rewrites just the eve-of-event bar to the new 기준가, which would fool it).
+  No usable Yahoo → ≤ 3% is (a), larger is (b). Halt/relisting rows (prevClosingPrice 0)
+  are adjustments except on the resumption day after one was already applied in the
+  same halt — see krx_adjust().
+  Checked against Naver's adjusted chart (KRX factors) over the whole window for all
+  1,247 names: no name off by > 5% on a 20-day rolling median except 900290 before
+  2024-10 (we and Yahoo adjust a 2024-10-02 event Naver doesn't). Yahoo alone: 86 names.
+- The latest day has no next-day 기준가: if Yahoo already has that bar at the same
+  adjustment level, its close wins; otherwise Daum's stands (fixed on the next run).
+- Volume = regular-session volume (accTradeVolume; the after-hours total only exists
+  from 2026-10-12, so it can't be used consistently), scaled by 1/factor on splits.
+- Any ticker Daum can't serve falls back to Yahoo (per ticker, logged).
 """
 from __future__ import annotations
 
 import argparse
 import json
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import requests
 import yfinance as yf
 
 HERE = Path(__file__).parent
@@ -258,6 +294,244 @@ def download_chunk(tickers: list[str], start: str) -> pd.DataFrame:
     )
 
 
+# ----------------------------------------------------------------------------- KR: Daum (KRX official close)
+DAUM_URL = "https://finance.daum.net/api/quote/A{code}/days"
+DAUM_HEADERS = {
+    "Referer": "https://finance.daum.net/",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/130.0 Safari/537.36",
+}
+DAUM_ROWS = 800        # trading days per request (~3.2y); covers LOOKBACK_DAYS in one call
+DAUM_WORKERS = 8
+KR_CLOSE_FINAL_KST = (15, 40)   # a same-day bar before this time is still partial
+REFEREE_TOL = 0.003             # Yahoo must sit within 0.3% of one hypothesis to decide
+AUCTION_MAX_DEV = 0.03          # no-referee fallback: |base/close−1| ≤ 3% = Daum missed the auction
+KR_SOURCE = ("KRX 공식 종가(정규장 15:30) · 다음 금융 일봉 + 다음날 KRX 기준가·야후로 교차검증 · "
+             "수정주가 = KRX 기준가 방식(분할·무상/유상증자·주식배당·감자·분할재상장 반영, 현금배당 미반영) · 거래량 = 정규장")
+
+_tls = threading.local()
+
+
+def _daum_session() -> requests.Session:
+    s = getattr(_tls, "s", None)
+    if s is None:
+        s = _tls.s = requests.Session()
+        s.headers.update(DAUM_HEADERS)
+    return s
+
+
+def daum_raw_days(code: str, rows: int = DAUM_ROWS) -> pd.DataFrame:
+    """Raw (unadjusted) daily rows for one KRX code, oldest first."""
+    r = _daum_session().get(DAUM_URL.format(code=code), timeout=20,
+                            params={"symbolCode": f"A{code}", "page": 1, "perPage": rows, "pagination": "true"})
+    r.raise_for_status()
+    data = r.json().get("data") or []
+    if not data:
+        return pd.DataFrame()
+    df = pd.DataFrame(data)
+    df.index = pd.DatetimeIndex(pd.to_datetime(df["date"].str[:10]), name="Date")
+    return df.sort_index()[~df.index.duplicated(keep="last")]
+
+
+def krx_adjust(raw: pd.DataFrame, yclose: pd.Series | None = None) -> tuple[pd.DataFrame, list, list]:
+    """Raw Daum rows → official, split-adjusted OHLCV (KRX 수정주가 convention).
+
+    yclose = Yahoo Close for the same ticker (referee; may be None or lag a day).
+    Returns (frame with Open/High/Low/Close/Volume as float64,
+             [(event date, factor)], [(date, daum close, official close)] fixes).
+    """
+    def num(name: str) -> np.ndarray:
+        if name not in raw:
+            return np.full(len(raw), np.nan)
+        return np.array(pd.to_numeric(raw[name], errors="coerce"), dtype=float)   # writable copy
+
+    idx = raw.index
+    n = len(raw)
+    raw_close = num("tradePrice")
+    c = raw_close.copy()
+    op, hi, lo, vol = num("openingPrice"), num("highPrice"), num("lowPrice"), num("accTradeVolume")
+    pcp, chg = num("prevClosingPrice"), num("changePrice")
+    base = np.where(pcp > 0, pcp, raw_close - chg)          # KRX 기준가 for each day
+    Y = (yclose.reindex(idx).to_numpy(dtype=float) if yclose is not None else np.full(n, np.nan))
+
+    def fix(j: int, official: float) -> None:
+        fixes.append((idx[j].strftime("%Y-%m-%d"), float(c[j]), float(official)))
+        c[j] = official
+        hi[j] = max(hi[j], official) if hi[j] > 0 else official
+        lo[j] = min(lo[j], official) if lo[j] > 0 else official
+
+    events: list[tuple[pd.Timestamp, float]] = []
+    fixes: list[tuple[str, float, float]] = []
+    halt_event = False     # an adjustment was already applied inside the current trading halt
+    for i in range(1, n):
+        b, j = base[i], i - 1
+        if vol[j] > 0:
+            halt_event = False
+        if not (b > 0 and c[j] > 0) or abs(b - c[j]) < 0.5:    # integer won: same price
+            continue
+        if pcp[i] == 0:
+            # Daum's halt/relisting rows carry prevClosingPrice 0 (older rows have NaN —
+            # those take the normal path below). Naver's adjusted chart applies these
+            # base resets as adjustments (38 of 39 cases since 2024-01: 000880 인적분할,
+            # 298000 감자, 182400 …) except on the day trading resumes after an adjustment
+            # was already applied in the same halt (015590 감자 5/11 → 재상장 5/15:
+            # that jump is the relisting auction, a real price move).
+            if not (vol[i] > 0 and halt_event):
+                events.append((idx[i], b / c[j]))
+                halt_event = halt_event or vol[i] == 0
+            continue
+        if vol[i] == 0 and abs(raw_close[i] - c[j]) < 0.5:
+            # Halted row whose price wasn't rolled to the new 기준가 yet (015590 5/11):
+            # the action happens here; carry the base as that day's price so the next
+            # row (which shows the new price) doesn't count it a second time.
+            events.append((idx[i], b / c[j]))
+            c[i] = op[i] = hi[i] = lo[i] = b
+            halt_event = True
+            continue
+        verdict = None
+        if j >= 1 and Y[j] > 0 and Y[j - 1] > 0 and c[j - 1] > 0:
+            r = Y[j - 1] / c[j - 1]                    # Yahoo's adjustment level the day before
+            d_err = abs(Y[j] / (b * r) - 1)            # (a) official close(j) was base(i)
+            d_evt = abs(Y[j] / (c[j] * r) - 1)         # (b) Daum's close(j) was right → real event
+            if min(d_err, d_evt) < REFEREE_TOL:
+                verdict = "error" if d_err < d_evt else "event"
+        if verdict is None or abs(b / c[j] - 1) > AUCTION_MAX_DEV:
+            # A missed closing auction is never > 3% off (571 fixes since 2024: all ≤ 3% but
+            # two that Naver's adjusted chart shows were real 권리락 — 217730 −14%, 101360 −5%,
+            # where Yahoo had rewritten only the eve-of-event bar to the new 기준가).
+            verdict = "error" if abs(b / c[j] - 1) <= AUCTION_MAX_DEV else "event"
+        if verdict == "error":
+            fix(j, b)
+        else:
+            events.append((idx[i], b / c[j]))
+            halt_event = halt_event or vol[i] == 0
+
+    # Latest bar: no next-day 기준가 yet. If Yahoo has it at the same adjustment level, Yahoo wins.
+    L = n - 1
+    if L >= 1 and Y[L] > 0 and Y[L - 1] > 0 and c[L - 1] > 0 and c[L] > 0:
+        r = Y[L - 1] / c[L - 1]
+        y_off = round(Y[L] / r)
+        if abs(r - 1) < 1e-4 and abs(y_off - c[L]) >= 0.5 and abs(y_off / c[L] - 1) <= AUCTION_MAX_DEV:
+            fix(L, float(y_off))
+
+    mult = np.ones(n)
+    for day, f in events:
+        mult[idx < day] *= f
+    out = pd.DataFrame({
+        "Open": op * mult, "High": hi * mult, "Low": lo * mult,
+        "Close": c * mult, "Volume": vol / mult,
+    }, index=idx).astype("float64")
+    # A halted day can carry 0 for O/H/L — show it as a flat bar at the close.
+    for col in ("Open", "High", "Low"):
+        out[col] = out[col].where(out[col] > 0, out["Close"])
+    return (out.dropna(subset=["Close"]),
+            [(d.strftime("%Y-%m-%d"), round(float(f), 4)) for d, f in events], fixes)
+
+
+def fetch_kr_daum(meta: list[dict], start: str) -> tuple[dict[str, pd.DataFrame], list[str], dict]:
+    """Official, adjusted OHLCV per universe ticker (Daum rows, Yahoo referee).
+    Returns (frames, failed tickers, info)."""
+    now_kst = pd.Timestamp.now(tz="Asia/Seoul")
+    today = now_kst.tz_localize(None).normalize()
+    partial = (now_kst.hour, now_kst.minute) < KR_CLOSE_FINAL_KST
+    start_ts = pd.Timestamp(start)
+
+    def one(m: dict):
+        code = m.get("krxCode") or m["ticker"].split(".")[0]
+        err = "?"
+        for attempt in range(3):
+            try:
+                raw = daum_raw_days(code)
+                if partial and len(raw) and raw.index[-1] == today:
+                    raw = raw.iloc[:-1]                  # intraday: today's bar is not final yet
+                return m["ticker"], raw, None if len(raw) else "empty"
+            except Exception as e:  # noqa: BLE001
+                err = f"{type(e).__name__}: {e}"
+                time.sleep(1.5 * (attempt + 1))
+        return m["ticker"], None, err
+
+    t0 = time.time()
+    raws: dict[str, pd.DataFrame] = {}
+    errors: dict[str, str] = {}
+    with ThreadPoolExecutor(max_workers=DAUM_WORKERS) as ex:
+        for i, (t, raw, err) in enumerate(ex.map(one, meta), 1):
+            if raw is None or raw.empty:
+                errors[t] = err or "empty"
+            else:
+                raws[t] = raw
+            if i % 250 == 0:
+                print(f"  daum {i}/{len(meta)} ({time.time()-t0:.0f}s)", file=sys.stderr)
+    print(f"  daum: {len(raws)} ok, {len(errors)} failed in {time.time()-t0:.0f}s", file=sys.stderr)
+    if errors:
+        print(f"  daum failed (first 10): {list(errors.items())[:10]}", file=sys.stderr)
+
+    # Yahoo as referee only (its closes are official; its latest bar may lag, which is fine here).
+    t1 = time.time()
+    try:
+        ref, _ = download_yahoo_frames(list(raws), start, quiet=True)
+    except Exception as e:  # noqa: BLE001
+        print(f"  yahoo referee unavailable ({e}) → fallback rule only", file=sys.stderr)
+        ref = {}
+    print(f"  yahoo referee: {len(ref)}/{len(raws)} tickers in {time.time()-t1:.0f}s", file=sys.stderr)
+
+    frames: dict[str, pd.DataFrame] = {}
+    cutoff_recent = (today - pd.Timedelta(days=45)).strftime("%Y-%m-%d")
+    recent_events: list[tuple[str, str, float]] = []
+    recent_fixes: list[tuple[str, str, float, float]] = []
+    n_fix = n_evt = 0
+    for t, raw in raws.items():
+        y = ref.get(t)
+        # adjust over the full fetched window, THEN trim, so events before `start` still apply
+        adj, events, fixes = krx_adjust(raw, y["Close"] if y is not None else None)
+        adj = adj[adj.index >= start_ts]
+        if adj.empty:
+            errors[t] = "no rows in window"
+            continue
+        frames[t] = adj
+        n_fix += sum(1 for d, *_ in fixes if d >= start)
+        n_evt += sum(1 for d, _ in events if d >= start)
+        recent_events += [(t, d, f) for d, f in events if d >= cutoff_recent]
+        recent_fixes += [(t, d, a, b) for d, a, b in fixes if d >= cutoff_recent]
+    print(f"  in window: {n_evt} corporate-action adjustments, {n_fix} Daum closes corrected to the official close", file=sys.stderr)
+    if recent_events:
+        print(f"  adjustments, last 45d: {recent_events}", file=sys.stderr)
+    if recent_fixes:
+        print(f"  close fixes, last 45d (ticker, date, daum, official): {recent_fixes}", file=sys.stderr)
+    failed = [m["ticker"] for m in meta if m["ticker"] not in frames]
+    return frames, failed, {"recentEvents": recent_events, "recentFixes": recent_fixes}
+
+
+def download_yahoo_frames(tickers: list[str], start: str, quiet: bool = False) -> tuple[dict[str, pd.DataFrame], list[str]]:
+    """Chunked Yahoo OHLCV download (US universe, and the per-ticker KR fallback)."""
+    frames: dict[str, pd.DataFrame] = {}
+    failed: list[str] = []
+    for i in range(0, len(tickers), CHUNK):
+        chunk = tickers[i : i + CHUNK]
+        single = len(chunk) == 1
+        df = None
+        for attempt in range(3):
+            try:
+                df = download_chunk(chunk, start)
+                if df is not None and not df.empty:
+                    break
+            except Exception as e:  # noqa: BLE001
+                print(f"  chunk {i//CHUNK} attempt {attempt}: {e}", file=sys.stderr)
+            time.sleep(2 * (attempt + 1))
+        if df is None or df.empty:
+            failed.extend(chunk)
+            continue
+        for t in chunk:
+            sub = extract_ticker_frame(df, t, single)
+            if sub is None or "Close" not in sub or sub["Close"].dropna().empty:
+                failed.append(t)
+                continue
+            cols = [c for c in ("Open", "High", "Low", "Close", "Volume") if c in sub]
+            frames[t] = sub[cols].dropna(subset=["Close"]).astype("float64")
+        if not quiet:
+            print(f"  {min(i+CHUNK, len(tickers))}/{len(tickers)} done", file=sys.stderr)
+    return frames, failed
+
+
 def write_outputs(payload: dict, paths: dict[str, Path]) -> None:
     paths["data_json"].write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
     # data-<market>.js lets index.html load via <script> (works from file:// too).
@@ -363,48 +637,44 @@ def main() -> None:
     results: dict[str, dict] = {}
     failed: list[str] = []
     ohlcv: dict[str, pd.DataFrame] = {}   # raw bars, handed to scanner.py via the cache
-    for i in range(0, len(tickers), CHUNK):
-        chunk = tickers[i : i + CHUNK]
-        single = len(chunk) == 1
-        df = None
-        for attempt in range(3):
-            try:
-                df = download_chunk(chunk, start)
-                if df is not None and not df.empty:
-                    break
-            except Exception as e:  # noqa: BLE001
-                print(f"  chunk {i//CHUNK} attempt {attempt}: {e}", file=sys.stderr)
-            time.sleep(2 * (attempt + 1))
-        if df is None or df.empty:
-            failed.extend(chunk)
-            continue
+    source_of: dict[str, str] = {}
+    if args.market == "kr" and not args.test:
+        frames, daum_failed, _ = fetch_kr_daum(meta, start)
+        source_of = {t: "daum" for t in frames}
+        if daum_failed:
+            # Per-ticker fallback. Yahoo's closes match KRX, but its latest bar can lag a day.
+            print(f"  yahoo fallback for {len(daum_failed)} tickers", file=sys.stderr)
+            yf_frames, yf_failed = download_yahoo_frames(daum_failed, start)
+            frames.update(yf_frames)
+            source_of.update({t: "yahoo" for t in yf_frames})
+            failed.extend(yf_failed)
+    else:
+        frames, failed = download_yahoo_frames(tickers, start)
 
-        for t in chunk:
-            sub = extract_ticker_frame(df, t, single)
-            if sub is None or "Close" not in sub:
-                failed.append(t)
-                continue
-            rets, price, last_date = returns_for(sub["Close"])
-            if price is None:
-                failed.append(t)
-                continue
-            clos = sub["Close"].dropna()
-            halted = is_halted(clos)
-            if not args.test:
-                cols = [c for c in ("Open", "High", "Low", "Close", "Volume") if c in sub]
-                ohlcv[t] = sub[cols].dropna(subset=["Close"]).astype("float64")
-            quality, accel = trend_quality_and_accel(sub["Close"])
-            dev = None if halted else deviation_metrics(sub["Close"])
-            results[t] = {
-                "r": rets,
-                "price": round(price, 2),
-                "lastDate": last_date.strftime("%Y-%m-%d"),
-                "quality": quality,
-                "accel": accel,
-                "dev": dev,
-                "sclose": clos.tail(SERIES_DAYS),  # for the deviation chart
-            }
-        print(f"  {min(i+CHUNK, len(tickers))}/{len(tickers)} done", file=sys.stderr)
+    for t in tickers:
+        sub = frames.get(t)
+        if sub is None:
+            continue
+        rets, price, last_date = returns_for(sub["Close"])
+        if price is None:
+            failed.append(t)
+            continue
+        clos = sub["Close"].dropna()
+        halted = is_halted(clos)
+        if not args.test:
+            ohlcv[t] = sub
+        quality, accel = trend_quality_and_accel(sub["Close"])
+        dev = None if halted else deviation_metrics(sub["Close"])
+        results[t] = {
+            "r": rets,
+            "price": round(price, 2),
+            "lastDate": last_date.strftime("%Y-%m-%d"),
+            "lastVolume": float(sub["Volume"].iloc[-1]) if "Volume" in sub and len(sub) else None,
+            "quality": quality,
+            "accel": accel,
+            "dev": dev,
+            "sclose": clos.tail(SERIES_DAYS),  # for the deviation chart
+        }
 
     if args.test:
         print(f"\n{'ticker':8}{'price':>10}  " + "".join(f"{k:>9}" for k in PERIOD_KEYS))
@@ -425,9 +695,20 @@ def main() -> None:
     # asOf = the date MOST tickers end on (mode), not the max: Yahoo sometimes has the
     # latest bar for only a few names, and the max would mislabel a stale market as fresh.
     last_dates = pd.Series([v["lastDate"] for v in results.values()])
-    as_of = last_dates.mode().iloc[0] if not last_dates.empty else None
+    daum_share = sum(1 for t in results if source_of.get(t) == "daum") / max(len(results), 1)
+    if args.market == "kr" and daum_share < 0.8:
+        print(f"::warning::Daum served only {daum_share:.0%} of KR tickers — Yahoo fallback (may lag a day)", file=sys.stderr)
+    if args.market == "kr" and daum_share >= 0.8:
+        # Daum lists every listed name on every KRX session (a halted name gets a flat,
+        # zero-volume row), so the latest Daum date IS the latest KRX trading day.
+        daum_last = pd.Series([results[t]["lastDate"] for t in results if source_of.get(t) == "daum"])
+        as_of = daum_last.max() if not daum_last.empty else None
+    else:
+        as_of = last_dates.mode().iloc[0] if not last_dates.empty else None
     if as_of and last_dates.max() != as_of:
         print(f"  note: {(last_dates == last_dates.max()).sum()} tickers end on {last_dates.max()}, most on {as_of} → asOf {as_of}", file=sys.stderr)
+    if as_of and (last_dates != as_of).any():
+        print(f"  note: {(last_dates != as_of).sum()} tickers have no bar on asOf {as_of}", file=sys.stderr)
     stocks = []
     for m in meta:
         t = m["ticker"]
@@ -447,6 +728,12 @@ def main() -> None:
             "dev": r["dev"],
             "r": r["r"],
         }
+        if args.market == "kr":
+            # 거래정지 등: no bar on the KRX trading day, or a zero-volume (halted) bar.
+            if r["lastDate"] != as_of or (r["lastVolume"] is not None and r["lastVolume"] <= 0):
+                stock["suspended"] = True
+            if source_of.get(t) == "yahoo":
+                stock["priceSource"] = "yahoo"   # Daum failed for this name (fallback)
         # Carry market-specific identifiers through to the data file so the UI
         # can build proper links (e.g., KR uses Naver, which keys off krxCode).
         for k in ("krxCode", "subMarket"):
@@ -465,6 +752,7 @@ def main() -> None:
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "minMarketCap": market_meta["minMarketCap"],
         "returnBasis": "price return, split-adjusted, dividends excluded",
+        "priceSource": KR_SOURCE if args.market == "kr" else "Yahoo Finance (Close, auto_adjust=False)",
         "periods": PERIOD_KEYS,
         "scoreWeights": SCORE_WEIGHTS,
         "scoreBasis": SCORE_BASIS,
@@ -487,6 +775,10 @@ def main() -> None:
     )
     if failed:
         print(f"failed tickers (first 30): {failed[:30]}", file=sys.stderr)
+    if args.market == "kr":
+        susp = [s["ticker"] for s in stocks if s.get("suspended")]
+        fb = sum(1 for s in stocks if s.get("priceSource") == "yahoo")
+        print(f"  KR: suspended/no bar on asOf {len(susp)} {susp[:15]} · yahoo fallback {fb}", file=sys.stderr)
 
 
 if __name__ == "__main__":

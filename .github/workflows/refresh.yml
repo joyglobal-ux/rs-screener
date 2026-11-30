@@ -5,12 +5,14 @@ on:
     # Each market refreshes right after ITS OWN close (so both are same-day
     # fresh), plus a catch-up run a few hours later in case the first attempt's
     # data source was down. Cron is always UTC (no DST).
-    #   KR (close 06:30 UTC):  primary 07:00, catch-up 11:00   (Mon–Fri)
-    #   US (close ~20:00 UTC):  primary 21:30, catch-up 02:00   (next day, Tue–Sat)
-    - cron: "0 7 * * 1-5"     # KR primary
-    - cron: "0 11 * * 1-5"    # KR catch-up
-    - cron: "30 21 * * 1-5"   # US primary
-    - cron: "0 2 * * 2-6"     # US catch-up
+    # Off-the-hour minutes on purpose: GitHub delays :00/:30 schedules the most
+    # (Nov 2026 runs started 8–12 h late).
+    #   KR (close 06:30 UTC):  primary 07:17, catch-up 11:43   (Mon–Fri)
+    #   US (close ~20:00 UTC):  primary 21:47, catch-up 02:13   (next day, Tue–Sat)
+    - cron: "17 7 * * 1-5"    # KR primary
+    - cron: "43 11 * * 1-5"   # KR catch-up
+    - cron: "47 21 * * 1-5"   # US primary
+    - cron: "13 2 * * 2-6"    # US catch-up
   workflow_dispatch:
     inputs:
       market:
@@ -37,8 +39,8 @@ jobs:
         id: pick
         run: |
           case "${{ github.event.schedule }}" in
-            "0 7 * * 1-5"|"0 11 * * 1-5")    echo "args=--kr" >> "$GITHUB_OUTPUT"; echo "label=KR" >> "$GITHUB_OUTPUT" ;;
-            "30 21 * * 1-5"|"0 2 * * 2-6")   echo "args=--us" >> "$GITHUB_OUTPUT"; echo "label=US" >> "$GITHUB_OUTPUT" ;;
+            "17 7 * * 1-5"|"43 11 * * 1-5")  echo "args=--kr" >> "$GITHUB_OUTPUT"; echo "label=KR" >> "$GITHUB_OUTPUT" ;;
+            "47 21 * * 1-5"|"13 2 * * 2-6")  echo "args=--us" >> "$GITHUB_OUTPUT"; echo "label=US" >> "$GITHUB_OUTPUT" ;;
             *)
               case "${{ github.event.inputs.market }}" in
                 us) echo "args=--us" >> "$GITHUB_OUTPUT"; echo "label=US" >> "$GITHUB_OUTPUT" ;;
@@ -56,7 +58,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 셋업 카드 회사 소개 요약(descriptions.py); 없으면 원문 첫 문장
         run: |
-          # Retry: bulk price/universe sources (yfinance, KRX) are occasionally
+          # Retry: bulk price/universe sources (yfinance, Daum, KRX) are occasionally
           # flaky and a hard failure would otherwise leave data stale until the
           # next scheduled run. 3 attempts with backoff clears transient errors.
           for attempt in 1 2 3; do
