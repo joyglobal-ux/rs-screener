@@ -11630,16 +11630,6 @@
     "ipoYear": ""
   },
   {
-    "ticker": "RYDE",
-    "nasdaqSymbol": "RYDE",
-    "name": "Ryde Group Ltd. Class A Ordinary Shares",
-    "sector": "Consumer Discretionary",
-    "industry": "Business Services",
-    "marketCap": 7018012356.0,
-    "country": "",
-    "ipoYear": "2024"
-  },
-  {
     "ticker": "BOKF",
     "nasdaqSymbol": "BOKF",
     "name": "BOK Financial Corporation",
@@ -20862,7 +20852,7 @@
   {
     "ticker": "KRSA",
     "nasdaqSymbol": "KRSA",
-    "name": "Korsana Biosciences Inc.",
+    "name": "Korsana Biosciences Inc. Ordinary Shares",
     "sector": "Health Care",
     "industry": "Biotechnology: Pharmaceutical Preparations",
     "marketCap": 1993572946.0,
@@ -22120,6 +22110,16 @@
     "ipoYear": "2020"
   },
   {
+    "ticker": "PDO",
+    "nasdaqSymbol": "PDO",
+    "name": "PIMCO Dynamic Income Opportunities Fund Common Shares of Beneficial Interest",
+    "sector": "Finance",
+    "industry": "Trusts Except Educational Religious and Charitable",
+    "marketCap": 1723578092.0,
+    "country": "United States",
+    "ipoYear": "2021"
+  },
+  {
     "ticker": "ADAMN",
     "nasdaqSymbol": "ADAMN",
     "name": "Adamas Trust Inc. 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
@@ -22208,16 +22208,6 @@
     "marketCap": 1711711399.0,
     "country": "United States",
     "ipoYear": ""
-  },
-  {
-    "ticker": "PDO",
-    "nasdaqSymbol": "PDO",
-    "name": "PIMCO Dynamic Income Opportunities Fund Common Shares of Beneficial Interest",
-    "sector": "Finance",
-    "industry": "Trusts Except Educational Religious and Charitable",
-    "marketCap": 1710678745.0,
-    "country": "United States",
-    "ipoYear": "2021"
   },
   {
     "ticker": "GABC",
@@ -23235,7 +23225,7 @@
     "name": "Blackrock Enhanced Equity Dividend Trust",
     "sector": "Finance",
     "industry": "Finance Companies",
-    "marketCap": 1511322775.0,
+    "marketCap": 1510791066.0,
     "country": "United States",
     "ipoYear": "2005"
   },
