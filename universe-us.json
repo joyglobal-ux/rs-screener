@@ -685,7 +685,7 @@
     "name": "Dell Technologies Inc. Class C",
     "sector": "Technology",
     "industry": "Computer Manufacturing",
-    "marketCap": 217365368424.0,
+    "marketCap": 213166999157.0,
     "country": "United States",
     "ipoYear": "2018"
   },
@@ -935,7 +935,7 @@
     "name": "Accenture plc Class A Ordinary Shares (Ireland)",
     "sector": "Consumer Discretionary",
     "industry": "Business Services",
-    "marketCap": 168491400215.0,
+    "marketCap": 169037871976.0,
     "country": "Ireland",
     "ipoYear": "2001"
   },
@@ -2815,7 +2815,7 @@
     "name": "Ross Stores Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Clothing/Shoe/Accessory Stores",
-    "marketCap": 62165575206.0,
+    "marketCap": 61890940702.0,
     "country": "United States",
     "ipoYear": "1985"
   },
@@ -4385,7 +4385,7 @@
     "name": "Sunbelt Rentals Holdings Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Diversified Commercial Services",
-    "marketCap": 34334200720.0,
+    "marketCap": 34313048018.0,
     "country": "United States",
     "ipoYear": "2026"
   },
@@ -4690,6 +4690,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "BSP",
+    "nasdaqSymbol": "BSP",
+    "name": "Bending Spoons S.p.A. Ordinary Shares",
+    "sector": "Technology",
+    "industry": "Computer Software: Programming Data Processing",
+    "marketCap": 30874810871.0,
+    "country": "Italy",
+    "ipoYear": "2026"
+  },
+  {
     "ticker": "FTS",
     "nasdaqSymbol": "FTS",
     "name": "Fortis Inc. Common Shares",
@@ -4878,16 +4888,6 @@
     "marketCap": 29567138721.0,
     "country": "United States",
     "ipoYear": ""
-  },
-  {
-    "ticker": "BSP",
-    "nasdaqSymbol": "BSP",
-    "name": "Bending Spoons S.p.A. Ordinary Shares",
-    "sector": "Technology",
-    "industry": "Computer Software: Programming Data Processing",
-    "marketCap": 29494535871.0,
-    "country": "Italy",
-    "ipoYear": "2026"
   },
   {
     "ticker": "RYAAY",
@@ -5340,16 +5340,6 @@
     "ipoYear": ""
   },
   {
-    "ticker": "CASY",
-    "nasdaqSymbol": "CASY",
-    "name": "Casey's General Stores Inc.",
-    "sector": "Consumer Discretionary",
-    "industry": "Retail-Auto Dealers and Gas Stations",
-    "marketCap": 26581382505.0,
-    "country": "United States",
-    "ipoYear": "1983"
-  },
-  {
     "ticker": "EXPD",
     "nasdaqSymbol": "EXPD",
     "name": "Expeditors International of Washington Inc.",
@@ -5358,6 +5348,16 @@
     "marketCap": 26560646827.0,
     "country": "United States",
     "ipoYear": ""
+  },
+  {
+    "ticker": "CASY",
+    "nasdaqSymbol": "CASY",
+    "name": "Casey's General Stores Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Retail-Auto Dealers and Gas Stations",
+    "marketCap": 26530235870.0,
+    "country": "United States",
+    "ipoYear": "1983"
   },
   {
     "ticker": "PPL",
@@ -5455,7 +5455,7 @@
     "name": "Samsara Inc. Class A",
     "sector": "Technology",
     "industry": "EDP Services",
-    "marketCap": 25403553966.0,
+    "marketCap": 25485739545.0,
     "country": "United States",
     "ipoYear": "2021"
   },
@@ -7035,7 +7035,7 @@
     "name": "C.H. Robinson Worldwide Inc.",
     "sector": "Industrials",
     "industry": "Integrated Freight & Logistics",
-    "marketCap": 16811536205.0,
+    "marketCap": 16818472860.0,
     "country": "United States",
     "ipoYear": "1997"
   },
@@ -8330,6 +8330,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "GME",
+    "nasdaqSymbol": "GME",
+    "name": "GameStop Corporation",
+    "sector": "Consumer Discretionary",
+    "industry": "Electronics Distribution",
+    "marketCap": 12829131484.0,
+    "country": "United States",
+    "ipoYear": "2002"
+  },
+  {
     "ticker": "KEP",
     "nasdaqSymbol": "KEP",
     "name": "Korea Electric Power Corporation",
@@ -8348,16 +8358,6 @@
     "marketCap": 12821132842.0,
     "country": "Hong Kong",
     "ipoYear": "2019"
-  },
-  {
-    "ticker": "GME",
-    "nasdaqSymbol": "GME",
-    "name": "GameStop Corporation",
-    "sector": "Consumer Discretionary",
-    "industry": "Electronics Distribution",
-    "marketCap": 12819370156.0,
-    "country": "United States",
-    "ipoYear": "2002"
   },
   {
     "ticker": "RTO",
@@ -9120,6 +9120,16 @@
     "ipoYear": "2014"
   },
   {
+    "ticker": "SMDS",
+    "nasdaqSymbol": "SMDS",
+    "name": "DS Smith plc American Depositary Shares each representing five (5) ordinary shares",
+    "sector": "Consumer Discretionary",
+    "industry": "Containers/Packaging",
+    "marketCap": 10988999723.0,
+    "country": "United Kingdom",
+    "ipoYear": "2026"
+  },
+  {
     "ticker": "ACM",
     "nasdaqSymbol": "ACM",
     "name": "AECOM",
@@ -9480,16 +9490,6 @@
     "ipoYear": "2017"
   },
   {
-    "ticker": "LULU",
-    "nasdaqSymbol": "LULU",
-    "name": "lululemon athletica inc.",
-    "sector": "Consumer Discretionary",
-    "industry": "Apparel",
-    "marketCap": 10143365788.0,
-    "country": "Canada",
-    "ipoYear": "2007"
-  },
-  {
     "ticker": "QGEN",
     "nasdaqSymbol": "QGEN",
     "name": "Qiagen N.V. Common Shares",
@@ -9688,6 +9688,16 @@
     "marketCap": 9875869679.0,
     "country": "United States",
     "ipoYear": "1997"
+  },
+  {
+    "ticker": "LULU",
+    "nasdaqSymbol": "LULU",
+    "name": "lululemon athletica inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Apparel",
+    "marketCap": 9875123137.0,
+    "country": "Canada",
+    "ipoYear": "2007"
   },
   {
     "ticker": "BIO",
@@ -10040,6 +10050,16 @@
     "ipoYear": "2013"
   },
   {
+    "ticker": "ZETA",
+    "nasdaqSymbol": "ZETA",
+    "name": "Zeta Global Holdings Corp. Class A",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 9335256452.0,
+    "country": "United States",
+    "ipoYear": "2021"
+  },
+  {
     "ticker": "BIPJ",
     "nasdaqSymbol": "BIPJ",
     "name": "Brookfield Infrastructure Corporation 7.250% Subordinated Notes due 2084",
@@ -10105,7 +10125,7 @@
     "name": "Strive Inc. Variable Rate Series A Perpetual Preferred Stock",
     "sector": "Finance",
     "industry": "Finance: Consumer Services",
-    "marketCap": 9127116987.0,
+    "marketCap": 9138360004.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -10160,16 +10180,6 @@
     "ipoYear": "2013"
   },
   {
-    "ticker": "ZETA",
-    "nasdaqSymbol": "ZETA",
-    "name": "Zeta Global Holdings Corp. Class A",
-    "sector": "Technology",
-    "industry": "Computer Software: Prepackaged Software",
-    "marketCap": 8976828452.0,
-    "country": "United States",
-    "ipoYear": "2021"
-  },
-  {
     "ticker": "ESTC",
     "nasdaqSymbol": "ESTC",
     "name": "Elastic N.V. Ordinary Shares",
@@ -10215,7 +10225,7 @@
     "name": "Strive Inc. 15% Series A Perpetual SATS Preferred Stock",
     "sector": "Finance",
     "industry": "Finance: Consumer Services",
-    "marketCap": 8876193099.0,
+    "marketCap": 8887127022.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -11040,16 +11050,6 @@
     "ipoYear": "2024"
   },
   {
-    "ticker": "CNM",
-    "nasdaqSymbol": "CNM",
-    "name": "Core & Main Inc. Class A",
-    "sector": "Consumer Discretionary",
-    "industry": "Durable Goods",
-    "marketCap": 7626429292.0,
-    "country": "United States",
-    "ipoYear": "2021"
-  },
-  {
     "ticker": "TFII",
     "nasdaqSymbol": "TFII",
     "name": "TFI International Inc. Common Shares",
@@ -11098,6 +11098,16 @@
     "marketCap": 7555092123.0,
     "country": "United States",
     "ipoYear": "1991"
+  },
+  {
+    "ticker": "TTAN",
+    "nasdaqSymbol": "TTAN",
+    "name": "ServiceTitan Inc. Class A",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 7522100649.0,
+    "country": "United States",
+    "ipoYear": "2024"
   },
   {
     "ticker": "COLB",
@@ -11160,14 +11170,14 @@
     "ipoYear": "2025"
   },
   {
-    "ticker": "TTAN",
-    "nasdaqSymbol": "TTAN",
-    "name": "ServiceTitan Inc. Class A",
-    "sector": "Technology",
-    "industry": "Computer Software: Prepackaged Software",
-    "marketCap": 7457933581.0,
+    "ticker": "CNM",
+    "nasdaqSymbol": "CNM",
+    "name": "Core & Main Inc. Class A",
+    "sector": "Consumer Discretionary",
+    "industry": "Durable Goods",
+    "marketCap": 7473794413.0,
     "country": "United States",
-    "ipoYear": "2024"
+    "ipoYear": "2021"
   },
   {
     "ticker": "KOD",
@@ -13110,6 +13120,16 @@
     "ipoYear": "2016"
   },
   {
+    "ticker": "ORA",
+    "nasdaqSymbol": "ORA",
+    "name": "Ormat Technologies Inc.",
+    "sector": "Utilities",
+    "industry": "Electric Utilities: Central",
+    "marketCap": 5617672286.0,
+    "country": "United States",
+    "ipoYear": "2004"
+  },
+  {
     "ticker": "ST",
     "nasdaqSymbol": "ST",
     "name": "Sensata Technologies Holding plc Ordinary Shares",
@@ -13148,16 +13168,6 @@
     "marketCap": 5580938563.0,
     "country": "United States",
     "ipoYear": "2021"
-  },
-  {
-    "ticker": "ORA",
-    "nasdaqSymbol": "ORA",
-    "name": "Ormat Technologies Inc.",
-    "sector": "Utilities",
-    "industry": "Electric Utilities: Central",
-    "marketCap": 5573647056.0,
-    "country": "United States",
-    "ipoYear": "2004"
   },
   {
     "ticker": "AN",
@@ -13200,22 +13210,12 @@
     "ipoYear": "2026"
   },
   {
-    "ticker": "OLLI",
-    "nasdaqSymbol": "OLLI",
-    "name": "Ollie's Bargain Outlet Holdings Inc.",
-    "sector": "Consumer Discretionary",
-    "industry": "Department/Specialty Retail Stores",
-    "marketCap": 5511354950.0,
-    "country": "United States",
-    "ipoYear": "2015"
-  },
-  {
     "ticker": "MMED",
     "nasdaqSymbol": "MMED",
     "name": "MiniMed Group Inc.",
     "sector": "Health Care",
     "industry": "Medical/Dental Instruments",
-    "marketCap": 5507424899.0,
+    "marketCap": 5510145492.0,
     "country": "United States",
     "ipoYear": "2026"
   },
@@ -13320,6 +13320,26 @@
     "ipoYear": "2025"
   },
   {
+    "ticker": "OLLI",
+    "nasdaqSymbol": "OLLI",
+    "name": "Ollie's Bargain Outlet Holdings Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Department/Specialty Retail Stores",
+    "marketCap": 5440652044.0,
+    "country": "United States",
+    "ipoYear": "2015"
+  },
+  {
+    "ticker": "PATH",
+    "nasdaqSymbol": "PATH",
+    "name": "UiPath Inc. Class A",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 5438037209.0,
+    "country": "United States",
+    "ipoYear": "2021"
+  },
+  {
     "ticker": "INGR",
     "nasdaqSymbol": "INGR",
     "name": "Ingredion Incorporated",
@@ -13418,16 +13438,6 @@
     "marketCap": 5406292419.0,
     "country": "Netherlands",
     "ipoYear": ""
-  },
-  {
-    "ticker": "PATH",
-    "nasdaqSymbol": "PATH",
-    "name": "UiPath Inc. Class A",
-    "sector": "Technology",
-    "industry": "Computer Software: Prepackaged Software",
-    "marketCap": 5404381591.0,
-    "country": "United States",
-    "ipoYear": "2021"
   },
   {
     "ticker": "BGC",
@@ -13550,6 +13560,16 @@
     "ipoYear": "2014"
   },
   {
+    "ticker": "BRZE",
+    "nasdaqSymbol": "BRZE",
+    "name": "Braze Inc. Class A",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 5351651333.0,
+    "country": "United States",
+    "ipoYear": "2021"
+  },
+  {
     "ticker": "TREX",
     "nasdaqSymbol": "TREX",
     "name": "Trex Company Inc.",
@@ -13608,16 +13628,6 @@
     "marketCap": 5307156197.0,
     "country": "",
     "ipoYear": "2023"
-  },
-  {
-    "ticker": "BRZE",
-    "nasdaqSymbol": "BRZE",
-    "name": "Braze Inc. Class A",
-    "sector": "Technology",
-    "industry": "Computer Software: Prepackaged Software",
-    "marketCap": 5298713520.0,
-    "country": "United States",
-    "ipoYear": "2021"
   },
   {
     "ticker": "NICE",
@@ -13860,6 +13870,16 @@
     "ipoYear": "2019"
   },
   {
+    "ticker": "ALH",
+    "nasdaqSymbol": "ALH",
+    "name": "Alliance Laundry Holdings Inc.",
+    "sector": "Industrials",
+    "industry": "Industrial Machinery/Components",
+    "marketCap": 5131926210.0,
+    "country": "United States",
+    "ipoYear": "2025"
+  },
+  {
     "ticker": "DLB",
     "nasdaqSymbol": "DLB",
     "name": "Dolby Laboratories",
@@ -13868,16 +13888,6 @@
     "marketCap": 5130364475.0,
     "country": "United States",
     "ipoYear": "2005"
-  },
-  {
-    "ticker": "ALH",
-    "nasdaqSymbol": "ALH",
-    "name": "Alliance Laundry Holdings Inc.",
-    "sector": "Industrials",
-    "industry": "Industrial Machinery/Components",
-    "marketCap": 5130293735.0,
-    "country": "United States",
-    "ipoYear": "2025"
   },
   {
     "ticker": "CNX",
@@ -14400,16 +14410,6 @@
     "ipoYear": "2024"
   },
   {
-    "ticker": "DOX",
-    "nasdaqSymbol": "DOX",
-    "name": "Amdocs Limited Ordinary Shares",
-    "sector": "Technology",
-    "industry": "EDP Services",
-    "marketCap": 4800515999.0,
-    "country": "Guernsey",
-    "ipoYear": ""
-  },
-  {
     "ticker": "VSNT",
     "nasdaqSymbol": "VSNT",
     "name": "Versant Media Group Inc. Class A",
@@ -14767,6 +14767,16 @@
     "industry": "Oil & Gas Production",
     "marketCap": 4555218341.0,
     "country": "United States",
+    "ipoYear": ""
+  },
+  {
+    "ticker": "DOX",
+    "nasdaqSymbol": "DOX",
+    "name": "Amdocs Limited Ordinary Shares",
+    "sector": "Technology",
+    "industry": "EDP Services",
+    "marketCap": 4550776660.0,
+    "country": "Guernsey",
     "ipoYear": ""
   },
   {
@@ -15478,6 +15488,16 @@
     "marketCap": 4150623020.0,
     "country": "United States",
     "ipoYear": "2025"
+  },
+  {
+    "ticker": "DHT",
+    "nasdaqSymbol": "DHT",
+    "name": "DHT Holdings Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Marine Transportation",
+    "marketCap": 4110170902.0,
+    "country": "Jersey",
+    "ipoYear": "2005"
   },
   {
     "ticker": "MRP",
@@ -16330,26 +16350,6 @@
     "ipoYear": "2021"
   },
   {
-    "ticker": "DHT",
-    "nasdaqSymbol": "DHT",
-    "name": "DHT Holdings Inc.",
-    "sector": "Consumer Discretionary",
-    "industry": "Marine Transportation",
-    "marketCap": 3715230566.0,
-    "country": "Jersey",
-    "ipoYear": "2005"
-  },
-  {
-    "ticker": "ASO",
-    "nasdaqSymbol": "ASO",
-    "name": "Academy Sports and Outdoors Inc.",
-    "sector": "Consumer Discretionary",
-    "industry": "Other Specialty Stores",
-    "marketCap": 3705201871.0,
-    "country": "United States",
-    "ipoYear": "2020"
-  },
-  {
     "ticker": "FIZZ",
     "nasdaqSymbol": "FIZZ",
     "name": "National Beverage Corp.",
@@ -16400,16 +16400,6 @@
     "ipoYear": "2025"
   },
   {
-    "ticker": "BRC",
-    "nasdaqSymbol": "BRC",
-    "name": "Brady Corporation",
-    "sector": "Consumer Discretionary",
-    "industry": "Miscellaneous manufacturing industries",
-    "marketCap": 3679712330.0,
-    "country": "United States",
-    "ipoYear": ""
-  },
-  {
     "ticker": "NATL",
     "nasdaqSymbol": "NATL",
     "name": "NCR Atleos Corporation",
@@ -16418,6 +16408,16 @@
     "marketCap": 3672963688.0,
     "country": "United States",
     "ipoYear": "2023"
+  },
+  {
+    "ticker": "BRC",
+    "nasdaqSymbol": "BRC",
+    "name": "Brady Corporation",
+    "sector": "Consumer Discretionary",
+    "industry": "Miscellaneous manufacturing industries",
+    "marketCap": 3669279661.0,
+    "country": "United States",
+    "ipoYear": ""
   },
   {
     "ticker": "JOE",
@@ -16458,6 +16458,16 @@
     "marketCap": 3659631773.0,
     "country": "United States",
     "ipoYear": "2021"
+  },
+  {
+    "ticker": "ASO",
+    "nasdaqSymbol": "ASO",
+    "name": "Academy Sports and Outdoors Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Other Specialty Stores",
+    "marketCap": 3652208167.0,
+    "country": "United States",
+    "ipoYear": "2020"
   },
   {
     "ticker": "WSFS",
@@ -16705,7 +16715,7 @@
     "name": "Thor Industries Inc.",
     "sector": "Industrials",
     "industry": "Homebuilding",
-    "marketCap": 3525059856.0,
+    "marketCap": 3525075855.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -17150,16 +17160,6 @@
     "ipoYear": "2015"
   },
   {
-    "ticker": "UNFI",
-    "nasdaqSymbol": "UNFI",
-    "name": "United Natural Foods Inc.",
-    "sector": "Consumer Discretionary",
-    "industry": "Food Distributors",
-    "marketCap": 3351318450.0,
-    "country": "United States",
-    "ipoYear": "2019"
-  },
-  {
     "ticker": "KEN",
     "nasdaqSymbol": "KEN",
     "name": "Kenon Holdings Ltd. Ordinary Shares",
@@ -17198,6 +17198,16 @@
     "marketCap": 3338747793.0,
     "country": "United States",
     "ipoYear": ""
+  },
+  {
+    "ticker": "UNFI",
+    "nasdaqSymbol": "UNFI",
+    "name": "United Natural Foods Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Food Distributors",
+    "marketCap": 3337196501.0,
+    "country": "United States",
+    "ipoYear": "2019"
   },
   {
     "ticker": "SBLK",
@@ -20380,6 +20390,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "AGXI",
+    "nasdaqSymbol": "AGXI",
+    "name": "Ace Green Holdings Inc.",
+    "sector": "Industrials",
+    "industry": "Environmental Services",
+    "marketCap": 2139397050.0,
+    "country": "United States",
+    "ipoYear": ""
+  },
+  {
     "ticker": "VSTS",
     "nasdaqSymbol": "VSTS",
     "name": "Vestis Corporation",
@@ -20480,16 +20500,6 @@
     "ipoYear": ""
   },
   {
-    "ticker": "NTB",
-    "nasdaqSymbol": "NTB",
-    "name": "Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares",
-    "sector": "Finance",
-    "industry": "Commercial Banks",
-    "marketCap": 2111200000.0,
-    "country": "Bermuda",
-    "ipoYear": "2016"
-  },
-  {
     "ticker": "BKE",
     "nasdaqSymbol": "BKE",
     "name": "Buckle Inc. (The)",
@@ -20558,6 +20568,16 @@
     "marketCap": 2091688055.0,
     "country": "United States",
     "ipoYear": "2026"
+  },
+  {
+    "ticker": "NTB",
+    "nasdaqSymbol": "NTB",
+    "name": "Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares",
+    "sector": "Finance",
+    "industry": "Commercial Banks",
+    "marketCap": 2087682868.0,
+    "country": "Bermuda",
+    "ipoYear": "2016"
   },
   {
     "ticker": "BHE",
@@ -20970,6 +20990,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "DAN",
+    "nasdaqSymbol": "DAN",
+    "name": "Dana Incorporated",
+    "sector": "Consumer Discretionary",
+    "industry": "Auto Parts:O.E.M.",
+    "marketCap": 1978780717.0,
+    "country": "United States",
+    "ipoYear": ""
+  },
+  {
     "ticker": "DRD",
     "nasdaqSymbol": "DRD",
     "name": "DRDGOLD Limited American Depositary Shares",
@@ -21137,16 +21167,6 @@
     "industry": "EDP Services",
     "marketCap": 1934002508.0,
     "country": "Israel",
-    "ipoYear": ""
-  },
-  {
-    "ticker": "DAN",
-    "nasdaqSymbol": "DAN",
-    "name": "Dana Incorporated",
-    "sector": "Consumer Discretionary",
-    "industry": "Auto Parts:O.E.M.",
-    "marketCap": 1932985477.0,
-    "country": "United States",
     "ipoYear": ""
   },
   {
@@ -21386,16 +21406,6 @@
     "sector": "Consumer Discretionary",
     "industry": "Textiles",
     "marketCap": 1863466000.0,
-    "country": "United States",
-    "ipoYear": ""
-  },
-  {
-    "ticker": "CHRN",
-    "nasdaqSymbol": "CHRN",
-    "name": "ChronoScale Holdings Corporation",
-    "sector": "Industrials",
-    "industry": "Industrial Machinery/Components",
-    "marketCap": 1859885833.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -22480,6 +22490,26 @@
     "ipoYear": "2023"
   },
   {
+    "ticker": "CHRN",
+    "nasdaqSymbol": "CHRN",
+    "name": "ChronoScale Holdings Corporation",
+    "sector": "Industrials",
+    "industry": "Industrial Machinery/Components",
+    "marketCap": 1646504833.0,
+    "country": "United States",
+    "ipoYear": ""
+  },
+  {
+    "ticker": "BFC",
+    "nasdaqSymbol": "BFC",
+    "name": "Bank First Corporation",
+    "sector": "Finance",
+    "industry": "Major Banks",
+    "marketCap": 1642888476.0,
+    "country": "United States",
+    "ipoYear": ""
+  },
+  {
     "ticker": "PRKS",
     "nasdaqSymbol": "PRKS",
     "name": "United Parks & Resorts Inc.",
@@ -23540,16 +23570,6 @@
     "ipoYear": "1992"
   },
   {
-    "ticker": "BFC",
-    "nasdaqSymbol": "BFC",
-    "name": "Bank First Corporation",
-    "sector": "Finance",
-    "industry": "Major Banks",
-    "marketCap": 1458074476.0,
-    "country": "United States",
-    "ipoYear": ""
-  },
-  {
     "ticker": "SVV",
     "nasdaqSymbol": "SVV",
     "name": "Savers Value Village Inc.",
@@ -23935,7 +23955,7 @@
     "name": "Nexa Resources S.A. Common Shares",
     "sector": "Basic Materials",
     "industry": "Metal Mining",
-    "marketCap": 1375379015.0,
+    "marketCap": 1375374975.0,
     "country": "Luxembourg",
     "ipoYear": "2017"
   },
@@ -24730,6 +24750,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "ASST",
+    "nasdaqSymbol": "ASST",
+    "name": "Strive Inc. Class A",
+    "sector": "Finance",
+    "industry": "Finance: Consumer Services",
+    "marketCap": 1249132945.0,
+    "country": "United States",
+    "ipoYear": "2023"
+  },
+  {
     "ticker": "SEDG",
     "nasdaqSymbol": "SEDG",
     "name": "SolarEdge Technologies Inc.",
@@ -24738,16 +24768,6 @@
     "marketCap": 1248813468.0,
     "country": "Israel",
     "ipoYear": "2015"
-  },
-  {
-    "ticker": "ASST",
-    "nasdaqSymbol": "ASST",
-    "name": "Strive Inc. Class A",
-    "sector": "Finance",
-    "industry": "Finance: Consumer Services",
-    "marketCap": 1247596124.0,
-    "country": "United States",
-    "ipoYear": "2023"
   },
   {
     "ticker": "JBLU",
