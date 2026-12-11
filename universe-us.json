@@ -45,7 +45,7 @@
     "name": "NVIDIA Corporation",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "marketCap": 3024791000000.0,
+    "marketCap": 3012240000000.0,
     "country": "United States",
     "ipoYear": "1999"
   },
@@ -285,7 +285,7 @@
     "name": "Costco Wholesale Corporation",
     "sector": "Consumer Discretionary",
     "industry": "Department/Specialty Retail Stores",
-    "marketCap": 472907641253.0,
+    "marketCap": 473636171736.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -4105,7 +4105,7 @@
     "name": "Everpure Inc. Class A common stock",
     "sector": "Technology",
     "industry": "Electronic Components",
-    "marketCap": 36361757629.0,
+    "marketCap": 36513207787.0,
     "country": "United States",
     "ipoYear": "2015"
   },
@@ -4800,16 +4800,6 @@
     "ipoYear": ""
   },
   {
-    "ticker": "CPRT",
-    "nasdaqSymbol": "CPRT",
-    "name": "Copart Inc. (DE)",
-    "sector": "Consumer Discretionary",
-    "industry": "Retail-Auto Dealers and Gas Stations",
-    "marketCap": 29579250051.0,
-    "country": "United States",
-    "ipoYear": "1994"
-  },
-  {
     "ticker": "DG",
     "nasdaqSymbol": "DG",
     "name": "Dollar General Corporation",
@@ -5018,6 +5008,16 @@
     "marketCap": 27975451812.0,
     "country": "United States",
     "ipoYear": ""
+  },
+  {
+    "ticker": "CPRT",
+    "nasdaqSymbol": "CPRT",
+    "name": "Copart Inc. (DE)",
+    "sector": "Consumer Discretionary",
+    "industry": "Retail-Auto Dealers and Gas Stations",
+    "marketCap": 27851339709.0,
+    "country": "United States",
+    "ipoYear": "1994"
   },
   {
     "ticker": "CINF",
@@ -5460,6 +5460,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "CRWV",
+    "nasdaqSymbol": "CRWV",
+    "name": "CoreWeave Inc. Class A",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 24738113055.0,
+    "country": "United States",
+    "ipoYear": "2025"
+  },
+  {
     "ticker": "FLEX",
     "nasdaqSymbol": "FLEX",
     "name": "Flex Ltd. Ordinary Shares",
@@ -5488,16 +5498,6 @@
     "marketCap": 24455638552.0,
     "country": "United States",
     "ipoYear": ""
-  },
-  {
-    "ticker": "CRWV",
-    "nasdaqSymbol": "CRWV",
-    "name": "CoreWeave Inc. Class A",
-    "sector": "Technology",
-    "industry": "Computer Software: Prepackaged Software",
-    "marketCap": 24430603055.0,
-    "country": "United States",
-    "ipoYear": "2025"
   },
   {
     "ticker": "CBRS",
@@ -5720,16 +5720,6 @@
     "ipoYear": "1997"
   },
   {
-    "ticker": "ARXS",
-    "nasdaqSymbol": "ARXS",
-    "name": "Arxis Inc. Class A",
-    "sector": "Industrials",
-    "industry": "Military/Government/Technical",
-    "marketCap": 22470760636.0,
-    "country": "United States",
-    "ipoYear": "2026"
-  },
-  {
     "ticker": "BNTX",
     "nasdaqSymbol": "BNTX",
     "name": "BioNTech SE American Depositary Share",
@@ -5748,6 +5738,16 @@
     "marketCap": 22356145000.0,
     "country": "Canada",
     "ipoYear": "2001"
+  },
+  {
+    "ticker": "ARXS",
+    "nasdaqSymbol": "ARXS",
+    "name": "Arxis Inc. Class A",
+    "sector": "Industrials",
+    "industry": "Military/Government/Technical",
+    "marketCap": 22270106834.0,
+    "country": "United States",
+    "ipoYear": "2026"
   },
   {
     "ticker": "AMRZ",
@@ -7060,6 +7060,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "RIVN",
+    "nasdaqSymbol": "RIVN",
+    "name": "Rivian Automotive Inc. Class A",
+    "sector": "Industrials",
+    "industry": "Auto Manufacturing",
+    "marketCap": 16297947329.0,
+    "country": "United States",
+    "ipoYear": "2021"
+  },
+  {
     "ticker": "LYB",
     "nasdaqSymbol": "LYB",
     "name": "LyondellBasell Industries NV Ordinary Shares Class A (Netherlands)",
@@ -7128,16 +7138,6 @@
     "marketCap": 16114536005.0,
     "country": "Canada",
     "ipoYear": ""
-  },
-  {
-    "ticker": "RIVN",
-    "nasdaqSymbol": "RIVN",
-    "name": "Rivian Automotive Inc. Class A",
-    "sector": "Industrials",
-    "industry": "Auto Manufacturing",
-    "marketCap": 16077589148.0,
-    "country": "United States",
-    "ipoYear": "2021"
   },
   {
     "ticker": "CACI",
@@ -7960,6 +7960,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "SAIL",
+    "nasdaqSymbol": "SAIL",
+    "name": "SailPoint Inc.",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 13453897042.0,
+    "country": "United States",
+    "ipoYear": "2025"
+  },
+  {
     "ticker": "TIGO",
     "nasdaqSymbol": "TIGO",
     "name": "Millicom International Cellular S.A.",
@@ -8008,16 +8018,6 @@
     "marketCap": 13358450318.0,
     "country": "United States",
     "ipoYear": "2013"
-  },
-  {
-    "ticker": "SAIL",
-    "nasdaqSymbol": "SAIL",
-    "name": "SailPoint Inc.",
-    "sector": "Technology",
-    "industry": "Computer Software: Prepackaged Software",
-    "marketCap": 13350768538.0,
-    "country": "United States",
-    "ipoYear": "2025"
   },
   {
     "ticker": "MAA",
@@ -9210,6 +9210,16 @@
     "ipoYear": "2007"
   },
   {
+    "ticker": "LTH",
+    "nasdaqSymbol": "LTH",
+    "name": "Life Time Group Holdings Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels/Resorts",
+    "marketCap": 10512967895.0,
+    "country": "United States",
+    "ipoYear": "2021"
+  },
+  {
     "ticker": "HRL",
     "nasdaqSymbol": "HRL",
     "name": "Hormel Foods Corporation",
@@ -9298,16 +9308,6 @@
     "marketCap": 10378654903.0,
     "country": "China",
     "ipoYear": "2020"
-  },
-  {
-    "ticker": "CHWY",
-    "nasdaqSymbol": "CHWY",
-    "name": "Chewy Inc. Class A",
-    "sector": "Consumer Discretionary",
-    "industry": "Catalog/Specialty Distribution",
-    "marketCap": 10363694115.0,
-    "country": "United States",
-    "ipoYear": "2019"
   },
   {
     "ticker": "EGP",
@@ -9420,14 +9420,14 @@
     "ipoYear": ""
   },
   {
-    "ticker": "LTH",
-    "nasdaqSymbol": "LTH",
-    "name": "Life Time Group Holdings Inc.",
+    "ticker": "CHWY",
+    "nasdaqSymbol": "CHWY",
+    "name": "Chewy Inc. Class A",
     "sector": "Consumer Discretionary",
-    "industry": "Hotels/Resorts",
-    "marketCap": 10129617895.0,
+    "industry": "Catalog/Specialty Distribution",
+    "marketCap": 10129092439.0,
     "country": "United States",
-    "ipoYear": "2021"
+    "ipoYear": "2019"
   },
   {
     "ticker": "ALSN",
@@ -9500,16 +9500,6 @@
     "ipoYear": ""
   },
   {
-    "ticker": "IAG",
-    "nasdaqSymbol": "IAG",
-    "name": "Iamgold Corporation Ordinary Shares",
-    "sector": "Basic Materials",
-    "industry": "Precious Metals",
-    "marketCap": 9982420500.0,
-    "country": "Canada",
-    "ipoYear": ""
-  },
-  {
     "ticker": "TX",
     "nasdaqSymbol": "TX",
     "name": "Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares USD1.00 par value)",
@@ -9548,6 +9538,16 @@
     "marketCap": 9940553551.0,
     "country": "United States",
     "ipoYear": "1997"
+  },
+  {
+    "ticker": "IAG",
+    "nasdaqSymbol": "IAG",
+    "name": "Iamgold Corporation Ordinary Shares",
+    "sector": "Basic Materials",
+    "industry": "Precious Metals",
+    "marketCap": 9920844132.0,
+    "country": "Canada",
+    "ipoYear": ""
   },
   {
     "ticker": "CTRE",
@@ -10085,7 +10085,7 @@
     "name": "UMB Financial Corporation",
     "sector": "Finance",
     "industry": "Major Banks",
-    "marketCap": 8990515181.0,
+    "marketCap": 8990857980.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -11345,7 +11345,7 @@
     "name": "AeroVironment Inc.",
     "sector": "Industrials",
     "industry": "Aerospace",
-    "marketCap": 7099652069.0,
+    "marketCap": 7099231153.0,
     "country": "United States",
     "ipoYear": "2007"
   },
@@ -11685,7 +11685,7 @@
     "name": "ESCO Technologies Inc.",
     "sector": "Telecommunications",
     "industry": "Telecommunications Equipment",
-    "marketCap": 6804416422.0,
+    "marketCap": 6811024832.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -11915,7 +11915,7 @@
     "name": "The Campbell's Company",
     "sector": "Consumer Staples",
     "industry": "Packaged Foods",
-    "marketCap": 6561163246.0,
+    "marketCap": 6577375508.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -13015,7 +13015,7 @@
     "name": "NewJersey Resources Corporation",
     "sector": "Utilities",
     "industry": "Oil/Gas Transmission",
-    "marketCap": 5572221096.0,
+    "marketCap": 5572771644.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -14345,7 +14345,7 @@
     "name": "Vail Resorts Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Services-Misc. Amusement & Recreation",
-    "marketCap": 4730789630.0,
+    "marketCap": 4731011351.0,
     "country": "United States",
     "ipoYear": "1997"
   },
@@ -16210,6 +16210,16 @@
     "ipoYear": "2014"
   },
   {
+    "ticker": "KFY",
+    "nasdaqSymbol": "KFY",
+    "name": "Korn Ferry",
+    "sector": "Consumer Discretionary",
+    "industry": "Diversified Commercial Services",
+    "marketCap": 3662786735.0,
+    "country": "United States",
+    "ipoYear": "1999"
+  },
+  {
     "ticker": "IRTC",
     "nasdaqSymbol": "IRTC",
     "name": "iRhythm Holdings Inc.",
@@ -16238,16 +16248,6 @@
     "marketCap": 3660991969.0,
     "country": "United States",
     "ipoYear": "2017"
-  },
-  {
-    "ticker": "KFY",
-    "nasdaqSymbol": "KFY",
-    "name": "Korn Ferry",
-    "sector": "Consumer Discretionary",
-    "industry": "Diversified Commercial Services",
-    "marketCap": 3660353314.0,
-    "country": "United States",
-    "ipoYear": "1999"
   },
   {
     "ticker": "OGN",
@@ -18050,6 +18050,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "ATEN",
+    "nasdaqSymbol": "ATEN",
+    "name": "A10 Networks Inc.",
+    "sector": "Telecommunications",
+    "industry": "Computer Communications Equipment",
+    "marketCap": 2952607664.0,
+    "country": "United States",
+    "ipoYear": "2014"
+  },
+  {
     "ticker": "RSI",
     "nasdaqSymbol": "RSI",
     "name": "Rush Street Interactive Inc. Class A",
@@ -18338,16 +18348,6 @@
     "marketCap": 2850443939.0,
     "country": "United States",
     "ipoYear": "2004"
-  },
-  {
-    "ticker": "ATEN",
-    "nasdaqSymbol": "ATEN",
-    "name": "A10 Networks Inc.",
-    "sector": "Telecommunications",
-    "industry": "Computer Communications Equipment",
-    "marketCap": 2846738161.0,
-    "country": "United States",
-    "ipoYear": "2014"
   },
   {
     "ticker": "IHS",
@@ -19400,12 +19400,12 @@
     "ipoYear": "1999"
   },
   {
-    "ticker": "WLYB",
-    "nasdaqSymbol": "WLYB",
-    "name": "John Wiley & Sons Inc.",
-    "sector": "Consumer Discretionary",
-    "industry": "Books",
-    "marketCap": 2434621776.0,
+    "ticker": "ONDS",
+    "nasdaqSymbol": "ONDS",
+    "name": "Ondas Inc.",
+    "sector": "Technology",
+    "industry": "Radio And Television Broadcasting And Communications Equipment",
+    "marketCap": 2435256887.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -19438,26 +19438,6 @@
     "marketCap": 2430000000.0,
     "country": "United States",
     "ipoYear": "2026"
-  },
-  {
-    "ticker": "ONDS",
-    "nasdaqSymbol": "ONDS",
-    "name": "Ondas Inc.",
-    "sector": "Technology",
-    "industry": "Radio And Television Broadcasting And Communications Equipment",
-    "marketCap": 2428199440.0,
-    "country": "United States",
-    "ipoYear": ""
-  },
-  {
-    "ticker": "WLY",
-    "nasdaqSymbol": "WLY",
-    "name": "John Wiley & Sons Inc.",
-    "sector": "Consumer Discretionary",
-    "industry": "Books",
-    "marketCap": 2425991966.0,
-    "country": "United States",
-    "ipoYear": ""
   },
   {
     "ticker": "TOWN",
@@ -19500,6 +19480,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "WLYB",
+    "nasdaqSymbol": "WLYB",
+    "name": "John Wiley & Sons Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Books",
+    "marketCap": 2415417441.0,
+    "country": "United States",
+    "ipoYear": ""
+  },
+  {
     "ticker": "FG",
     "nasdaqSymbol": "FG",
     "name": "F&G Annuities & Life Inc.",
@@ -19516,6 +19506,16 @@
     "sector": "Finance",
     "industry": "Major Banks",
     "marketCap": 2412079541.0,
+    "country": "United States",
+    "ipoYear": ""
+  },
+  {
+    "ticker": "WLY",
+    "nasdaqSymbol": "WLY",
+    "name": "John Wiley & Sons Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Books",
+    "marketCap": 2406855703.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -20795,7 +20795,7 @@
     "name": "UMB Financial Corporation Depositary Shares Each Representing a 1/400th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series B",
     "sector": "Finance",
     "industry": "Major Banks",
-    "marketCap": 1967173635.0,
+    "marketCap": 1967248641.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -23080,6 +23080,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "VOR",
+    "nasdaqSymbol": "VOR",
+    "name": "Vor Biopharma Inc.",
+    "sector": "Health Care",
+    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+    "marketCap": 1488790640.0,
+    "country": "United States",
+    "ipoYear": "2021"
+  },
+  {
     "ticker": "GENI",
     "nasdaqSymbol": "GENI",
     "name": "Genius Sports Limited Ordinary Shares",
@@ -23180,6 +23190,16 @@
     "ipoYear": "1992"
   },
   {
+    "ticker": "MESO",
+    "nasdaqSymbol": "MESO",
+    "name": "Mesoblast Limited American Depositary Shares",
+    "sector": "Health Care",
+    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+    "marketCap": 1476721010.0,
+    "country": "Australia",
+    "ipoYear": "2015"
+  },
+  {
     "ticker": "FRA",
     "nasdaqSymbol": "FRA",
     "name": "Blackrock Floating Rate Income Strategies Fund Inc",
@@ -23228,16 +23248,6 @@
     "marketCap": 1472755928.0,
     "country": "United States",
     "ipoYear": "2005"
-  },
-  {
-    "ticker": "MESO",
-    "nasdaqSymbol": "MESO",
-    "name": "Mesoblast Limited American Depositary Shares",
-    "sector": "Health Care",
-    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
-    "marketCap": 1472560061.0,
-    "country": "Australia",
-    "ipoYear": "2015"
   },
   {
     "ticker": "TCBK",
@@ -23468,16 +23478,6 @@
     "marketCap": 1428801572.0,
     "country": "Greece",
     "ipoYear": ""
-  },
-  {
-    "ticker": "VOR",
-    "nasdaqSymbol": "VOR",
-    "name": "Vor Biopharma Inc.",
-    "sector": "Health Care",
-    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
-    "marketCap": 1428348498.0,
-    "country": "United States",
-    "ipoYear": "2021"
   },
   {
     "ticker": "PRSU",
@@ -25685,7 +25685,7 @@
     "name": "The Simply Good Foods Company",
     "sector": "Consumer Staples",
     "industry": "Packaged Foods",
-    "marketCap": 1069270814.0,
+    "marketCap": 1070994201.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -26148,5 +26148,15 @@
     "marketCap": 1002895427.0,
     "country": "United States",
     "ipoYear": "2006"
+  },
+  {
+    "ticker": "ODC",
+    "nasdaqSymbol": "ODC",
+    "name": "Oil-Dri Corporation Of America",
+    "sector": "Consumer Discretionary",
+    "industry": "Miscellaneous manufacturing industries",
+    "marketCap": 1002794883.0,
+    "country": "United States",
+    "ipoYear": ""
   }
 ]
