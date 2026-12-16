@@ -2235,7 +2235,7 @@
     "name": "DoorDash Inc. Class A",
     "sector": "Consumer Discretionary",
     "industry": "Business Services",
-    "marketCap": 73143749052.0,
+    "marketCap": 73148114092.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -2870,16 +2870,6 @@
     "ipoYear": "2022"
   },
   {
-    "ticker": "HPE",
-    "nasdaqSymbol": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "sector": "Technology",
-    "industry": "Retail: Computer Software & Peripheral Equipment",
-    "marketCap": 56616372824.0,
-    "country": "United States",
-    "ipoYear": "2015"
-  },
-  {
     "ticker": "MPLX",
     "nasdaqSymbol": "MPLX",
     "name": "MPLX LP Common Units Representing Limited Partner Interests",
@@ -2898,6 +2888,16 @@
     "marketCap": 56235281536.0,
     "country": "Ireland",
     "ipoYear": ""
+  },
+  {
+    "ticker": "HPE",
+    "nasdaqSymbol": "HPE",
+    "name": "Hewlett Packard Enterprise Company",
+    "sector": "Technology",
+    "industry": "Retail: Computer Software & Peripheral Equipment",
+    "marketCap": 56024052269.0,
+    "country": "United States",
+    "ipoYear": "2015"
   },
   {
     "ticker": "O",
@@ -4617,7 +4617,7 @@
     "industry": "Agricultural Chemicals",
     "marketCap": 30690479823.0,
     "country": "Canada",
-    "ipoYear": "2004"
+    "ipoYear": "2018"
   },
   {
     "ticker": "LH",
@@ -4785,7 +4785,7 @@
     "name": "EQT Corporation",
     "sector": "Energy",
     "industry": "Oil & Gas Production",
-    "marketCap": 29012962620.0,
+    "marketCap": 29012982471.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -5415,7 +5415,7 @@
     "name": "Super Micro Computer Inc. Depositary Shares representing a 1/20th Interest in a Share of 7% Series A Mandatory Convertible Preferred Stock",
     "sector": "Technology",
     "industry": "Computer Manufacturing",
-    "marketCap": 24648511252.0,
+    "marketCap": 24732294166.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -7660,6 +7660,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "SMCI",
+    "nasdaqSymbol": "SMCI",
+    "name": "Super Micro Computer Inc.",
+    "sector": "Technology",
+    "industry": "Computer Manufacturing",
+    "marketCap": 13943748623.0,
+    "country": "United States",
+    "ipoYear": "2020"
+  },
+  {
     "ticker": "SAIL",
     "nasdaqSymbol": "SAIL",
     "name": "SailPoint Inc.",
@@ -7688,16 +7698,6 @@
     "marketCap": 13908182127.0,
     "country": "United States",
     "ipoYear": "2019"
-  },
-  {
-    "ticker": "SMCI",
-    "nasdaqSymbol": "SMCI",
-    "name": "Super Micro Computer Inc.",
-    "sector": "Technology",
-    "industry": "Computer Manufacturing",
-    "marketCap": 13896512896.0,
-    "country": "United States",
-    "ipoYear": "2020"
   },
   {
     "ticker": "PAAS",
@@ -10190,6 +10190,16 @@
     "ipoYear": "2016"
   },
   {
+    "ticker": "SATA",
+    "nasdaqSymbol": "SATA",
+    "name": "Strive Inc. Variable Rate Series A Perpetual Preferred Stock",
+    "sector": "Finance",
+    "industry": "Finance: Consumer Services",
+    "marketCap": 8644494856.0,
+    "country": "United States",
+    "ipoYear": ""
+  },
+  {
     "ticker": "TTEK",
     "nasdaqSymbol": "TTEK",
     "name": "Tetra Tech Inc.",
@@ -10226,16 +10236,6 @@
     "sector": "Industrials",
     "industry": "Plastic Products",
     "marketCap": 8584769561.0,
-    "country": "United States",
-    "ipoYear": ""
-  },
-  {
-    "ticker": "SATA",
-    "nasdaqSymbol": "SATA",
-    "name": "Strive Inc. Variable Rate Series A Perpetual Preferred Stock",
-    "sector": "Finance",
-    "industry": "Finance: Consumer Services",
-    "marketCap": 8571327802.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -10450,6 +10450,16 @@
     "ipoYear": "2018"
   },
   {
+    "ticker": "SATS",
+    "nasdaqSymbol": "SATS",
+    "name": "Strive Inc. 15% Series A Perpetual SATS Preferred Stock",
+    "sector": "Finance",
+    "industry": "Finance: Consumer Services",
+    "marketCap": 8166107686.0,
+    "country": "United States",
+    "ipoYear": ""
+  },
+  {
     "ticker": "NCLH",
     "nasdaqSymbol": "NCLH",
     "name": "Norwegian Cruise Line Holdings Ltd. Ordinary Shares",
@@ -10476,16 +10486,6 @@
     "sector": "Industrials",
     "industry": "Industrial Machinery/Components",
     "marketCap": 8103576966.0,
-    "country": "United States",
-    "ipoYear": ""
-  },
-  {
-    "ticker": "SATS",
-    "nasdaqSymbol": "SATS",
-    "name": "Strive Inc. 15% Series A Perpetual SATS Preferred Stock",
-    "sector": "Finance",
-    "industry": "Finance: Consumer Services",
-    "marketCap": 8096989704.0,
     "country": "United States",
     "ipoYear": ""
   },
@@ -17050,16 +17050,6 @@
     "ipoYear": "2017"
   },
   {
-    "ticker": "POST",
-    "nasdaqSymbol": "POST",
-    "name": "Post Holdings Inc.",
-    "sector": "Consumer Staples",
-    "industry": "Packaged Foods",
-    "marketCap": 3208459497.0,
-    "country": "United States",
-    "ipoYear": "2012"
-  },
-  {
     "ticker": "GRDN",
     "nasdaqSymbol": "GRDN",
     "name": "Guardian Pharmacy Services Inc. Class A",
@@ -17068,6 +17058,16 @@
     "marketCap": 3205074762.0,
     "country": "United States",
     "ipoYear": "2024"
+  },
+  {
+    "ticker": "POST",
+    "nasdaqSymbol": "POST",
+    "name": "Post Holdings Inc.",
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods",
+    "marketCap": 3203824586.0,
+    "country": "United States",
+    "ipoYear": "2012"
   },
   {
     "ticker": "OLED",
@@ -19570,6 +19570,16 @@
     "ipoYear": "2005"
   },
   {
+    "ticker": "DGII",
+    "nasdaqSymbol": "DGII",
+    "name": "Digi International Inc.",
+    "sector": "Telecommunications",
+    "industry": "Computer Communications Equipment",
+    "marketCap": 2327093479.0,
+    "country": "United States",
+    "ipoYear": "1989"
+  },
+  {
     "ticker": "DXPE",
     "nasdaqSymbol": "DXPE",
     "name": "DXP Enterprises Inc.",
@@ -19618,16 +19628,6 @@
     "marketCap": 2315369073.0,
     "country": "United States",
     "ipoYear": "2018"
-  },
-  {
-    "ticker": "DGII",
-    "nasdaqSymbol": "DGII",
-    "name": "Digi International Inc.",
-    "sector": "Telecommunications",
-    "industry": "Computer Communications Equipment",
-    "marketCap": 2314183264.0,
-    "country": "United States",
-    "ipoYear": "1989"
   },
   {
     "ticker": "TOWN",
@@ -20438,6 +20438,16 @@
     "marketCap": 2040261896.0,
     "country": "United States",
     "ipoYear": "2021"
+  },
+  {
+    "ticker": "TRLN",
+    "nasdaqSymbol": "TRLN",
+    "name": "Treeline Biosciences Inc.",
+    "sector": "Industrials",
+    "industry": "Biotechnology: Laboratory Analytical Instruments",
+    "marketCap": 2034964000.0,
+    "country": "United States",
+    "ipoYear": "2011"
   },
   {
     "ticker": "ATEX",
@@ -22990,6 +23000,16 @@
     "ipoYear": "1991"
   },
   {
+    "ticker": "KMTS",
+    "nasdaqSymbol": "KMTS",
+    "name": "Kestra Medical Technologies Ltd.",
+    "sector": "Health Care",
+    "industry": "Medical/Dental Instruments",
+    "marketCap": 1475246630.0,
+    "country": "United States",
+    "ipoYear": "2025"
+  },
+  {
     "ticker": "BY",
     "nasdaqSymbol": "BY",
     "name": "Byline Bancorp Inc.",
@@ -23080,16 +23100,6 @@
     "ipoYear": "2019"
   },
   {
-    "ticker": "KMTS",
-    "nasdaqSymbol": "KMTS",
-    "name": "Kestra Medical Technologies Ltd.",
-    "sector": "Health Care",
-    "industry": "Medical/Dental Instruments",
-    "marketCap": 1459859595.0,
-    "country": "United States",
-    "ipoYear": "2025"
-  },
-  {
     "ticker": "RDW",
     "nasdaqSymbol": "RDW",
     "name": "Redwire Corporation",
@@ -23138,16 +23148,6 @@
     "marketCap": 1450579199.0,
     "country": "United States",
     "ipoYear": "1998"
-  },
-  {
-    "ticker": "IBTG",
-    "nasdaqSymbol": "IBTG",
-    "name": "iShares iBonds Dec 2026 Term Treasury ETF",
-    "sector": "Unknown",
-    "industry": "Unknown",
-    "marketCap": 1446064393.0,
-    "country": "United States",
-    "ipoYear": ""
   },
   {
     "ticker": "BKT",
@@ -25680,6 +25680,16 @@
     "ipoYear": ""
   },
   {
+    "ticker": "ASST",
+    "nasdaqSymbol": "ASST",
+    "name": "Strive Inc. Class A",
+    "sector": "Finance",
+    "industry": "Finance: Consumer Services",
+    "marketCap": 1061220058.0,
+    "country": "United States",
+    "ipoYear": "2023"
+  },
+  {
     "ticker": "HTFC",
     "nasdaqSymbol": "HTFC",
     "name": "Horizon Technology Finance Corporation 6.25% Notes due 2027",
@@ -25728,16 +25738,6 @@
     "marketCap": 1052623593.0,
     "country": "Bermuda",
     "ipoYear": ""
-  },
-  {
-    "ticker": "ASST",
-    "nasdaqSymbol": "ASST",
-    "name": "Strive Inc. Class A",
-    "sector": "Finance",
-    "industry": "Finance: Consumer Services",
-    "marketCap": 1052237885.0,
-    "country": "United States",
-    "ipoYear": "2023"
   },
   {
     "ticker": "RDVT",
