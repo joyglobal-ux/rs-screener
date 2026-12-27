@@ -369,6 +369,8 @@ def build_groups(market: str, ohlcv: dict[str, pd.DataFrame], universe: list[dic
     else:
         counts: dict[str, int] = {}
         for u in universe:
+            if u["ticker"] not in ohlcv:     # n = names actually on the list (same rule as KR)
+                continue
             g = us_group_of(u.get("sector") or "", u.get("industry") or "")
             if g:
                 group_of_stock[u["ticker"]] = g

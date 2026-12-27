@@ -12,6 +12,7 @@ import json
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -113,36 +114,52 @@ def to_yahoo(code: str, market: str) -> str:
 
 
 _UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"}
-_GROUP_RE = re.compile(r"sise_group_detail\.naver\?type=upjong&no=(\d+)\">([^<]+)<")
-_CODE_RE = re.compile(r"/item/main\.naver\?code=(\d{6})")
+WICS_API = "https://m.stock.naver.com/api/stocks/industry"
 
 
 def scrape_wics_map() -> dict[str, str]:
-    """Scrape Naver's 업종(WICS) groups → {6-digit code: sector name}.
+    """Naver's 업종(WICS) groups → {6-character code: sector name}.
 
     Naver's 업종 = WISE Industry Classification (WICS), which groups by investment
     theme — e.g. "반도체와반도체장비" holds chipmakers AND equipment makers (주성·
     피에스케이·테스), unlike KSIC which buries equipment under 특수목적용기계. ~79
-    group pages cover every listed name, names included.
+    groups cover every listed name, each in exactly one group.
+
+    Source = the JSON API behind Naver's mobile/new site. The old HTML pages
+    (finance.naver.com/sise/sise_group*.naver) redirect to a script-rendered page since
+    autumn 2026, so there is nothing to parse there any more.
     """
-    base = "https://finance.naver.com/sise/sise_group.naver?type=upjong"
-    listing = requests.get(base, headers=_UA, timeout=20).content.decode("euc-kr", "replace")
-    groups = _GROUP_RE.findall(listing)
-    if not groups:
-        raise RuntimeError("Naver 업종 목록 파싱 실패")
+    def get(path: str, page: int) -> dict:
+        for attempt in range(3):
+            try:
+                r = requests.get(WICS_API + path, headers=_UA, timeout=20, params={"page": page, "pageSize": 100})
+                r.raise_for_status()
+                return r.json()
+            except Exception:  # noqa: BLE001
+                if attempt == 2:
+                    raise
+                time.sleep(2 * (attempt + 1))
+
+    def pages(path: str, key: str) -> list[dict]:
+        rows, page = [], 1
+        while True:
+            d = get(path, page)
+            rows += d[key]
+            if len(rows) >= d["totalCount"]:
+                return rows
+            if not d[key]:
+                raise RuntimeError(f"Naver 업종 {path or '목록'}: {len(rows)}/{d['totalCount']}개만 받음")
+            page += 1
+
+    # All or nothing: a map with a group missing would silently push its names to the KSIC fallback.
+    groups = pages("", "groups")
+    with ThreadPoolExecutor(4) as ex:
+        members = list(ex.map(lambda g: pages(f"/{g['no']}", "stocks"), groups))
     out: dict[str, str] = {}
-    for no, name in groups:
-        name = name.strip()
-        url = f"https://finance.naver.com/sise/sise_group_detail.naver?type=upjong&no={no}"
-        try:
-            html = requests.get(url, headers=_UA, timeout=20).content.decode("euc-kr", "replace")
-        except Exception as e:  # noqa: BLE001
-            print(f"  WICS group {no} {name} 실패: {e}", file=sys.stderr)
-            continue
-        for code in _CODE_RE.findall(html):
-            out.setdefault(code, name)   # first (= its own group) wins
-        time.sleep(0.3)
-    if len(out) < 500:
+    for g, stocks in zip(groups, members):
+        for s in stocks:
+            out.setdefault(s["itemCode"], g["name"].strip())
+    if len(out) < 2000:
         raise RuntimeError(f"WICS 맵이 너무 작음({len(out)}) — 스크랩 불완전")
     return out
 
@@ -152,7 +169,7 @@ def load_or_refresh_wics_map() -> dict[str, str]:
     failure falls back to the existing cache (or {}), so the daily run never
     breaks on a Naver hiccup — codes missing from the map use the KSIC classifier.
     """
-    cached, fresh = {}, False
+    blob, cached, fresh = {}, {}, False
     if WICS_MAP.exists():
         try:
             blob = json.loads(WICS_MAP.read_text(encoding="utf-8"))
@@ -174,7 +191,7 @@ def load_or_refresh_wics_map() -> dict[str, str]:
         print(f"WICS 맵 재스크랩 완료 ({len(m)}종목) → {WICS_MAP.name}", file=sys.stderr)
         return m
     except Exception as e:  # noqa: BLE001
-        print(f"WICS 스크랩 실패({e}) — 캐시 {len(cached)}종목으로 폴백", file=sys.stderr)
+        print(f"::warning::WICS 스크랩 실패({e}) — {blob.get('scrapedAt', '?')} 캐시 {len(cached)}종목으로 폴백", file=sys.stderr)
         return cached
 
 

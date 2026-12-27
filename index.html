@@ -1724,6 +1724,7 @@ function setMarket(m){
     `<b>${esc(DATA.market.label)}</b> · 기준일 <b>${DATA.asOf}</b> · <b>${DATA.count.toLocaleString()}</b>개 종목 · `+
     `시총 ≥ ${esc(DATA.market.minMarketCapLabel)} · 분할조정 주가수익률(배당 제외) · `+
     `<span title="${DATA.generatedAt}">갱신 ${DATA.generatedAt.slice(0,10)}</span>`+
+    (DATA.universe?.fallback ? ` · <span title="${esc(DATA.universe.note)}">종목 구성 ${DATA.universe.asOf} 기준</span>` : "")+
     (DATA.scoreBasis ? `<br><b>RS점수</b> = ${esc(DATA.scoreBasis)} → 1~99 (99=최강)` : "")+
     (DATA.scoreShortBasis ? `<br><b>단기RS</b> = ${esc(DATA.scoreShortBasis)} → 1~99` : "")+
     (DATA.signalsBasis ? `<br>${esc(DATA.signalsBasis)}` : "");

@@ -532,6 +532,62 @@ def download_yahoo_frames(tickers: list[str], start: str, quiet: bool = False) -
     return frames, failed
 
 
+STALE_BAR_DAYS = 7   # no bar for this many calendar days before asOf = delisted/acquired
+
+
+def roll_universe_forward(meta: list[dict], results: dict, frames: dict[str, pd.DataFrame],
+                          as_of: str, min_cap: float) -> tuple[dict, set[str]]:
+    """US: bring market caps from an older universe (Nasdaq down, see
+    fetch_universe_us.py) to asOf, in place: cap × close(asOf) / close(capAsOf).
+
+    Returns (the payload's "universe" block, tickers to leave out — fell below the cap
+    cut, or stopped trading since). With a same-day universe nothing changes.
+    """
+    sessions = max(frames.values(), key=len).index
+    as_of_ts = pd.Timestamp(as_of)
+
+    def session(day: str) -> pd.Timestamp:
+        past = sessions[sessions <= pd.Timestamp(day)]
+        return past[-1] if len(past) else pd.Timestamp(day)
+
+    below, gone, unscaled = [], [], []
+    for m in meta:
+        t = m["ticker"]
+        if t not in results or "capAsOf" not in m:
+            continue
+        cap_day = session(m["capAsOf"])
+        if cap_day >= as_of_ts:
+            continue
+        if pd.Timestamp(results[t]["lastDate"]) < as_of_ts - pd.Timedelta(days=STALE_BAR_DAYS):
+            gone.append(t)
+            continue
+        close = frames[t]["Close"].dropna()
+        then = close.asof(cap_day)
+        if pd.isna(then) or then <= 0:
+            unscaled.append(t)
+            continue
+        m["marketCap"] = round(m["marketCap"] * float(close.asof(as_of_ts)) / float(then))
+        if m["marketCap"] < min_cap:
+            below.append(t)
+
+    base = max((session(m["capAsOf"]) for m in meta if m.get("source") != "yahoo" and "capAsOf" in m), default=None)
+    fallback = base is not None and base < as_of_ts
+    info = {
+        "source": "Nasdaq screener",
+        "asOf": base.strftime("%Y-%m-%d") if base is not None else None,
+        "fallback": fallback,
+        "addedFromYahoo": sum(1 for m in meta if m.get("source") == "yahoo" and m["ticker"] in results
+                              and m["ticker"] not in below and m["ticker"] not in gone),
+    }
+    if fallback:
+        info["note"] = "나스닥 조회 실패로 이전 유니버스 사용 · 시총 = 유니버스 기준일 시총 × 이후 주가 변화 · 신규 종목은 Yahoo 스크리너로 보충"
+        print(f"::warning::US universe is from {info['asOf']} (prices {as_of}): caps rolled forward by price, "
+              f"{info['addedFromYahoo']} names added from Yahoo", file=sys.stderr)
+        print(f"  left out: {len(below)} below the cap cut {below} · {len(gone)} no longer trading {gone}"
+              f" · cap not rolled {unscaled}", file=sys.stderr)
+    return info, set(below) | set(gone)
+
+
 def write_outputs(payload: dict, paths: dict[str, Path]) -> None:
     paths["data_json"].write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
     # data-<market>.js lets index.html load via <script> (works from file:// too).
@@ -709,6 +765,12 @@ def main() -> None:
         print(f"  note: {(last_dates == last_dates.max()).sum()} tickers end on {last_dates.max()}, most on {as_of} → asOf {as_of}", file=sys.stderr)
     if as_of and (last_dates != as_of).any():
         print(f"  note: {(last_dates != as_of).sum()} tickers have no bar on asOf {as_of}", file=sys.stderr)
+    universe_info = None
+    if args.market == "us" and as_of:
+        universe_info, left_out = roll_universe_forward(meta, results, frames, as_of, MARKET_META["us"]["minMarketCap"])
+        for t in left_out:
+            results.pop(t, None)
+            ohlcv.pop(t, None)
     stocks = []
     for m in meta:
         t = m["ticker"]
@@ -761,6 +823,7 @@ def main() -> None:
         "signalsBasis": "품질 = 6M 추세 직선성(log가격 R², 1=완벽직선) · 가속 = 최근3M − 직전3M (%p) · "
                          "이격 = 현재가 vs MA50/MA200 (%) · 과열도 = 50D 이격의 자기 1년 분포 내 백분위(0~100)",
         "count": len(stocks),
+        **({"universe": universe_info} if universe_info else {}),
         "stocks": stocks,
     }
     write_outputs(payload, paths)
