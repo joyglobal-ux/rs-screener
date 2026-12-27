@@ -552,7 +552,7 @@
     "ticker": "0126Z0.KS",
     "krxCode": "0126Z0",
     "name": "삼성에피스홀딩스",
-    "sector": "금융",
+    "sector": "제약",
     "industry": "기타 금융업",
     "marketCap": 10301582286000,
     "market": "KOSPI"
@@ -966,7 +966,7 @@
     "ticker": "222800.KQ",
     "krxCode": "222800",
     "name": "심텍",
-    "sector": "전자장비와기기",
+    "sector": "반도체와반도체장비",
     "industry": "전자부품 제조업",
     "marketCap": 3998238433500,
     "market": "KOSDAQ"
@@ -2118,7 +2118,7 @@
     "ticker": "214370.KQ",
     "krxCode": "214370",
     "name": "케어젠",
-    "sector": "건강관리업체및서비스",
+    "sector": "생물공학",
     "industry": "기초 의약물질 제조업",
     "marketCap": 1520134500000,
     "market": "KOSDAQ"
@@ -2307,7 +2307,7 @@
     "ticker": "043260.KQ",
     "krxCode": "043260",
     "name": "성호전자",
-    "sector": "전기제품",
+    "sector": "반도체와반도체장비",
     "industry": "전자부품 제조업",
     "marketCap": 1318143784560,
     "market": "KOSDAQ"
@@ -2505,7 +2505,7 @@
     "ticker": "097230.KS",
     "krxCode": "097230",
     "name": "HJ중공업",
-    "sector": "건설",
+    "sector": "조선",
     "industry": "토목 건설업",
     "marketCap": 1128691800000,
     "market": "KOSPI"
@@ -2586,7 +2586,7 @@
     "ticker": "0091L0.KQ",
     "krxCode": "0091L0",
     "name": "엔키화이트햇",
-    "sector": "IT서비스",
+    "sector": "소프트웨어",
     "industry": "소프트웨어 개발 및 공급업",
     "marketCap": 1088457117800,
     "market": "KOSDAQ"
@@ -3405,7 +3405,7 @@
     "ticker": "004490.KS",
     "krxCode": "004490",
     "name": "세방전지",
-    "sector": "자동차부품",
+    "sector": "전기제품",
     "industry": "일차전지 및 이차전지 제조업",
     "marketCap": 670824000000,
     "market": "KOSPI"
@@ -3927,7 +3927,7 @@
     "ticker": "0220W0.KS",
     "krxCode": "0220W0",
     "name": "한화머시너리앤서비스홀딩스",
-    "sector": "금융",
+    "sector": "복합기업",
     "industry": "기타 금융업",
     "marketCap": 549972644550,
     "market": "KOSPI"
@@ -4044,7 +4044,7 @@
     "ticker": "00104K.KS",
     "krxCode": "00104K",
     "name": "CJ4우(전환)",
-    "sector": "기타",
+    "sector": "복합기업",
     "industry": "기타",
     "marketCap": 529159302400,
     "market": "KOSPI"
@@ -4215,7 +4215,7 @@
     "ticker": "052020.KQ",
     "krxCode": "052020",
     "name": "에스티큐브",
-    "sector": "판매업체",
+    "sector": "생물공학",
     "industry": "기계장비 및 관련 물품 도매업",
     "marketCap": 482001533190,
     "market": "KOSDAQ"
@@ -4368,7 +4368,7 @@
     "ticker": "0120G0.KS",
     "krxCode": "0120G0",
     "name": "삼양바이오팜",
-    "sector": "제약",
+    "sector": "건강관리장비와용품",
     "industry": "의약품 제조업",
     "marketCap": 457306005000,
     "market": "KOSPI"
@@ -4854,7 +4854,7 @@
     "ticker": "104830.KQ",
     "krxCode": "104830",
     "name": "원익머트리얼즈",
-    "sector": "화학",
+    "sector": "반도체와반도체장비",
     "industry": "기초 화학물질 제조업",
     "marketCap": 390848000000,
     "market": "KOSDAQ"
@@ -5187,7 +5187,7 @@
     "ticker": "332570.KQ",
     "krxCode": "332570",
     "name": "PS일렉트로닉스",
-    "sector": "핸드셋",
+    "sector": "기계",
     "industry": "전자부품 제조업",
     "marketCap": 364768387820,
     "market": "KOSDAQ"
@@ -5214,7 +5214,7 @@
     "ticker": "015360.KS",
     "krxCode": "015360",
     "name": "INVENI",
-    "sector": "가스유틸리티",
+    "sector": "기타금융",
     "industry": "회사 본부 및 경영 컨설팅 서비스업",
     "marketCap": 360412500000,
     "market": "KOSPI"
@@ -5223,7 +5223,7 @@
     "ticker": "036800.KQ",
     "krxCode": "036800",
     "name": "나이스정보통신",
-    "sector": "상업서비스와공급품",
+    "sector": "IT서비스",
     "industry": "전기 통신업",
     "marketCap": 359905000000,
     "market": "KOSDAQ"
@@ -5439,7 +5439,7 @@
     "ticker": "159010.KQ",
     "krxCode": "159010",
     "name": "아스플로",
-    "sector": "기계",
+    "sector": "반도체와반도체장비",
     "industry": "일반 목적용 기계 제조업",
     "marketCap": 339369107550,
     "market": "KOSDAQ"
@@ -6546,7 +6546,7 @@
     "ticker": "0147B0.KQ",
     "krxCode": "0147B0",
     "name": "래블업",
-    "sector": "IT서비스",
+    "sector": "소프트웨어",
     "industry": "소프트웨어 개발 및 공급업",
     "marketCap": 255049591890,
     "market": "KOSDAQ"
@@ -6681,7 +6681,7 @@
     "ticker": "052710.KQ",
     "krxCode": "052710",
     "name": "아모텍",
-    "sector": "핸드셋",
+    "sector": "전자장비와기기",
     "industry": "전자부품 제조업",
     "marketCap": 248267832000,
     "market": "KOSDAQ"
@@ -6780,7 +6780,7 @@
     "ticker": "058430.KS",
     "krxCode": "058430",
     "name": "포스코스틸리온",
-    "sector": "비철금속",
+    "sector": "철강",
     "industry": "1차 철강 제조업",
     "marketCap": 243900000000,
     "market": "KOSPI"
@@ -6825,7 +6825,7 @@
     "ticker": "0039P0.KQ",
     "krxCode": "0039P0",
     "name": "매드업",
-    "sector": "전문서비스",
+    "sector": "광고",
     "industry": "광고업",
     "marketCap": 240755364000,
     "market": "KOSDAQ"
@@ -7743,7 +7743,7 @@
     "ticker": "0008Z0.KQ",
     "krxCode": "0008Z0",
     "name": "에스엔시스",
-    "sector": "기계",
+    "sector": "조선",
     "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
     "marketCap": 197224187600,
     "market": "KOSDAQ"
@@ -7815,7 +7815,7 @@
     "ticker": "0162D0.KQ",
     "krxCode": "0162D0",
     "name": "동원파츠",
-    "sector": "기계",
+    "sector": "반도체와반도체장비",
     "industry": "특수 목적용 기계 제조업",
     "marketCap": 194227764250,
     "market": "KOSDAQ"
@@ -7941,7 +7941,7 @@
     "ticker": "0011T0.KQ",
     "krxCode": "0011T0",
     "name": "채비",
-    "sector": "기계",
+    "sector": "전기제품",
     "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
     "marketCap": 189441599685,
     "market": "KOSDAQ"
@@ -8094,7 +8094,7 @@
     "ticker": "0015G0.KQ",
     "krxCode": "0015G0",
     "name": "그린광학",
-    "sector": "정밀/광학",
+    "sector": "우주항공과국방",
     "industry": "사진장비 및 광학기기 제조업",
     "marketCap": 184783122390,
     "market": "KOSDAQ"
@@ -8130,7 +8130,7 @@
     "ticker": "004560.KS",
     "krxCode": "004560",
     "name": "현대비앤지스틸",
-    "sector": "비철금속",
+    "sector": "철강",
     "industry": "1차 철강 제조업",
     "marketCap": 183207553650,
     "market": "KOSPI"
@@ -8382,7 +8382,7 @@
     "ticker": "0030R0.KS",
     "krxCode": "0030R0",
     "name": "대신밸류리츠",
-    "sector": "증권",
+    "sector": "부동산",
     "industry": "신탁업 및 집합투자업",
     "marketCap": 175454300000,
     "market": "KOSPI"
@@ -8463,7 +8463,7 @@
     "ticker": "0001A0.KQ",
     "krxCode": "0001A0",
     "name": "덕양에너젠",
-    "sector": "유틸리티",
+    "sector": "석유와가스",
     "industry": "연료용 가스 제조 및 배관공급업",
     "marketCap": 172934251980,
     "market": "KOSDAQ"
@@ -8508,7 +8508,7 @@
     "ticker": "0082N0.KQ",
     "krxCode": "0082N0",
     "name": "카나프테라퓨틱스",
-    "sector": "생물공학",
+    "sector": "제약",
     "industry": "자연과학 및 공학 연구개발업",
     "marketCap": 171577482000,
     "market": "KOSDAQ"
@@ -8607,7 +8607,7 @@
     "ticker": "480200.KQ",
     "krxCode": "480200",
     "name": "인터엑스",
-    "sector": "IT서비스",
+    "sector": "소프트웨어",
     "industry": "소프트웨어 개발 및 공급업",
     "marketCap": 168900899200,
     "market": "KOSDAQ"
@@ -8859,7 +8859,7 @@
     "ticker": "300080.KQ",
     "krxCode": "300080",
     "name": "플리토",
-    "sector": "양방향미디어와서비스",
+    "sector": "IT서비스",
     "industry": "자료처리, 호스팅, 포털 및 기타 인터넷 정보매개 서비스업",
     "marketCap": 162338848820,
     "market": "KOSDAQ"
@@ -9075,7 +9075,7 @@
     "ticker": "00279K.KS",
     "krxCode": "00279K",
     "name": "아모레퍼시픽홀딩스3우C",
-    "sector": "기타",
+    "sector": "화장품",
     "industry": "기타",
     "marketCap": 157092230000,
     "market": "KOSPI"
@@ -9201,7 +9201,7 @@
     "ticker": "094820.KQ",
     "krxCode": "094820",
     "name": "일진파워",
-    "sector": "건설",
+    "sector": "에너지장비및서비스",
     "industry": "전기 및 통신 공사업",
     "marketCap": 154255193070,
     "market": "KOSDAQ"
@@ -9246,7 +9246,7 @@
     "ticker": "041020.KQ",
     "krxCode": "041020",
     "name": "폴라리스오피스",
-    "sector": "자동차부품",
+    "sector": "복합기업",
     "industry": "소프트웨어 개발 및 공급업",
     "marketCap": 152529244510,
     "market": "KOSDAQ"
@@ -9273,7 +9273,7 @@
     "ticker": "0015M0.KQ",
     "krxCode": "0015M0",
     "name": "디티에스",
-    "sector": "기계",
+    "sector": "에너지장비및서비스",
     "industry": "특수 목적용 기계 제조업",
     "marketCap": 152240149050,
     "market": "KOSDAQ"
@@ -9381,7 +9381,7 @@
     "ticker": "024090.KS",
     "krxCode": "024090",
     "name": "디씨엠",
-    "sector": "비철금속",
+    "sector": "철강",
     "industry": "1차 철강 제조업",
     "marketCap": 148314000000,
     "market": "KOSPI"
@@ -9552,7 +9552,7 @@
     "ticker": "017860.KS",
     "krxCode": "017860",
     "name": "DS단석",
-    "sector": "화학",
+    "sector": "에너지장비및서비스",
     "industry": "기타 화학제품 제조업",
     "marketCap": 144583262460,
     "market": "KOSPI"
@@ -9732,7 +9732,7 @@
     "ticker": "273940.KQ",
     "krxCode": "273940",
     "name": "데스틴파워",
-    "sector": "기계",
+    "sector": "전기장비",
     "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
     "marketCap": 138272348500,
     "market": "KOSDAQ"
@@ -9750,7 +9750,7 @@
     "ticker": "0012G0.KQ",
     "krxCode": "0012G0",
     "name": "다비오",
-    "sector": "IT서비스",
+    "sector": "소프트웨어",
     "industry": "소프트웨어 개발 및 공급업",
     "marketCap": 137693553690,
     "market": "KOSDAQ"
@@ -9831,7 +9831,7 @@
     "ticker": "271160.KQ",
     "krxCode": "271160",
     "name": "하나에어로",
-    "sector": "운송/물류",
+    "sector": "우주항공과국방",
     "industry": "항공기,우주선 및 부품 제조업",
     "marketCap": 135634224600,
     "market": "KOSDAQ"
@@ -10533,7 +10533,7 @@
     "ticker": "345290.KQ",
     "krxCode": "345290",
     "name": "영광와이케이엠씨",
-    "sector": "철강",
+    "sector": "반도체와반도체장비",
     "industry": "기타 금속 가공제품 제조업",
     "marketCap": 120494657920,
     "market": "KOSDAQ"
@@ -10641,7 +10641,7 @@
     "ticker": "420610.KQ",
     "krxCode": "420610",
     "name": "인텔리빅스",
-    "sector": "IT서비스",
+    "sector": "소프트웨어",
     "industry": "소프트웨어 개발 및 공급업",
     "marketCap": 118114951360,
     "market": "KOSDAQ"
@@ -10812,7 +10812,7 @@
     "ticker": "179880.KQ",
     "krxCode": "179880",
     "name": "멜콘",
-    "sector": "기계",
+    "sector": "반도체와반도체장비",
     "industry": "특수 목적용 기계 제조업",
     "marketCap": 115164000000,
     "market": "KOSDAQ"
@@ -10911,7 +10911,7 @@
     "ticker": "0015N0.KQ",
     "krxCode": "0015N0",
     "name": "아로마티카",
-    "sector": "화학/소재",
+    "sector": "화장품",
     "industry": "기타 화학제품 제조업",
     "marketCap": 113821144100,
     "market": "KOSDAQ"
@@ -11073,7 +11073,7 @@
     "ticker": "125210.KQ",
     "krxCode": "125210",
     "name": "아모그린텍",
-    "sector": "화학",
+    "sector": "전기장비",
     "industry": "전자부품 제조업",
     "marketCap": 110693460900,
     "market": "KOSDAQ"
@@ -11145,7 +11145,7 @@
     "ticker": "266690.KQ",
     "krxCode": "266690",
     "name": "덕산넵코어스",
-    "sector": "운송/물류",
+    "sector": "우주항공과국방",
     "industry": "항공기,우주선 및 부품 제조업",
     "marketCap": 109364480640,
     "market": "KOSDAQ"
@@ -11406,7 +11406,7 @@
     "ticker": "0015S0.KQ",
     "krxCode": "0015S0",
     "name": "페스카로",
-    "sector": "기타",
+    "sector": "자동차부품",
     "industry": "그외 기타 전문, 과학 및 기술 서비스업",
     "marketCap": 104784672600,
     "market": "KOSDAQ"
@@ -11496,7 +11496,7 @@
     "ticker": "453450.KQ",
     "krxCode": "453450",
     "name": "그리드위즈",
-    "sector": "전기유틸리티",
+    "sector": "상업서비스와공급품",
     "industry": "그외 기타 전문, 과학 및 기술 서비스업",
     "marketCap": 103891170000,
     "market": "KOSDAQ"
@@ -11640,7 +11640,7 @@
     "ticker": "012320.KS",
     "krxCode": "012320",
     "name": "경동인베스트",
-    "sector": "비철금속",
+    "sector": "건설",
     "industry": "기타 금융업",
     "marketCap": 101459486700,
     "market": "KOSPI"
@@ -11757,7 +11757,7 @@
     "ticker": "498150.KQ",
     "krxCode": "498150",
     "name": "엠비디",
-    "sector": "건강관리장비와용품",
+    "sector": "생명과학도구및서비스",
     "industry": "의료용 기기 제조업",
     "marketCap": 96236416980,
     "market": "KOSDAQ"
