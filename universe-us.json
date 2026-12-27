@@ -17325,6 +17325,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "AVRX",
+    "nasdaqSymbol": "AVRX",
+    "name": "Avere Therapeutics, Inc.",
+    "sector": "Health Care",
+    "industry": "Biotechnology: Pharmaceutical Preparations",
+    "marketCap": 3867575552.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "SRAD",
     "nasdaqSymbol": "SRAD",
     "name": "Sportradar Group AG Class A Ordinary Shares",
@@ -22330,6 +22342,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "CSR",
+    "nasdaqSymbol": "CSR",
+    "name": "Centerspace",
+    "sector": "Real Estate",
+    "industry": "Real Estate Investment Trusts",
+    "marketCap": 2105252480.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "DXC",
     "nasdaqSymbol": "DXC",
     "name": "DXC Technology Company",
@@ -22977,6 +23001,18 @@
     "country": "United States",
     "ipoYear": "2011",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "CDLR",
+    "nasdaqSymbol": "CDLR",
+    "name": "Cadeler plc",
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "marketCap": 1929848192.0,
+    "country": "United Kingdom",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "DHC",
@@ -25872,6 +25908,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "BH",
+    "nasdaqSymbol": "BH",
+    "name": "Biglari Holdings Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Restaurants",
+    "marketCap": 1402354176.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "WWB",
     "nasdaqSymbol": "WWB",
     "name": "Windward Bio Group AG Common Shares",
@@ -27126,6 +27174,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "INR",
+    "nasdaqSymbol": "INR",
+    "name": "Infinity Natural Resources, Inc.",
+    "sector": "Energy",
+    "industry": "Oil & Gas Production",
+    "marketCap": 1205494272.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "OCUL",
     "nasdaqSymbol": "OCUL",
     "name": "Ocular Therapeutix Inc.",
@@ -27368,6 +27428,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "ASBH",
+    "nasdaqSymbol": "ASBH",
+    "name": "American Savings Bank, National Association",
+    "sector": "Finance",
+    "industry": "Major Banks",
+    "marketCap": 1182963328.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "JSM",
     "nasdaqSymbol": "JSM",
     "name": "Navient LLC 6% Senior Notes due December 15 2043",
@@ -27498,6 +27570,18 @@
     "country": "United States",
     "ipoYear": "2011",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "CBIO",
+    "nasdaqSymbol": "CBIO",
+    "name": "Crescent Biopharma, Inc.",
+    "sector": "Health Care",
+    "industry": "Biotechnology: Pharmaceutical Preparations",
+    "marketCap": 1168382208.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "CRSR",
@@ -27652,6 +27736,18 @@
     "country": "United States",
     "ipoYear": "",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "RPC",
+    "nasdaqSymbol": "RPC",
+    "name": "Ridgepost Capital, Inc",
+    "sector": "Finance",
+    "industry": "Investment Managers",
+    "marketCap": 1146587136.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "VOYG",
@@ -27885,6 +27981,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "ADNT",
+    "nasdaqSymbol": "ADNT",
+    "name": "Adient plc",
+    "sector": "Consumer Discretionary",
+    "industry": "Auto Parts:O.E.M.",
+    "marketCap": 1122609536.0,
+    "country": "Ireland",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "ELE",
     "nasdaqSymbol": "ELE",
     "name": "Elemental Royalty Corporation",
@@ -27973,6 +28081,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "XNDU",
+    "nasdaqSymbol": "XNDU",
+    "name": "Xanadu Quantum Technologies Limited",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 1113295488.0,
+    "country": "Canada",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "NVGS",
     "nasdaqSymbol": "NVGS",
     "name": "Navigator Gas plc Ordinary Shares",
@@ -28028,6 +28148,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "OPEN",
+    "nasdaqSymbol": "OPEN",
+    "name": "Opendoor Technologies Inc.",
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "marketCap": 1106984320.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "SHLS",
     "nasdaqSymbol": "SHLS",
     "name": "Shoals Technologies Group Inc. Class A",
@@ -28037,6 +28169,18 @@
     "country": "United States",
     "ipoYear": "2021",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "FLO",
+    "nasdaqSymbol": "FLO",
+    "name": "Flowers Foods, Inc.",
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods",
+    "marketCap": 1102823424.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "CTBI",
@@ -28138,6 +28282,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "KODK",
+    "nasdaqSymbol": "KODK",
+    "name": "Eastman Kodak Company",
+    "sector": "Industrials",
+    "industry": "Specialty Business Services",
+    "marketCap": 1094796032.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "TNDM",
     "nasdaqSymbol": "TNDM",
     "name": "Tandem Diabetes Care Inc.",
@@ -28171,6 +28327,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "FEIM",
+    "nasdaqSymbol": "FEIM",
+    "name": "Frequency Electronics, Inc.",
+    "sector": "Technology",
+    "industry": "Communication Equipment",
+    "marketCap": 1091271296.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "TK",
     "nasdaqSymbol": "TK",
     "name": "Teekay Corporation Ltd.",
@@ -28202,6 +28370,18 @@
     "country": "United States",
     "ipoYear": "2014",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "DJT",
+    "nasdaqSymbol": "DJT",
+    "name": "Trump Media & Technology Group Corp.",
+    "sector": "Telecommunications",
+    "industry": "Internet Content & Information",
+    "marketCap": 1085483648.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "LADR",
@@ -28259,6 +28439,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "GNK",
+    "nasdaqSymbol": "GNK",
+    "name": "Genco Shipping & Trading Limited",
+    "sector": "Industrials",
+    "industry": "Marine Transportation",
+    "marketCap": 1077024896.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "SHAZ",
     "nasdaqSymbol": "SHAZ",
     "name": "SharonAI Holdings Inc. Class A",
@@ -28268,6 +28460,18 @@
     "country": "United States",
     "ipoYear": "",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "IMC",
+    "nasdaqSymbol": "IMC",
+    "name": "IMC Rare Earths Ltd",
+    "sector": "Basic Materials",
+    "industry": "Metal Mining",
+    "marketCap": 1076554496.0,
+    "country": "Brazil",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "JCAP",
@@ -28325,6 +28529,30 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "AHCO",
+    "nasdaqSymbol": "AHCO",
+    "name": "AdaptHealth Corp.",
+    "sector": "Health Care",
+    "industry": "Medical/Dental Instruments",
+    "marketCap": 1064897728.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
+    "ticker": "IAM",
+    "nasdaqSymbol": "IAM",
+    "name": "Iambic Therapeutics, Inc.",
+    "sector": "Health Care",
+    "industry": "Biotechnology: Pharmaceutical Preparations",
+    "marketCap": 1064311872.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "GLIBK",
     "nasdaqSymbol": "GLIBK",
     "name": "Liberty Capital Corporation Series C GCI Group",
@@ -28369,6 +28597,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "MYE",
+    "nasdaqSymbol": "MYE",
+    "name": "Myers Industries, Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Packaging & Containers",
+    "marketCap": 1056445440.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "NSSC",
     "nasdaqSymbol": "NSSC",
     "name": "NAPCO Security Technologies Inc.",
@@ -28378,6 +28618,18 @@
     "country": "United States",
     "ipoYear": "",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "LIME",
+    "nasdaqSymbol": "LIME",
+    "name": "Neutron Holdings, Inc.",
+    "sector": "Industrials",
+    "industry": "Rental & Leasing Services",
+    "marketCap": 1051973184.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "MBC",
@@ -28391,6 +28643,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "EVLV",
+    "nasdaqSymbol": "EVLV",
+    "name": "Evolv Technologies Holdings, Inc.",
+    "sector": "Industrials",
+    "industry": "Security & Protection Services",
+    "marketCap": 1050221760.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "ASST",
     "nasdaqSymbol": "ASST",
     "name": "Strive Inc. Class A",
@@ -28400,6 +28664,18 @@
     "country": "United States",
     "ipoYear": "2023",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "IRWD",
+    "nasdaqSymbol": "IRWD",
+    "name": "Ironwood Pharmaceuticals, Inc.",
+    "sector": "Health Care",
+    "industry": "Biotechnology: Pharmaceutical Preparations",
+    "marketCap": 1049591808.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "GLIBA",
@@ -28479,6 +28755,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "NXDR",
+    "nasdaqSymbol": "NXDR",
+    "name": "Nextdoor Holdings, Inc.",
+    "sector": "Telecommunications",
+    "industry": "Internet Content & Information",
+    "marketCap": 1040453120.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "IART",
     "nasdaqSymbol": "IART",
     "name": "Integra LifeSciences Holdings Corporation",
@@ -28512,6 +28800,30 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "COUR",
+    "nasdaqSymbol": "COUR",
+    "name": "Coursera, Inc.",
+    "sector": "Consumer Staples",
+    "industry": "Education & Training Services",
+    "marketCap": 1033464000.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
+    "ticker": "OIG",
+    "nasdaqSymbol": "OIG",
+    "name": "Orion180 Insurance Group Inc.",
+    "sector": "Finance",
+    "industry": "Property-Casualty Insurers",
+    "marketCap": 1030205184.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "SMPL",
     "nasdaqSymbol": "SMPL",
     "name": "The Simply Good Foods Company",
@@ -28521,6 +28833,18 @@
     "country": "United States",
     "ipoYear": "",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "GBX",
+    "nasdaqSymbol": "GBX",
+    "name": "The Greenbrier Companies, Inc.",
+    "sector": "Industrials",
+    "industry": "Railroads",
+    "marketCap": 1029402944.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "ODC",
@@ -28556,6 +28880,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "WRD",
+    "nasdaqSymbol": "WRD",
+    "name": "WeRide Inc.",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 1023053504.0,
+    "country": "China",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "INOD",
     "nasdaqSymbol": "INOD",
     "name": "Innodata Inc.",
@@ -28565,6 +28901,18 @@
     "country": "United States",
     "ipoYear": "1993",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "UNIT",
+    "nasdaqSymbol": "UNIT",
+    "name": "Uniti Group Inc.",
+    "sector": "Real Estate",
+    "industry": "Real Estate Investment Trusts",
+    "marketCap": 1017444352.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "NBN",
@@ -28578,6 +28926,54 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "XIFR",
+    "nasdaqSymbol": "XIFR",
+    "name": "XPLR Infrastructure, LP",
+    "sector": "Utilities",
+    "industry": "Power Generation",
+    "marketCap": 1016260672.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
+    "ticker": "UTL",
+    "nasdaqSymbol": "UTL",
+    "name": "Unitil Corporation",
+    "sector": "Utilities",
+    "industry": "Utilities - Diversified",
+    "marketCap": 1013741312.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
+    "ticker": "APPS",
+    "nasdaqSymbol": "APPS",
+    "name": "Digital Turbine, Inc.",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 1012949696.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
+    "ticker": "FOR",
+    "nasdaqSymbol": "FOR",
+    "name": "Forestar Group Inc.",
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "marketCap": 1011418944.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "WAFDP",
     "nasdaqSymbol": "WAFDP",
     "name": "WaFd Inc. Depositary Shares",
@@ -28587,6 +28983,18 @@
     "country": "United States",
     "ipoYear": "",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "AVO",
+    "nasdaqSymbol": "AVO",
+    "name": "Mission Produce, Inc.",
+    "sector": "Consumer Staples",
+    "industry": "Food Distribution",
+    "marketCap": 1010331200.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "DCBG",
@@ -28611,6 +29019,30 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "VSTM",
+    "nasdaqSymbol": "VSTM",
+    "name": "Verastem, Inc.",
+    "sector": "Health Care",
+    "industry": "Biotechnology: Pharmaceutical Preparations",
+    "marketCap": 1009378560.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
+    "ticker": "IRS",
+    "nasdaqSymbol": "IRS",
+    "name": "IRSA Inversiones y Representaciones Sociedad Anónima",
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "marketCap": 1008425984.0,
+    "country": "Argentina",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
     "ticker": "ITRN",
     "nasdaqSymbol": "ITRN",
     "name": "Ituran Location and Control Ltd. Ordinary Shares",
@@ -28620,6 +29052,30 @@
     "country": "Israel",
     "ipoYear": "2005",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "ANGX",
+    "nasdaqSymbol": "ANGX",
+    "name": "Angel Studios, Inc.",
+    "sector": "Telecommunications",
+    "industry": "Entertainment",
+    "marketCap": 1008077824.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
+  },
+  {
+    "ticker": "IGIC",
+    "nasdaqSymbol": "IGIC",
+    "name": "International General Insurance Holdings Ltd.",
+    "sector": "Finance",
+    "industry": "Insurance - Diversified",
+    "marketCap": 1006867840.0,
+    "country": "Jordan",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "LQDT",
@@ -28653,6 +29109,18 @@
     "country": "United States",
     "ipoYear": "2020",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "MCB",
+    "nasdaqSymbol": "MCB",
+    "name": "Metropolitan Bank Holding Corp.",
+    "sector": "Finance",
+    "industry": "Major Banks",
+    "marketCap": 1004805376.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-25",
+    "source": "yahoo"
   },
   {
     "ticker": "CODI",
