@@ -11752,5 +11752,23 @@
     "industry": "특수 목적용 기계 제조업",
     "marketCap": 100001134350,
     "market": "KOSDAQ"
+  },
+  {
+    "ticker": "498150.KQ",
+    "krxCode": "498150",
+    "name": "엠비디",
+    "sector": "건강관리장비와용품",
+    "industry": "의료용 기기 제조업",
+    "marketCap": 96236416980,
+    "market": "KOSDAQ"
+  },
+  {
+    "ticker": "950200.KQ",
+    "krxCode": "950200",
+    "name": "소마젠",
+    "sector": "생명과학도구및서비스",
+    "industry": "그외 기타 전문, 과학 및 기술 서비스업",
+    "marketCap": 78290735710,
+    "market": "KOSDAQ"
   }
 ]
