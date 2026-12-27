@@ -34,6 +34,10 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v6
+        with:
+          # Branch tip when the job STARTS, not the commit it was queued at: a run that waited
+          # behind the other market would otherwise conflict on the shared data-etf files.
+          ref: ${{ github.ref_name }}
 
       - name: Pick market from schedule
         id: pick
