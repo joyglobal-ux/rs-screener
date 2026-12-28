@@ -609,7 +609,7 @@ const COLS = [
 ];
 const SORT_TABS = [...PERIODS.map(p=>({key:"r."+p,label:PLABEL[p]})),
   {key:"score",label:"RS점수"},{key:"scoreShort",label:"단기RS"},
-  {key:"quality",label:"품질"},{key:"accel",label:"가속"}];
+  {key:"quality",label:"품질"},{key:"accel",label:"가속"},{key:"marketCap",label:"시총"}];
 const METRIC_KEYS = new Set(SORT_TABS.map(t=>t.key));
 const TAB_LABEL = Object.fromEntries(SORT_TABS.map(t=>[t.key,t.label]));
 const COL_LABEL = Object.fromEntries(COLS.map(c=>[c.key,c.label]));
@@ -859,7 +859,7 @@ function render(){
     cells+=`<td class="l name" title="${esc(r.name)}">${esc(r.name)}</td>`;
     cells+=`<td class="l sector">${esc(r.sector)}</td>`;
     cells+=`<td class="num">${fmtPrice(r.price)}</td>`;
-    cells+=`<td class="num">${fmtCap(r.marketCap)}</td>`;
+    cells+=`<td class="num${isActiveKey("marketCap")?" colsorted":""}">${fmtCap(r.marketCap)}</td>`;
     for(const p of PERIODS){
       const v=r.r[p];
       const sortedCol = isActiveKey("r."+p) ? " colsorted":"";
