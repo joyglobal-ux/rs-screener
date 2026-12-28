@@ -727,6 +727,8 @@ function precomputePercentiles(){
 function compositeVal(r){
   let sum=0, cnt=0;
   for(const k of picks){ const p=r._pct ? r._pct[k] : undefined; if(p!=null){ sum+=p; cnt++; } }
+  // 시총은 모든 종목에 있다 → 고른 다른 지표가 전부 빈 신규 상장이 시총만으로 상위에 오르지 않게 뒤로 보낸다
+  if(cnt===1 && picks.length>1 && picks.includes("marketCap") && r._pct.marketCap!=null) return null;
   return cnt ? sum/cnt : null;
 }
 function isActiveKey(key){
