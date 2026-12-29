@@ -25523,6 +25523,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "TMC",
+    "nasdaqSymbol": "TMC",
+    "name": "TMC the metals company Inc.",
+    "sector": "Basic Materials",
+    "industry": "Metal Mining",
+    "marketCap": 1454601856.0,
+    "country": "Canada",
+    "ipoYear": "",
+    "capAsOf": "2026-12-28",
+    "source": "yahoo"
+  },
+  {
     "ticker": "VET",
     "nasdaqSymbol": "VET",
     "name": "Vermilion Energy Inc. Common (Canada)",
@@ -28767,6 +28779,18 @@
     "source": "yahoo"
   },
   {
+    "ticker": "DEA",
+    "nasdaqSymbol": "DEA",
+    "name": "Easterly Government Properties, Inc.",
+    "sector": "Real Estate",
+    "industry": "Real Estate Investment Trusts",
+    "marketCap": 1039413120.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-28",
+    "source": "yahoo"
+  },
+  {
     "ticker": "IART",
     "nasdaqSymbol": "IART",
     "name": "Integra LifeSciences Holdings Corporation",
@@ -29006,6 +29030,30 @@
     "country": "United States",
     "ipoYear": "",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "DCH",
+    "nasdaqSymbol": "DCH",
+    "name": "Dauch Corporation",
+    "sector": "Consumer Discretionary",
+    "industry": "Auto Parts:O.E.M.",
+    "marketCap": 1009939264.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-28",
+    "source": "yahoo"
+  },
+  {
+    "ticker": "DLX",
+    "nasdaqSymbol": "DLX",
+    "name": "Deluxe Corporation",
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "marketCap": 1009864064.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-28",
+    "source": "yahoo"
   },
   {
     "ticker": "ECVT",
