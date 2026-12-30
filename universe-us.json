@@ -27949,6 +27949,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "NWCL",
+    "nasdaqSymbol": "NWCL",
+    "name": "newcleo plc",
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "marketCap": 1126175232.0,
+    "country": "United Kingdom",
+    "ipoYear": "",
+    "capAsOf": "2026-12-29",
+    "source": "yahoo"
+  },
+  {
     "ticker": "TPB",
     "nasdaqSymbol": "TPB",
     "name": "Turning Point Brands Inc.",
@@ -28925,6 +28937,18 @@
     "country": "United States",
     "ipoYear": "1993",
     "capAsOf": "2026-12-16"
+  },
+  {
+    "ticker": "SB",
+    "nasdaqSymbol": "SB",
+    "name": "Safe Bulkers, Inc.",
+    "sector": "Industrials",
+    "industry": "Marine Transportation",
+    "marketCap": 1021133120.0,
+    "country": "Monaco",
+    "ipoYear": "",
+    "capAsOf": "2026-12-29",
+    "source": "yahoo"
   },
   {
     "ticker": "UNIT",
