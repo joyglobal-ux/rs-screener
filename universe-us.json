@@ -29045,6 +29045,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "UAN",
+    "nasdaqSymbol": "UAN",
+    "name": "CVR Partners, LP",
+    "sector": "Basic Materials",
+    "industry": "Agricultural Inputs",
+    "marketCap": 1010880192.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-30",
+    "source": "yahoo"
+  },
+  {
     "ticker": "AVO",
     "nasdaqSymbol": "AVO",
     "name": "Mission Produce, Inc.",
