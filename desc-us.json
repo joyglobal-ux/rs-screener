@@ -39,7 +39,7 @@
 "raw": "American Healthcare REIT, Inc., a Maryland-based self-managed REIT, owns and operates a diversified portfolio of clinical healthcare real estate across the U.S., U.K., and the Isle of Man. Its focus includes senior housing, skilled nursing facilities (SNFs), outpatient medical (OM) buildings, and other healthcare-related properties. The company utilizes a fully integrated management platform and operates senior housing under the RIDEA structure. In addition to owning and operating properties, it has originated and acquired secured loans and may pursue other real estate-related investments opportunistically. The REIT seeks income-generating assets and selectively develops healthcare properties. It has elected to be taxed as a REIT under the U.S. Internal Revenue Code and intends to maintain compliance with REIT requirements. American Healthcare REIT, Inc. is based in Irvine, United States.",
 "ko": "Owns and operates a diversified portfolio of clinical healthcare real estate across the U.S., U.K., and the Isle of Man",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "AMGN": {
 "name": "Amgen Inc.",
@@ -53,7 +53,7 @@
 "raw": "Ardent Health, Inc. owns and operates a network of hospitals and clinics that provides healthcare services in the United States. The company offers general and specialty services, including internal medicine, general surgery, cardiology, oncology, orthopedics, women's services, neurology, urology, and emergency services within inpatient and ambulatory care settings. It also operates a network of ambulatory facilities and telehealth services, including primary care and specialty care clinics, ambulatory surgery centers, urgent care centers, free-standing emergency departments, and diagnostic imaging centers. The company operates acute care hospitals, including rehabilitation hospitals and surgical hospitals. Ardent Health, Inc. was formerly known as Ardent Health Partners, Inc. and changed its name to Ardent Health, Inc. in June 2025. The company was founded in 2001 and is based in Brentwood, Tennessee. Ardent Health, Inc. is a subsidiary of EGI-AM Investments, L.L.C.",
 "ko": "Owns and operates a network of hospitals and clinics that provides healthcare services in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "ARX": {
 "name": "Accelerant Holdings Class A Common Shares",
@@ -165,7 +165,7 @@
 "raw": "Excelerate Energy, Inc. owns and operates liquefied natural gas (LNG) and natural gas infrastructure assets. The company operates floating regasification terminals. It also offers various terminal services, including providing the crew, and technical and other services related to the floating regasification terminal's operation. In addition, the company sells natural gas, LNG, power, and steam. The company was founded in 2003 and is headquartered in The Woodlands, Texas. Excelerate Energy, Inc. is a subsidiary of Excelerate Energy Holdings, LLC.",
 "ko": "Owns and operates liquefied natural gas (LNG) and natural gas infrastructure assets",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "ELAN": {
 "name": "Elanco Animal Health Incorporated",
@@ -214,7 +214,7 @@
 "raw": "JFrog Ltd. provides software supply chain platform in the United States, Israel, India, and internationally. The company offers JFrog Artifactory, a package repository that allows teams and organizations to store, update, and manage software packages; JFrog Curation functions as a guardian outside the software development pipeline, controlling the admission of packages into an organization, from open source or public repositories; JFrog Xray, scans JFrog Artifactory to secure all software packages; JFrog Advanced Security, an optional add-on for select JFrog subscriptions; and JFrog Runtime Security, an optional add-on for select JFrog subscriptions to work with other JFrog Security solutions. It also provides JFrog ML, a platform-integrated solution designed for data science and MLOps teams to transform and store data, build, train, and deploy models, and monitor the entire Machine Learning pipeline; JFrog AI Catalog, an extension of JFrog Curation functionality that allows companies to secure, govern, consume and deploy AI technologies; JFrog AppTrust, an optional component with application risk governance of DevGovOps requirements; JFrog Distribution that provides software package distribution; and JFrog Connect, a device management solution that allows companies to manage software updates and monitor performance in IoT device fleets. In addition, the company offers JFrog Pro that provides access to the universal version of JFrog Artifactory and ongoing updates, upgrades, and bug fixes; JFrog Pro X, a self-managed-only subscription; JFrog Enterprise X, offers cluster configuration, federated repositories, multi-region replication, larger enterprise-scale deployments, service-level agreement support, and deeper security; and JFrog Enterprise Plus, a full platform subscription option. It serves technology, financial services, retail, healthcare, and telecommunications organizations. JFrog Ltd. was incorporated in 2008 and is headquartered in Sunnyvale, California with additional office in Netanya, Israel.",
 "ko": "Provides software supply chain platform in the United States, Israel, India, and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "GILD": {
 "name": "Gilead Sciences Inc.",
@@ -228,7 +228,7 @@
 "raw": "Glaukos Corporation, an ophthalmic pharmaceutical and medical technology company, develops therapies for the treatment of glaucoma, corneal disorders, and retinal diseases in the United States and internationally. It offers iStent and iStent inject W micro-bypass stents designed to treat mild-to-moderate open-angle glaucoma through the restoration of the natural physiologic outflow pathways for aqueous humor. The company also provides iStent infinite indicated for use in the treatment of patients with glaucoma uncontrolled by prior medical and surgical therapy; and iDose TR, an intracameral procedural pharmaceutical therapy indicated for the reduction of intraocular pressure in patients with open-angle glaucoma or ocular hypertension. In addition, the company develops iLink, a device used for the treatment of keratoconus without the removal of the epithelium; ILution, a platform of cream-based drug formulation applied to the outer surface of the eyelid for drop less transdermal delivery of pharmaceutically active compounds for the treatment of anterior segment eye disorders; and retinal XR platform to treat age-related macular degeneration, diabetic macular edema, retinal vein occlusion, and other posterior segment retinal diseases. It sells its products to ambulatory surgery centers, hospitals, and physician private practices through a direct sales organization, direct sales subsidiaries, and distributors. The company was formerly known as Transdx, Inc. Glaukos Corporation was incorporated in 1998 and is headquartered in Aliso Viejo, California.",
 "ko": "Develops therapies for the treatment of glaucoma, corneal disorders, and retinal diseases in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "GMAB": {
 "name": "Genmab A/S ADS",
@@ -354,7 +354,7 @@
 "raw": "McKesson Corporation provides healthcare services in the United States and internationally. It operates through four segments: North American Pharmaceutical, Oncology & Multispecialty, Prescription Technology Solutions, and Medical-Surgical Solutions. The company distributes branded, generic, specialty, biosimilar and over-the-counter pharmaceutical drugs, and other healthcare-related products; delivers products to retail pharmacies, hospitals, long-term care centers, clinics, and institutions; and provides logistics and distribution services for manufacturers. It also provides consulting, outsourcing, technological, and other services, as well as sells financial, operational, and clinical solutions to pharmacies; gene therapy with InspiroGene, practice consulting, and vaccine distribution services; and technology solutions, as well as research, insights, technologies, and services to improve cancer and specialty care. In addition, the company helps in solving medication access, affordability, and adherence challenges for patients by working across healthcare to connect patients, pharmacies, providers, pharmacy benefit managers, health plans, and biopharma companies. Further, it offers technology services, which includes electronic prior authorization, prescription price transparency, benefit insight, dispensing support services, patient enrollment, third-party logistics, and wholesale distribution support; medical-surgical supplies, laboratory equipment, pharmaceutical distribution, logistics, and other services to healthcare providers, including physician offices, surgery centers, hospital reference labs, nursing homes, hospice and home health care agencies, government facilities, and online marketplaces and retailers. McKesson Corporation was founded in 1833 and is headquartered in Irving, Texas.",
 "ko": "Provides healthcare services in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "MD": {
 "name": "Pediatrix Medical Group Inc.",
@@ -403,7 +403,7 @@
 "raw": "Oruka Therapeutics, Inc., a clinical-stage biopharmaceutical company, focuses on developing novel monoclonal antibody therapeutics for psoriasis (PsO), and other inflammatory and immunology (I&I) indications. Its lead products include ORKA-001 that targets p19 subunit of interleukin-23, which is in phase 2a trial for the treatment of PsO; and ORKA-002 that targets interleukin-17A and interleukin-17F, which is in phase 2 trial for the treatment of PsO, psoriatic arthritis, and other conditions. The company also develops ORKA-003 for targeting an undisclosed pathway; and ORKA-021, a sequential combination regimen of ORKA-002 and ORKA-001. Oruka Therapeutics, Inc. is headquartered in Menlo Park, California.",
 "ko": "Focuses on developing novel monoclonal antibody therapeutics for psoriasis (PsO), and other inflammatory and immunology (I&I) indications",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "PACS": {
 "name": "PACS Group Inc.",
@@ -480,14 +480,14 @@
 "raw": "Septerna, Inc., a clinical-stage biotechnology company, discovers and develops G protein-coupled receptor (GPCR) oral small molecule products for the treatment of endocrinology, immunology and inflammation, and metabolic diseases. It develops PTH1R Program, oral small molecule Parathyroid Hormone 1 Receptor agonists for the treatment of hypoparathyroidism; SEP-631, an oral small molecule MRGPRX2 negative allosteric modulator (NAM) for chronic spontaneous urticaria and other mast cell diseases; and TSHR Program, an oral small molecule TSHR NAM for graves' disease and thyroid eye disease. In addition, it focuses on other therapeutic areas, including neurology, women's health, cardiovascular disease, and respiratory disease. It has global collaboration and license agreement with Novo Nordisk to discover, develop and commercialize multiple potential oral small molecule therapies for metabolic-related diseases based on certain specified molecular targets. The company was formerly known as GPCR NewCo, Inc. and changed its name to Septerna Inc. in June 2021. Septerna, Inc. was incorporated in 2019 and is headquartered in South San Francisco, California.",
 "ko": "Discovers and develops G protein-coupled receptor (GPCR) oral small molecule products for the treatment of endocrinology, immunology and inflammation, and met…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "SGRY": {
 "name": "Surgery Partners Inc.",
 "raw": "Surgery Partners, Inc., together with its subsidiaries, owns and operates a network of surgical facilities and ancillary services in the United States. The company provides ambulatory surgery centers and surgical hospitals that offer non-emergency surgical procedures in various specialties, including orthopedics and pain management, ophthalmology, gastroenterology, and general surgery. It offers emergency departments; ancillary services such as physician practices and diagnostic testing; multi-specialty physician practices; urgent care facilities; and anesthesia services. In addition, it offers single- and multi-specialty facilities. Surgery Partners, Inc. was founded in 2004 and is headquartered in Brentwood, Tennessee.",
 "ko": "Owns and operates a network of surgical facilities and ancillary services in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "SIBN": {
 "name": "SI-BONE Inc.",
@@ -564,7 +564,7 @@
 "raw": "Tutor Perini Corporation, a construction company, provides diversified general contracting, construction management, and design-build services to private customers and public agencies in the United States and internationally. It operates through three segments: Civil, Building, and Specialty Contractors. The Civil segment engages in public works construction and the replacement and reconstruction of infrastructure; and offers civil contracting services, including construction and rehabilitation of highways, bridges, tunnels, mass-transit systems, military and other government facilities, and water management and wastewater treatment facilities, as well as provides drilling, foundation, and excavation support for shoring, bridges, piers, roads, and highway projects. The Building segment offers various specialized building markets, such as hospitality and gaming, transportation, healthcare, commercial offices, government facilities, sports and entertainment, education, correctional and detention facilities, biotech, pharmaceutical, industrial, and technology. The Specialty Contractors segment provides electrical, mechanical, plumbing, and fire protection systems, as well as heating, ventilation, and air conditioning services (HVAC) for civil and building construction projects in industrial, commercial, hospitality and gaming, and mass-transit end markets. It also offers pre-construction planning and project management services comprising planning and scheduling of the manpower, equipment, materials, and subcontractor services; and self-performed construction services consisting of site work, concrete forming and placement, and steel erection. The company was formerly known as Perini Corporation and changed its name to Tutor Perini Corporation in May 2009. Tutor Perini Corporation was founded in 1894 and is headquartered in Sylmar, California.",
 "ko": "Provides diversified general contracting, construction management, and design-build services to private customers and public agencies in the United States and…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "USPH": {
 "name": "U.S. Physical Therapy Inc.",
@@ -599,7 +599,7 @@
 "raw": "Xeris Biopharma Holdings, Inc., a commercial-stage biopharmaceutical company, engages in developing and commercializing therapies for chronic endocrine and neurological diseases in Illinois. It offers Gvoke, a ready-to-use liquid-stable glucagon for the treatment of severe hypoglycemia in pediatric and adult patients; Keveyis, a therapy for the treatment of hyperkalemic, hypokalemic, and related variants of primary periodic paralysis; and Recorlev, a cortisol synthesis inhibitor for the treatment of endogenous hypercortisolemia in adult patients with Cushing's syndrome. It is also developing XP-8121, a once-weekly subcutaneous injection of levothyroxine that is in phase 3 clinical trial for the treatment of hypothyroidism. The company was incorporated in 2005 and is headquartered in Chicago, Illinois.",
 "ko": "Engages in developing and commercializing therapies for chronic endocrine and neurological diseases in Illinois",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "XNCR": {
 "name": "Xencor Inc.",
@@ -634,7 +634,7 @@
 "raw": "Agilent Technologies, Inc. provides application focused solutions to the life sciences, diagnostics, and applied chemical markets worldwide. The company operates through three segments: Life Sciences and Diagnostics Markets, Agilent CrossLab, and Applied Markets. The Life Sciences and Diagnostics Markets segment offers liquid chromatography systems and components; and liquid chromatography mass spectrometry systems. This segment is also involved in the genomics, contract development and manufacturing organization, pathology, companion diagnostics, and biomolecular analysis businesses. The Agilent CrossLab segment provides various services, including repairs, parts, maintenance, installations, training, compliance support, software as a service, asset management, consulting, and other custom services. This segment also offers consumables, including gas chromatography and liquid chromatography columns, sample preparation products, custom chemistries, and various laboratory supplies; software and informatics solutions comprising software for instrument control, data acquisition, data analysis, secure storage of results, and laboratory information and workflow management; and OpenLab laboratory software, an open software platform that enables customers to capture, analyze, and share scientific data throughout the lab and across the enterprise. In addition, it provides automated sample preparation solutions, such as liquid handling, plate management, consumables, and scheduling software. The Applied Markets segment offers products in the areas of gas chromatography, mass spectrometry, spectroscopy, vacuum technology, and remarketed instruments. It markets its products through direct sales, distributors, resellers, manufacturer's representatives, and electronic commerce. Agilent Technologies, Inc. was incorporated in 1999 and is headquartered in Santa Clara, California.",
 "ko": "Provides application focused solutions to the life sciences, diagnostics, and applied chemical markets worldwide",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "AAPL": {
 "name": "Apple Inc.",
@@ -1040,7 +1040,7 @@
 "raw": "Ubiquiti Inc. engages in the development of networking technology for service providers, enterprises, and consumers in North America, Europe, the Middle East, Africa, Asia Pacific, South America. The company develops technology platforms for high-capacity distributed Internet access and unified information technology. Its service provider product platforms offer carrier-class network infrastructure for fixed wireless broadband, wireless backhaul systems, and routing and related software; and enterprise product platforms provide wireless LAN infrastructure, video surveillance products, switching and routing solutions, security gateways, door access systems, and other WLAN products. It also provides technology platforms, such as UniFi Cloud Gateway, an Enterprise class internet and security gateway device; UniFi Wi-Fi, an enterprise Wi-Fi system; UniFi Protect, a video surveillance platform; UniFi Switch that deliver performance, switching, and power of ethernet support for enterprise networks; UniFi Access, a door access solution; UniFi Talk, a plug-and-play phone system and VoIP subscription service. In addition, the company offers airMAX, which include proprietary protocols that contain technologies for minimizing signal noise; airFiber, a wireless backhauls point-to-point radio system; UFiber GPON, a plug and play fiber network technology to build high speed fiber internet networks; and Wave, a technology platform. Further, the company provides base stations, radios, backhaul equipment, and customer premise equipment; embedded radio products; and antennas. It serves customers through a network of distributors, online retailers, and direct to customers through webstores. The company was formerly known as Ubiquiti Networks, Inc. and changed its name to Ubiquiti Inc. in August 2019. Ubiquiti Inc. was incorporated in 2003 and is headquartered in New York, New York.",
 "ko": "Engages in the development of networking technology for service providers, enterprises, and consumers in North America, Europe, the Middle East, Africa, Asia…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "ULCC": {
 "name": "Frontier Group Holdings Inc.",
@@ -1243,7 +1243,7 @@
 "raw": "Hinge Health, Inc. focuses on building a health system that scales and automates the delivery of care using technology. It designs its platform to address musculoskeletal system care (MSK), including acute injury, chronic pain, and post-surgical rehabilitation. The company also provides personalized and automated MSK care through AI-powered motion tracking technology and a proprietary electrical nerve stimulation wearable device. It primarily serves self-insured employers. The company was founded in 2012 and is headquartered in San Francisco, California.",
 "ko": "Focuses on building a health system that scales and automates the delivery of care using technology",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "ISRG": {
 "name": "Intuitive Surgical Inc.",
@@ -1271,7 +1271,7 @@
 "raw": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows. Further, it provides security solutions; marketing, personalization, and issuer and merchant loyalty services; business and operational intelligence, advanced analytics and AI, consulting and agentic solutions, and payments and portfolio optimization; digital and authentication; processing and gateway solutions; and other solutions. The company offers payment solutions and services under the MasterCard, Maestro, and Cirrus names. Mastercard Incorporated was founded in 1966 and is headquartered in Purchase, New York.",
 "ko": "Provides transaction processing and other payment-related products and services in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "MANH": {
 "name": "Manhattan Associates Inc.",
@@ -1299,7 +1299,7 @@
 "raw": "NCR Atleos Corporation, a financial technology company, engages in the provision of self-directed banking solutions to financial institutions, merchants, manufacturers, retailers, and consumers in the United States, rest of the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through three segments: Self-Service Banking; Network; and Telecommunications & Technology (T&T). It offers solutions, including a line of automated teller machine (ATM) hardware and software, as well as elated installation, maintenance, and managed and professional services; and ATM as a service to manage and run for financial institutions that include back office, cash management, software management, and ATM deployment. The company also provides network of ATMs and multi-functioning financial services kiosks for financial institutions, financial technology companies, neobanks, and retailers; Allpoint network which provides cash withdrawal and deposit access to credit unions, banks, digital banks, fintechs, stored-value debit card issuers, and other consumer financial services providers; and ATM branding solutions to financial institutions, ATM management and services to retailers and other businesses, and LibertyX solution which gives consumers the ability to buy and sell Bitcoin. In addition, it offers managed network and infrastructure services to enterprise clients across various industries through communications service providers and technology manufacturers; and professional, field, and remote services for modern network technologies, including software-defined wide area networking, network functions virtualization, wireless local area networks, optical networking, and edge networks. NCR Atleos Corporation was founded in 1884 and is headquartered in Atlanta, Georgia.",
 "ko": "Engages in the provision of self-directed banking solutions to financial institutions, merchants, manufacturers, retailers, and consumers in the United States…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "NXPI": {
 "name": "NXP Semiconductors N.V.",
@@ -1446,7 +1446,7 @@
 "raw": "Donegal Group Inc., an insurance holding company, provides commercial and personal lines of property and casualty coverages. It operates through three segments: Investment Function, Commercial Lines of Insurance, and Personal Lines of Insurance. The company offers protection against liability for bodily injury and property damage arising from automobile accidents and protection against loss from damage to automobiles owned by the insured for commercial automobile; protection to businesses against perils combining liability and physical damage coverages; and benefits to employees for injuries sustained during employment. It provides protection against liability for bodily injury and property damage arising from automobile accidents and protection against loss from damage to automobiles owned by the insured for private passenger automobile; and coverage for damage to residences and their contents from a range of perils, including fire, lightning, windstorm, and theft. The company markets its insurance products primarily to Mid-Atlantic, Midwest, Southern, and Southwestern states through a network of independent insurance agents. The company was incorporated in 1986 and is based in Marietta, Pennsylvania. Donegal Group Inc. operates as a subsidiary of Donegal Mutual Insurance Company.",
 "ko": "Provides commercial and personal lines of property and casualty coverages",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "VLRS": {
 "name": "Controladora Vuela Compania de Aviacion S.A.B. de C.V. American Depositary Shares each representing ten (10) Ordinary Participation Certificates",
@@ -1460,7 +1460,7 @@
 "raw": "Appian Corporation operates as a software company in the United States, Australia, Canada, France, Germany, India, Italy, Japan, Mexico, the Netherlands, Portugal, Singapore, Spain, Sweden, Switzerland, the United Kingdom, and internationally. The company offers The Appian Platform, an integrated automation platform that enables organizations to design, automate, and optimize critical business processes. The company also offers cloud subscriptions bundled with maintenance and support and hosting services, license subscriptions, and maintenance and support for license subscriptions; and professional and customer support services. In addition, the company offers platforms, such as artificial intelligence, low-code, data fabric, process automation, intelligent document processing, process mining, process intelligence, and case management studio; and solutions, including federal acquisition, public sector case management, state and local e-procurement, contract lifecycle management, insurance connected underwriting, and insurance claims processing. It serves financial services, government, life sciences, insurance, manufacturing, energy, healthcare, telecommunications, and transportation industries. The company has a collaboration with Deloitte Touche Tohmatsu Limited for the development of AI-Powered Policing solutions. Appian Corporation forms strategic partnership with PSI CRO to advance an AI-driven process orchestration solution that automates clinical trial site identification and selection across therapeutic areas, indications, and geographies. Appian Corporation was incorporated in 1999 and is headquartered in McLean, Virginia.",
 "ko": "Operates as a software company in the United States, Australia, Canada, France, Germany, India, Italy, Japan, Mexico, the Netherlands, Portugal, Singapore, Sp…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "ATAT": {
 "name": "Atour Lifestyle Holdings Limited American Depositary Shares",
@@ -1474,7 +1474,7 @@
 "raw": "Axogen, Inc., together with its subsidiaries, engages in the development and commercialization of the technologies used for peripheral nerve regeneration and repair worldwide. The company offers Avance Nerve Graft, a processed nerve allograft intended for the surgical repair of peripheral nerve discontinuities; Axoguard Nerve Connector, a coaptation aid used to align and connect severed peripheral nerve ends in a tensionless repair; and Axoguard Nerve Protector, a product used to protect and wrap damaged peripheral nerves and reinforce reconstructed nerve gaps. It also provides Axoguard HA+ Nerve Protector, a surgical implant for non-constricting protection of the peripheral nerves; Axoguard Nerve Cap, a porcine submucosa ECM product; Avive+ Soft Tissue Matrix, a multi-layer amniotic membrane allograft; and Avance Method, a technique to process Avance Nerve Graft from donated human peripheral nerve tissue. In addition, the company offers peripheral nerve tissue recovery and acquisition, and testing, as well as donor medical review and release, debridement and other processing steps, packaging, and sterilization. It provides its products to hospitals, surgery centers and military hospitals, calling on surgeons, including plastic reconstructive surgeons, orthopedic and plastic hand surgeons, and certain oral and maxillofacial surgeons through independent in-country distributors. The company is headquartered in Alachua, Florida.",
 "ko": "Engages in the development and commercialization of the technologies used for peripheral nerve regeneration and repair worldwide",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "AZTA": {
 "name": "Azenta Inc.",
@@ -1628,14 +1628,14 @@
 "raw": "Riskified Ltd., together with its subsidiaries, develops and offers an e-commerce risk intelligent platform that allows online merchants to create trusted relationships with consumers in the United States, Europe, the Middle East, Africa, the Asia-Pacific, and the Americas. It offers Chargeback Guarantee that ensures the legitimacy of merchants' online orders; Dispute Resolve, which is used to compile submissions for fraud and non-fraud related chargeback issues; Policy Protect, a machine learning solution designed to detect and prevent refund and returns policy abuse in real-time; Account Secure, a solution that cross-checks every login attempt; and PSD2 optimization that helps total conversion and reduce cart abandonment. It serves direct-to-consumer brands, online-only retailers, omnichannel retailers, online marketplaces, and e-commerce service providers in various industries, such as payments, money transfer, tickets and travel, electronics, home, and fashion and luxury goods. The company was incorporated in 2012 and is based in New York, New York.",
 "ko": "Develops and offers an e-commerce risk intelligent platform that allows online merchants to create trusted relationships with consumers in the United States,…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "SONO": {
 "name": "Sonos Inc.",
 "raw": "Sonos, Inc., together with its subsidiaries, designs, develops, manufactures, and sells audio products and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. The company offers wireless, portable, plug-in, and home theater speakers; and headphones, soundbars, components, and accessories. It offers its products through physical stores, websites, online retailers, and custom installers. The company was formerly known as Rincon Audio, Inc. and changed its name to Sonos, Inc. in May 2004. Sonos, Inc. was incorporated in 2002 and is based in Santa Barbara, California.",
 "ko": "Designs, develops, manufactures, and sells audio products and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "TECH": {
 "name": "Bio-Techne Corp",
@@ -1663,7 +1663,7 @@
 "raw": "Viridian Therapeutics, Inc. engages in discovering, developing, and commercializing treatments for serious and rare diseases. It develops IGF-1R therapies to treat thyroid eye disease (TED), including Veligrotrug, a differentiated humanized monoclonal antibody targeting IGF-1R intravenously administered, and Elegrobart, a low-volume, infrequently dosed subcutaneous IGF-1R. The company also develops an anti-thyroid-stimulating hormone receptor (TSHR) candidate for the treatment of Graves' disease and TED. Its portfolio of engineered inhibitors of the neonatal Fc receptor (FcFn) includes VRDN-006, a highly selective Fc fragment, and VRDN-008, a half-life extended bispecific FcRn inhibitor comprising an GC fragment and an albumin-binding domain designed to prolong IGG suppression. The company was formerly known as Miragen Therapeutics, Inc. and changed its name to Viridian Therapeutics, Inc. in January 2021. Viridian Therapeutics, Inc. was incorporated in 2010 and is headquartered in Waltham, Massachusetts.",
 "ko": "Engages in discovering, developing, and commercializing treatments for serious and rare diseases",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "WAT": {
 "name": "Waters Corporation",
@@ -1754,7 +1754,7 @@
 "raw": "Chunghwa Telecom Co., Ltd., together with its subsidiaries, operates as an integrated telecommunications service provider in Taiwan and internationally. The company operates through Consumer Business, Enterprise Business, International Business, and Others segments. Its services primarily include mobile, fixed-line, information and communication technology (ICT), and sales and other services. The company provides mobile services, including prepaid and postpaid plans; fixed-line services, such as fixed broadband and voice, leased line, video, and satellite services; and fixed broadband services comprising broadband access, data communication, and Wi-Fi services. It also offers ICT services consisting of cloud, content delivery network, advanced networks defense system, and web application firewall. In addition, it distributes and sells mobile handsets and wearable devices on its mobile network to customers through its directly owned stores, online store, and third-party retailers, as well as offers interconnection services. The company was incorporated in 1996 and is headquartered in Taipei, Taiwan.",
 "ko": "Operates as an integrated telecommunications service provider in Taiwan and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "CNOBP": {
 "name": "ConnectOne Bancorp Inc. Depositary Shares each representing a 1/40th interest in a share of 5.25% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series A",
@@ -1999,7 +1999,7 @@
 "raw": "Cricut, Inc. engages in the design, marketing, and distribution of a creativity platform that enables users to turn ideas into professional-looking handmade goods in the United States, Canada, the United Kingdom, Ireland, Australia, New Zealand, Western Europe, the Middle East, Latin America, South Africa, and Asia. It operates through Platform and Products segments. The company offers connected machines, accessories, and materials for users to create personalized birthday cards, mugs, T-shirts, and large-scale interior decorations. Its connected machines, which are used to cut, write, score, and create decorative effects on paper, adhesive vinyl, iron-on vinyl, wood, and leather, comprise Cricut Joy family, Cricut Explore family, Cricut Maker family, and Cricut Venture. The company also provides Cricut Design Space, a cloud-based software that integrates with connected machines to enable users to create and work on projects across desktop and mobile devices; Cricut Access and Cricut Access Premium subscription offerings; and in-app purchases of images, fonts, and projects. In addition, it offers a range of accessories and materials, such as Cricut EasyPress, Cricut Mug Press, hand tools, machine replacement tools and blades, and project materials, such as vinyl and iron-on. Further, the company provides craft, DIY, home décor products, and extensions. It offers its products through its third-party brick-and-mortar and online retail partners; and its website cricut.com, as well as through a network of distributors. Cricut, Inc. was formerly known as Provo Craft & Novelty, Inc. and changed its name to Cricut, Inc. in March 2018. The company was incorporated in 1969 and is headquartered in South Jordan, Utah.",
 "ko": "Engages in the design, marketing, and distribution of a creativity platform that enables users to turn ideas into professional-looking handmade goods in the U…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "DEO": {
 "name": "Diageo plc",
@@ -2055,7 +2055,7 @@
 "raw": "Brookfield Infrastructure Partners L.P. engages in the utilities, transport, midstream, and data businesses. The company provides transmission of energy and natural gas, and distribution; transport infrastructure including freight, toll road operations, transportation services and intermodal logistics; midstream infrastructure, such as midstream and storage services; and data transmission and distribution operations. It also owns and operates telecommunication towers. In addition, it offers asset management, and wealth solutions. It operates in the United States, Canada, India, the United Kingdom, Brazil, Japan, Colombia, France, Australia, Germany, and internationally. The company was incorporated in 2007 and is based in Hamilton, Bermuda.",
 "ko": "Engages in the utilities, transport, midstream, and data businesses",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "CNC": {
 "name": "Centene Corporation",
@@ -2069,7 +2069,7 @@
 "raw": "Quest Diagnostics Incorporated provides diagnostic testing and services in the United States. The company develops and delivers diagnostic information services, such as routine, non-routine and advanced clinical testing, anatomic pathology testing, and other diagnostic information services. It also provides services under the Quest Diagnostics brand, as well as under the AmeriPath, Dermpath Diagnostics, ExamOne, and Quanum brands to physicians, hospitals, patients and consumers, health plans, government agencies, employers, retailers, pharmaceutical companies and insurers commercial clinical laboratories, and accountable care organizations through a network of laboratories, patient service centers, phlebotomists in physician offices, call centers and mobile phlebotomists, nurses, and other health and wellness professionals. In addition, the company offers risk assessment services for the life insurance industry; healthcare IT healthcare providers and payers; testing and medical director services at hospital laboratories; test offerings in cardiometabolic and endocrine; cancer; clinical drug monitoring and toxicology; infectious disease, including autoimmune; neurology diagnostics, including Alzheimer's disease; and women's health, such as prenatal genetic; workplace drug testing, testing urine, hair, and oral fluid specimens services; and employer population health services, including biometric screenings, flu shots, and related preventative services. Further, it provides population health solutions; extended care services; develops in vitro diagnostic tests; laboratory diagnostic information and digital health connectivity systems; underwriting support services, including data gathering, paramedical examinations, and clinical laboratory testing and analytics; and national specimen collection and health data solutions. Quest Diagnostics Incorporated was founded in 1967 and is headquartered in Secaucus, New Jersey.",
 "ko": "Provides diagnostic testing and services in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "EHC": {
 "name": "Encompass Health Corporation",
@@ -2097,7 +2097,7 @@
 "raw": "Mega Fortune Company Limited, through its subsidiaries, provides Internet of Things (IoT) solutions and services to various industries. Its IoT integration solution includes consulting, development and implementation, analytics, and evolution. The company also provides IoT maintenance and support services; and business process outsourcing and technical consultant services. In addition, it trades in hardware and IoT-related products. The company was founded in 2011 and is headquartered in Sha Tin, Hong Kong. Mega Fortune Company Limited is a subsidiary of Mericorn Company Limited.",
 "ko": "Provides Internet of Things (IoT) solutions and services to various industries",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "MOH": {
 "name": "Molina Healthcare Inc",
@@ -2307,7 +2307,7 @@
 "raw": "Seneca Foods Corporation provides packaged fruits and vegetables in the United States and internationally. The company offers canned, frozen, and jarred fruits and vegetables; and packaged snack chips and other food products under the private label, as well as under various national and regional brands that the company owns or licenses, including Aunt Nellie's, CherryMan, Green Giant, Green Valley, Libby's, READ, and Seneca. In addition, it packs canned and frozen vegetables. Further, the company engages in the sale of cans, ends, and seeds, as well as aircraft operations. It provides its products to grocery outlets, including supermarkets, mass merchandisers, limited assortment stores, club stores, and dollar stores; specialty retailers; and food service distributors, restaurant chains, industrial markets, other food packagers, and export customers in approximately 55 countries, as well as federal, state, and local governments for school and other feeding programs. Seneca Foods Corporation was incorporated in 1949 and is headquartered in Fairport, New York.",
 "ko": "Provides packaged fruits and vegetables in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "GCT": {
 "name": "GigaCloud Technology Inc Class A Ordinary Shares",
@@ -2321,7 +2321,7 @@
 "raw": "Globalstar, Inc. provides mobile satellite services in the United States, Canada, Europe, Central and South America, and internationally. It offers duplex two-way voice and data products, including mobile voice and data services and equipment for remote business continuity, recreational usage, safety, emergency preparedness and response, and other applications. The company also provides data transmissions using a mobile or fixed device that transmits the location of the device and other information to a central monitoring station, including commercial IoT products; communication and data transmissions using SPOT family of devices, such as SPOT X, SPOT Gen4, and SPOT Trace that emergency alerts, and transmit messages and the location of the device; and voice communication and data transmissions. In addition, it offers commercial IoT devices to track assets comprising cargo containers and rail cars, monitor utility meters, and monitor oil and gas assets; small satellite transmitter modules, such as the STX-3, ST-150 and ST100, and chips that enable an integrator's products to access its network; engineering and other communication services using MSS and terrestrial spectrum licenses; and hardware and software designs to develop specific applications operating over satellite network, as well as the installation of gateways and antennas. It distributes its products through retailers and sales force, as well as www.findmespot.com e-commerce website. The company serves forestry, maritime, government, oil and gas, mining, leisure, emergency services, construction, and transportation sectors. Globalstar, Inc. was founded in 1993 and is headquartered in Covington, Louisiana.",
 "ko": "Provides mobile satellite services in the United States, Canada, Europe, Central and South America, and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "IBTA": {
 "name": "Ibotta Inc. Class A",
@@ -2398,7 +2398,7 @@
 "raw": "Upbound Group, Inc., a technology and data-driven company, provides financial solutions in the United States, Puerto Rico, and Mexico. It operates through four segments: Acima, Rent-A-Center, Brigit, and Mexico. The company also provides furniture, including mattresses, tires, consumer electronics, appliances, tools, handbags, computers, and accessories. In addition, it offers merchandise on an installment sales basis; and the lease-to-own transaction to consumers who do not qualify for traditional financing, the lease-to-own transaction through staffed or unstaffed kiosks located in third-party retailer's locations, and other virtual options. Further, the company provides various financial health products and tools through mobile and web applications. It operates retail installment sales stores under the Get It Now and Home Choice names; lease-to-own and franchising location under the Rent-A-Centre and RimTyme trade names; and company-owned stores, franchise stores, and e-commerce platform through rentacenter.com, getitnowstores.com, and homechoicestores.com. The company was formerly known as Rent-A-Center, Inc. and changed its name to Upbound Group, Inc. in February 2023. Upbound Group, Inc. was incorporated in 1986 and is based in Plano, Texas.",
 "ko": "Provides financial solutions in the United States, Puerto Rico, and Mexico",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "VIA": {
 "name": "Via Transportation Inc. Class A",
@@ -2433,7 +2433,7 @@
 "raw": "ADT Inc. provides security, interactive, and smart home solutions in the United States. The company offers burglar and life safety alarms, smart security cameras, smart home automation systems, and video surveillance systems to detect intrusion; control access; sense movement, smoke, fire, carbon monoxide, leaks, temperature, and other environmental conditions and hazards; and address personal medical emergencies, such as injuries or unanticipated falls. It also provides routine maintenance and installation services for upgraded or additional equipment; and personal emergency response system products and services to sustain independent living, detect when a fall occurs, and provide protection while on the go with geolocation capability. In addition, the company offers ADT+ app, an interactive technology platform; Trusted Neighbor, which allows customers to grant access to their homes through homeowner-authorized credentials and the ADT+ app; automation and smart home solutions, which allow for the remote monitoring and managing of spaces through smartphone applications, customized web portals, and touchscreen panels; and professionally installed and DIY security and smart home solutions. Further, it operates monitoring centers that provide professional and outsourced monitoring services; and field and call centers. The company sells its products under the ADT, ADT Pulse, and ADT+ brands. It serves the residential and small business security and automation markets comprising owners and renters of single-family homes, apartments, and small businesses owners through customer referrals, door-to-door activities, lead generation partners, retail and e-commerce channels, network of field sales and service offices, third-party independent dealers, and authorized dealers. The company was formerly known as Prime Security Services Parent, Inc. and changed its name to ADT Inc. in September 2017. ADT Inc. was founded in 1874 and is headquartered in Boca Raton, Florida.",
 "ko": "Provides security, interactive, and smart home solutions in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "AER": {
 "name": "AerCap Holdings N.V. Ordinary Shares",
@@ -2482,7 +2482,7 @@
 "raw": "CDW Corporation provides information technology (IT) solutions in the United States, the United Kingdom, and Canada. It operates through three segments: Commercial, Government, and Education. The company offers discrete hardware and software products and services, as well as integrated IT solutions, including on-premise and cloud capabilities across hybrid infrastructure, digital experience, and security. It also provides hardware products comprising notebooks/mobile devices, tablets, network communications, collaboration hardware, data storage and servers, desktop computers, and other hardware; and software products, such as cloud solutions, software assurance, application suites, security, virtualization, collaboration and productivity applications, operating systems, and network management. In addition, the company offers advisory and design, software development, implementation, and managed services, as well as warranties. It serves business, government, education, and healthcare customers. The company was formerly known as CDW Computer Centers, Inc. and changed its name to CDW Corporation in June 2003. CDW Corporation was founded in 1984 and is based in Vernon Hills, Illinois.",
 "ko": "Provides information technology (IT) solutions in the United States, the United Kingdom, and Canada",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "CHH": {
 "name": "Choice Hotels International Inc.",
@@ -2510,7 +2510,7 @@
 "raw": "Corpay, Inc. operates as a payments company that helps businesses and consumers to manage and pay their expenses.\nIt operates through Corporate Payments, Vehicle Payments, Lodging Payments, and Other segments. The company offers vehicle payment solutions for fuel, tolls and parking, vehicle compliance, auto insurance and road assistance, fleet maintenance, and long-haul transportation services, as well as prepaid food and transportation vouchers and cards. It also provides corporate payment solutions, such as cross-border payments, spend management solutions, AP modernization, virtual cards, and purchasing and T&E cards. Additionally, it offers lodging payments solutions for employees who travel overnight for work purposes; traveling crews and stranded passengers from airlines and cruise lines; workforce lodging solutions for business travel programs; airline logistics, crew management, insurance, and other payments solutions. Further, the company offers gifts and payroll cards. It serves business, merchant, consumer, and payment network customers. The company was formerly known as FLEETCOR Technologies, Inc. and changed its name to Corpay, Inc. in June 2002. Corpay, Inc. was founded in 1986 and is headquartered in Atlanta, Georgia.",
 "ko": "Operates as a payments company that helps businesses and consumers to manage and pay their expenses",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "CPB": {
 "name": "The Campbell's Company",
@@ -2601,7 +2601,7 @@
 "raw": "The Walt Disney Company operates as an entertainment company in Americas, Europe, and the Asia Pacific. It operates in three segments: Entertainment, Sports, and Experiences. The company produces and distributes film and television content under the ABC Television Network, Disney, Freeform, FX, Fox, National Geographic, and Star brand television channels, as well as ABC television stations and A+E television networks; and produces original content under the Disney Branded Television, FX Productions, Lucasfilm, Marvel, National Geographic Studios, Pixar, Searchlight Pictures, Twentieth Century Studios, 20th Television, and Walt Disney Pictures banners. It also provides direct-to-consumer streaming services through Disney+, Disney+ Hotstar, and Hulu; sports-related video streaming content through ESPN, ESPN on ABC, ESPN+ DTC, and Star; sale/licensing of film and episodic content to television and video-on-demand services; theatrical, home entertainment, and music distribution services; DVD and Blu-ray discs, electronic home video licenses, and VOD rental services; staging and licensing of live entertainment events; and post-production services. In addition, the company operates theme parks and resorts, such as Walt Disney World Resort, Disneyland Resort, Disneyland Paris, Hong Kong Disneyland Resort, Shanghai Disney Resort, Disney Cruise Line, Disney Vacation Club, National Geographic Expeditions, and Adventures by Disney, as well as Aulani, a Disney resort and spa in Hawaii. Further, it licenses its intellectual property (IP) to a third party that owns and operates Tokyo Disney Resort; licenses trade names, characters, visual, literary, and other IP for use on merchandise, published materials, and games; operates a direct-to-home satellite distribution platform; sells branded merchandise through retail, online, and wholesale businesses; and develops and publishes books, comic books, and magazines. The company was founded in 1923 and is based in Burbank, California.",
 "ko": "Operates as an entertainment company in Americas, Europe, and the Asia Pacific",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "DLX": {
 "name": "Deluxe Corporation",
@@ -2615,7 +2615,7 @@
 "raw": "Darden Restaurants, Inc., together with its subsidiaries, owns and operates full-service restaurants in the United States and Canada. The company operates under Olive Garden, LongHorn Steakhouse, Cheddar's Scratch Kitchen, Chuy's, Yard House, Ruth's Chris Steak House, The Capital Grille, Seasons 52, Eddie V's Prime Seafood, Bahama Breeze, The Capital Burger, Darden and Darden Restaurants brand names. Darden Restaurants, Inc. was founded in 1938 and is based in Orlando, Florida.",
 "ko": "Owns and operates full-service restaurants in the United States and Canada",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "EXR": {
 "name": "Extra Space Storage Inc",
@@ -2965,7 +2965,7 @@
 "raw": "Porch Group, Inc. develops and sells software and data solutions, manages insurance services, and provides consumer services related to homeownership in the United States. It operates through four segments: Insurance Services, Software & Data, Consumer Services, and the Reciprocal Segment. The Insurance Services segment manages and operates Porch Reciprocal Exchange, providing services including underwriting, policy renewal, risk management, portfolio management, financial oversight, and investment guideline setting. The Software & Data segment offers subscription and transactional software for inspection, mortgage, title, and roofing companies, as well as data products for insurance and other companies, including home inspection software, title and mortgage software, home factors property insights, and mover marketing products; measurement software for roofers; and move and post-move services. The Consumer Services segment provides warranty products under Porch Warranty and other brands, and moving-related services such as moving labor, TV/Internet, and security setup. The Reciprocal Segment, managed but not owned by Porch, includes Homeowners of America and Porch Reciprocal Exchange, which provides consumers with insurance to protect their homes, through premiums collected on policies. The company was founded in 2011 and is headquartered in Seattle, Washington.",
 "ko": "Develops and sells software and data solutions, manages insurance services, and provides consumer services related to homeownership in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "STZ": {
 "name": "Constellation Brands Inc.",
@@ -3000,7 +3000,7 @@
 "raw": "Alkermes plc, a biopharmaceutical company, engages in the research, development, and commercialization of pharmaceutical products to address unmet medical needs of patients in therapeutic areas in the United States, Ireland, and internationally. The company has a portfolio of proprietary commercial products for the treatment of opioid dependence, alcohol dependence, schizophrenia, bipolar I, and a pipeline of clinical and preclinical product candidates in development for neurological disorders. Its marketed products include ARISTADA, an intramuscular injectable suspension for the treatment of schizophrenia; ARISTADA INITIO for the treatment of schizophrenia in adults; VIVITROL for the treatment of alcohol and prevention of opioid dependence; LYBALVI, an oral atypical antipsychotic drug candidate for the treatment of adults with schizophrenia and bipolar I disorder; and LUMRYZ, an extended-release oral suspension product for the treatment of cataplexy or EDS in pediatric patients. The company also offers proprietary technology platforms to third parties to enable them to develop, commercialize, and manufacture products. It has collaboration agreements primarily with Janssen Pharmaceutica N.V., Janssen Pharmaceutica Inc, and Janssen Pharmaceutica International. Alkermes plc was founded in 1987 and is headquartered in Dublin, Ireland.",
 "ko": "Engages in the research, development, and commercialization of pharmaceutical products to address unmet medical needs of patients in therapeutic areas in the…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "ANF": {
 "name": "Abercrombie & Fitch Company",
@@ -3028,7 +3028,7 @@
 "raw": "Atlanta Braves Holdings, Inc., through its subsidiary, Braves Holdings, LLC, owns and operates the Atlanta Braves Major League Baseball Club in the United States. It operates through Baseball and Mixed-Use Development segments. The company also operates the Braves' ballpark located in Cobb County, a suburb of Atlanta. In addition, it is involved in the mixed-use development business, such as retail, office, hotel, and entertainment operations primarily within The Battery Atlanta. The company was incorporated in 2022 and is headquartered in Atlanta, Georgia.",
 "ko": "Owns and operates the Atlanta Braves Major League Baseball Club in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "BBIO": {
 "name": "BridgeBio Pharma Inc.",
@@ -3077,7 +3077,7 @@
 "raw": "Grid Dynamics Holdings, Inc., together with its subsidiaries, provides enterprise artificial intelligence and digital transformation services in North America, Europe, and internationally. The company offers artificial intelligence services, such as AI-Readiness through strategy consulting, data modernization, rapid and deployment-ready prototyping, and software development lifecycle transformation; identify AI use cases service, which deploys AI in customer-facing, operational, and knowledge management scenarios; AI infrastructure agentic systems; and enterprise AI scale, which helps enterprises gain enterprise-wide efficiency with deployment. It also provides cloud platform and product engineering services, including digital engagement, which delivers modular composable commerce platforms; IoT and edge computing, which assists manufacturers and logistics providers in implementing physical AI; and AI and data platforms. The company serves retail, technology, media and telecom, finance, consumer packaged goods and manufacturing, healthcare and pharma, and other verticals. Grid Dynamics Holdings, Inc. was founded in 2006 and is headquartered in San Ramon, California.",
 "ko": "Provides enterprise artificial intelligence and digital transformation services in North America, Europe, and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "NAMS": {
 "name": "NewAmsterdam Pharma Company N.V. Ordinary Shares",
@@ -3161,7 +3161,7 @@
 "raw": "Coca-Cola Consolidated, Inc., together with its subsidiaries, manufactures, markets, and distributes nonalcoholic beverages in the United States. It operates through Nonalcoholic Beverages and All Other segments. The company offers sparkling beverages; still beverages, including energy products; noncarbonated beverages, such as bottled water, ready to drink coffee and tea, enhanced water, juices, and sports drinks. It also sells its products to other Coca-Cola bottlers; and post-mix products that are dispensed through equipment, which mix the fountain syrups with carbonated or still water enabling fountain retailers to sell finished products to consumers in cups or glasses. In addition, the company manufactures and distributes various other beverage brands comprising Dr Pepper and Monster Energy. It sells and distributes its products directly to customers, including grocery stores, mass merchandise stores, club stores, convenience stores and drug stores, restaurants, schools, amusement parks, and recreational facilities, as well as vending machine outlets. The company was formerly known as Coca-Cola Bottling Co. Consolidated and changed its name to Coca-Cola Consolidated, Inc. in January 2019. Coca-Cola Consolidated, Inc. was founded in 1902 and is headquartered in Charlotte, North Carolina.",
 "ko": "Manufactures, markets, and distributes nonalcoholic beverages in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "DPZ": {
 "name": "Domino's Pizza Inc",
@@ -3252,14 +3252,14 @@
 "raw": "RXO, Inc. engages in truck brokerage business in the United States, Canada, Mexico, Asia, and Europe. It offers truckload freight brokering services. The company also provides asset-light managed transportation and last mile services, as well as freight forwarding services, including facilitation of ocean and air transportation, customs brokerage, and additional domestic services including middle mile. RXO, Inc. was incorporated in 2022 and is headquartered in Charlotte, North Carolina.",
 "ko": "Engages in truck brokerage business in the United States, Canada, Mexico, Asia, and Europe",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "SAIL": {
 "name": "SailPoint Inc.",
 "raw": "SailPoint, Inc. delivers solutions to enable identity security for the enterprise in the Americas, Europe, the Middle East, Africa, the Asia-Pacific, and internationally. Its solutions enable organizations to establish, control, and automate policies that help define and maintain a robust security posture and achieve regulatory compliance; and address various types of systems and identities, including data and applications, employee identities, non-employee identities, and machine identities, as well as enable smarter access decisions, improve business processes, and provide deeper understanding of identity and access. The company offers Identity Security Cloud, a cloud-based identity security solution to discover, manage, and secure all enterprise identity types, as well as the data and cloud infrastructure; and IdentityIQ, a customer-hosted identity security solution. It also provides SailPoint platform, a security platform engineered to unify identity, data, and security intelligence in real time. It serves financial services, media, energy and utilities, technology, life sciences, and healthcare, as well as government agencies and public universities. The company was founded in 2005 and is headquartered in Austin, Texas.",
 "ko": "Offers Identity Security Cloud, a cloud-based identity security solution to discover, manage, and secure all enterprise identity types, as well as the data an…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "VFC": {
 "name": "V.F. Corporation",
@@ -3357,7 +3357,7 @@
 "raw": "Netskope, Inc., a cybersecurity company, provides security, networking, and analytics solutions to largest enterprises to mid-sized companies worldwide. The company develops Netskope One platform, a cloud-native platform for securing and accelerating the digital interactions of enterprises. Its platform offers security products comprising cloud inline security, cloud access security broker, data loss prevention, threat protection, secure web gateway, private access, remote browser isolation, Software-as-a-Service (SaaS) security posture management, data security posture management, and enterprise browser solutions for safeguarding human users, non-human entities, and data from cyber threats through the use of zero trust principles. The company's platform also provides networking products, such as Firewall-as-a-Service, internet of things/operational technology intelligence, software-defined wide-area network, dedicated egress IP, and Cloud Packet Stream solutions that enhance performance, resilience, connectivity, and security; and analytics solutions, including advanced analytics, user and entity behavior analytics, data lineage, and digital experience management that enables enterprises with insights into user activity, data movement, and security events across the web, cloud, SaaS, AI applications, private applications, and other environments. Netskope, Inc. was formerly known as Skope, Inc. and changed its name to Netskope, Inc. in November 2012. Netskope, Inc. was incorporated in 2012 and is based in Santa Clara, California.",
 "ko": "Provides security, networking, and analytics solutions to largest enterprises to mid-sized companies worldwide",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "PATK": {
 "name": "Patrick Industries Inc.",
@@ -3385,7 +3385,7 @@
 "raw": "Radware Ltd., together with its subsidiaries, develops, manufactures, and markets cyber security and application delivery solutions for cloud, on-premises, and software defined data centers. The company operates in two segments, Radware's Core Business and The Hawks' Business. It offers cloud application protection service, cloud WAF, bot manager, API protection, web DDoS protection, client-side protection, threat intelligence, Kubernetes WAAP, and Alteon integrated WAF; cloud DDoS protection service, web DDoS protection defencepro X, cyber controller, AI SOC Xpert, and firewall-as-a-service; and Alteon, linkproof NG, and SSL inspection services. The company serves healthcare, government, online business, SaaS, education, open banking, MSSP solutions, and financial services through independent distributors, which include value added resellers, original equipment manufacturers, and system integrators. It operates in the United States, the Asia Pacific, Europe, the Middle East, Africa, and internationally. Radware Ltd. was incorporated in 1996 and is headquartered in Tel Aviv-Yafo, Israel.",
 "ko": "Develops, manufactures, and markets cyber security and application delivery solutions for cloud, on-premises, and software defined data centers",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "RHP": {
 "name": "Ryman Hospitality Properties Inc. (REIT)",
@@ -3469,7 +3469,7 @@
 "raw": "Magnite, Inc., together with its subsidiaries, operates an independent omni-channel sell-side advertising platform in the United States and internationally. The company's platform offers applications and services for sellers of digital advertising inventory, or publishers that own and operate CTV channels, applications, websites, and other digital media properties to manage and monetize their inventory; and for buyers, including advertisers, agencies, agency trading desks, and demand side platforms to buy digital advertising inventory, as well as an independent marketplace that brings buyers and sellers together. It markets its solutions through sales teams that operate from various locations. Magnite, Inc. was formerly known as The Rubicon Project, Inc. and changed name to Magnite, Inc. in July 2020. The company was incorporated in 2007 and is headquartered in New York, New York.",
 "ko": "Operates an independent omni-channel sell-side advertising platform in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "SBGI": {
 "name": "Sinclair Inc. Class A",
@@ -3490,7 +3490,7 @@
 "raw": "The Wendy's Company, together with its subsidiaries, engages in the operation, development, and franchising of a system of quick-service restaurants in the United States and internationally. The company operates through the Wendy's U.S., Wendy's International, and Global Real Estate & Development segments. Its restaurants offer a menu that includes hamburger sandwiches and chicken sandwiches; chicken tenders and nuggets, chili, french fries, baked potatoes, salads, soft drinks, Frosty desserts, and kids' meals; breakfast menu, including the Breakfast Baconator sandwich and seasoned products; and a variety of promotional products on a limited time basis. The company also owns and leases real estate properties. As of December 28, 2025, there were 5,969 Wendy's restaurants in operation in the United States and 1,428 Wendy's restaurants in operation in 38 foreign countries and U.S. territories. The company was formerly known as Wendy's/Arby's Group, Inc. and changed its name to The Wendy's Company in July 2011. The Wendy's Company was founded in 1969 and is headquartered in Dublin, Ohio.",
 "ko": "Engages in the operation, development, and franchising of a system of quick-service restaurants in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "ZS": {
 "name": "Zscaler Inc.",
@@ -3525,14 +3525,14 @@
 "raw": "Liberty Live Holdings, Inc. operates as a live entertainment company. It promotes live music events; manages artists and athletes, and engages in music venue operations. The company also sells tickets for events and third-party clients. In addition, it offers advertising services; and creates and maintains relationships with sponsors. Liberty Live Holdings, Inc. is headquartered in Englewood, Colorado.",
 "ko": "Operates as a live entertainment company",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "LYV": {
 "name": "Live Nation Entertainment Inc.",
 "raw": "Live Nation Entertainment, Inc. operates as a live entertainment company worldwide. The company operates through Concerts, Ticketing, and Sponsorship & Advertising segments. Its Concerts segment promotes live music events in its owned or operated venues, and in rented third-party venues. This segment operates and manages music venues; produces music festivals; creates associated content; and offers management and other services to artists. The Ticketing segment manages the ticketing operations, including the provision of ticketing software and services to consumers with marketplace for tickets and event information through mobile apps, other websites, and retail outlets, as well as its websites, such as livenation.com and ticketmaster.com; and provides ticket resale services. This segment offers ticketing services for arenas, stadiums, amphitheaters, music clubs, concert promoters, professional sports franchises and leagues, college sports teams, performing arts venues, museums, and theaters. Its Sponsorship & Advertising segment sells international, national, and local sponsorships and placement of advertising, including signage, online advertising, and promotional programs; rich media offering, including advertising related with live streaming and music-related content; and ads through distribution network of venues, events, and websites. This segment also manages the development of strategic sponsorship programs, as well as develops, books, and produces custom events or programs for specific brands. It owns, operates, or leases entertainment venues. The company was formerly known as Live Nation, Inc. and changed its name to Live Nation Entertainment, Inc. in January 2010. Live Nation Entertainment, Inc. was incorporated in 2005 and is headquartered in Beverly Hills, California.",
 "ko": "Operates as a live entertainment company worldwide",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "PCOR": {
 "name": "Procore Technologies Inc.",
@@ -3707,7 +3707,7 @@
 "raw": "Vestis Corporation provides uniform rentals and workplace supplies in the United States and Canada. Its products include uniform options, such as shirts, pants, outerwear, gowns, scrubs, visibility garments, particulate-free garments, and flame-resistant garments, as well as shoes and accessories; and workplace supplies, including managed restroom supply services, first-aid supplies and safety products, floor mats, towels, and linens. The company serves manufacturing, hospitality, retail, food processing, food service, pharmaceuticals, healthcare, automotive, and cleanroom industries. Vestis Corporation was founded in 1936 and is headquartered in Roswell, Georgia.",
 "ko": "Provides uniform rentals and workplace supplies in the United States and Canada",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "ATEX": {
 "name": "Anterix Inc.",
@@ -3812,7 +3812,7 @@
 "raw": "ZIM Integrated Shipping Services Ltd., together with its subsidiaries, provides container shipping and related services in Israel and internationally. The company offers door-to-door and port-to-port transportation services for various types of customers, including end-users, consolidators, and freight forwarders. It also provides ZIMonitor, a reefer cargo tracking service, a device attached to the engine of the reefer, and allows customers to track and monitor, cargo, such as pharmaceuticals, food and delicate electronics. As of December 31, 2025, it operated a fleet of 128 vessels, such as 115 container vessels and 13 vehicle transport vessels, as well as a network of 56 weekly lines. ZIM Integrated Shipping Services Ltd. was incorporated in 1945 and is headquartered in Haifa, Israel.",
 "ko": "Provides container shipping and related services in Israel and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "AXTA": {
 "name": "Axalta Coating Systems Ltd. Common Shares",
@@ -3910,7 +3910,7 @@
 "raw": "Ironwood Pharmaceuticals, Inc., a biotechnology company, focuses on the development and commercialization of therapies for gastrointestinal (GI) and rare diseases in the United States and internationally. It sells linaclotide, a guanylate cyclase type-C (GC-C) agonist for the treatment of adults suffering from irritable bowel syndrome with constipation or chronic idiopathic constipation, as well as for pediatric patients suffering from functional constipation under the LINZESS and CONSTELLA names. The company is also developing IW-3300, a GC-C agonist for the treatment of visceral pain conditions, including interstitial cystitis/bladder pain syndrome and endometriosis; and Apraglutide, a synthetic peptide long-acting analog of glucagon-like peptide-2 for short bowel syndrome patients dependent on parenteral support, as well as for acute graft versus host disease. It has strategic partnerships with AbbVie Inc., AstraZeneca AB, and Astellas Pharma Inc. for the development and commercialization of linaclotide. The company was formerly known as Microbia, Inc. and changed its name to Ironwood Pharmaceuticals, Inc. in April 2008. Ironwood Pharmaceuticals, Inc. was incorporated in 1998 and is headquartered in Boston, Massachusetts.",
 "ko": "Focuses on the development and commercialization of therapies for gastrointestinal (GI) and rare diseases in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "NET": {
 "name": "Cloudflare Inc. Class A",
@@ -3931,14 +3931,14 @@
 "raw": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a risk-based layer of security for an organization's cloud, mobile, and web applications; API Access Management, which enables organizations to secure APIs as systems; Access Gateway, which extends the Okta platform to hybrid IT environments; Okta Device Access, which extends Okta platform's secure access management to the device login experience; Universal Directory for a cloud-based system of record. The company also provides Identity Threat Protection; Identity Security Posture Management for security measures and safeguards digital assets; Okta for AI Agents to discover, register, authenticate, govern, and manage AI Agents; Identity Governance and Administration products, including Lifecycle Management, Okta Workflows, Okta Identity Governance, and Cross App Access; Advanced Server Access for continuous and contextual access management to secure cloud infrastructure; and Okta Privileged Access to reduce risk with unified access and governance management. In addition, it provides Universal Login, a standards-based login infrastructure; Attack Protection Suite to minimize risks associated with identity-targeted attacks; Adaptive MFA; Passwordless, which enables users to login without a password; Machine-to-Machine Tokens for authentication and authorization with NHIs; Private Cloud, a deployment option; Organizations, which support a large number of partners or customers; Extensibility, which enables customers to build customized identity flows; Fine Grained Authorization, which manages complex authorization scenarios; and Auth0 for AI Agents to secure and scale agentic applications. The company was formerly known as Saasure, Inc. Okta, Inc. was incorporated in 2009 and is headquartered in San Francisco, California.",
 "ko": "Operates as an identity partner in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "PANW": {
 "name": "Palo Alto Networks Inc.",
 "raw": "Palo Alto Networks, Inc. provides cybersecurity solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. It offers Prisma Access, a secure access service edge solution; Strata Cloud Manager, a network security management solution; and Prisma AIRS to protect customers' entire AI ecosystem. It provides a comprehensive cloud native application protection platform; and Code to Cloud platform, as well as offers VM-Series and CN-Series virtual firewalls for inline network security on multi- and hybrid-cloud environments. It provides security operation solutions through the Cortex platform that includes Cortex XSIAM, an AI-driven security operations platform; Cortex XDR to prevent, detect, and respond to cybersecurity attacks; and Cortex XSOAR for security orchestration, automation, and response; and Cortex Xpanse for attack surface management, as well as offers threat intelligence and advisory services under the Unit 42 name. It provides subscription services covering the areas of threat prevention, malware and persistent threat, URL filtering, laptop and mobile device protection, DNS security, Internet of Things security, SaaS security API, and SaaS security inline; and threat intelligence, data loss prevention, services to resolve network disruptions, and sensitive data protection. It offers professional services, including architecture design and planning, implementation, configuration, and firewall migration; education services, such as certifications, as well as online and in-classroom training; and support services. It sells its products and services through its channel partners, as well as directly to enterprises, service providers, and government entities operating in various industries, including education, energy, financial services, government entities, healthcare, Internet and media, manufacturing, public sector, and telecommunications. The company was incorporated in 2005 and is headquartered in Santa Clara, California.",
 "ko": "Provides cybersecurity solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "PVH": {
 "name": "PVH Corp.",
@@ -3959,7 +3959,7 @@
 "raw": "Qualys, Inc. provides cloud-based platform delivering information technology (IT), security, and compliance solutions in the United States and internationally. The company provides Qualys Cloud Apps, which include cybersecurity asset management; enterprise TruRisk management; vulnerability management, detection, and response; total application security; patch management; custom assessment and remediation; multi-vector endpoint detection and response; policy audit; and file integrity monitoring. It offers TotalCloud, a cloud-native application protection platform, which include cloud workload protection, cloud detection and response, cloud security posture management, infrastructure as code, SaaS security posture management, cloud infrastructure and entitlement management, and Kubernetes and container security. In addition, the company markets and sells IT, security, and compliance solutions; offers Qualys' Enterprise TruRisk platform that enables customers to identify and manage IT and operational technology assets; collect and analyze IT security data; discover and prioritize vulnerabilities; quantify cyber risk exposure; recommend and implement remediation actions; and verify the implementation of such actions. Further, it offers asset tagging and management; reporting and dashboards; questionnaires and collaboration; remediation and workflow; big data correlation and analytics engine; and alerts and notifications. The company offers its solutions to enterprises, government entities, and small and medium-sized businesses in various industries, including education, financial services, government, healthcare, insurance, manufacturing, media, retail, technology, and utilities through its sales teams, as well as through security consulting organizations, managed service providers, resellers, cloud providers, and consulting firms. Qualys, Inc. was incorporated in 1999 and is headquartered in Foster City, California.",
 "ko": "Provides cloud-based platform delivering information technology (IT), security, and compliance solutions in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "RGTI": {
 "name": "Rigetti Computing Inc.",
@@ -3973,28 +3973,28 @@
 "raw": "Rapid7, Inc. provides cybersecurity software and services under the Rapid7, Nexpose, and Metasploit brand names. It offers Rapid7 Agent, a software-based agent that is used on assets across on-premises and cloud environments to centralize and monitor data on company's platform; Rapid7 Network Sensor that analyzes raw end-to-end network traffic to increase visibility into user activity, pinpoint real threats, and investigations; Rapid7 Cloud Event Data Harvesting that offers visibility into changes made to cloud resources; and third-party integrations and ecosystem, as well as orchestration and automation solutions. It also offers various platforms, including Rapid7 managed threat complete consisting of managed detection response that delivers end-to-end threat detection and response; Incident Command, a security information and event management, and extended detection and response solution; Incident Response Services to prepare and respond to potential breaches; Threat Intelligence; Managed Digital Risk Protection; Exposure Command, an exposure management to provide attack surface visibility; and Command Essentials to provide strong security for workloads leveraging real-time visibility, identity analysis, and automated remediation. In addition, it provides Surface Command, a Cyber Asset Attack Service Management solution to detect and prioritize security issues from endpoint to cloud; Vector Command, a continuous red-teaming service that validates the external attack surface exposures and tests defenses; Rapid7 Cloud Security, a cloud risk and compliance management solution; Rapid7 Application Security, a dynamic application security testing tool; and Rapid7 Vulnerability Management, a vulnerability management solution that provides visibility across on-premise and remote endpoints for security. Further, it offers offloads day-to-day, advisory, and professional services. The company was incorporated in 2000 and is headquartered in Boston, Massachusetts.",
 "ko": "Provides cybersecurity software and services under the Rapid7, Nexpose, and Metasploit brand names",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "S": {
 "name": "SentinelOne Inc. Class A",
 "raw": "SentinelOne, Inc. operates as a cybersecurity provider in the United States and internationally. The company's Singularity Platform delivers an artificial intelligence-powered autonomous threat prevention, detection, and response capabilities across an organization's endpoints, cloud workloads, and identify credentials, which enables seamless and autonomous protection against a spectrum of cyber threats. It also offers generative AI-security agent (Purple AI), security information and event management, endpoint security, cloud security, identity security, exposure and vulnerability management, and threat services. The company has a collaboration with Amazon Web Services (AWS) to deliver unified AI governance for customers building on Amazon Bedrock. The company was formerly known as Sentinel Labs, Inc. and changed its name to SentinelOne, Inc. in March 2021. SentinelOne, Inc. was incorporated in 2013 and is headquartered in Mountain View, California.",
 "ko": "Operates as a cybersecurity provider in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "TAC": {
 "name": "TransAlta Corporation Ordinary Shares",
 "raw": "TransAlta Corporation engages in the development, production, and sale of electric energy. It operates through Hydro, Wind and Solar, Gas, Energy Transition, and Energy Marketing segments. The Hydro segment holds interest of approximately 922 megawatts (MW) located in Alberta and Canada. The Wind and Solar segment has a net ownership interest of approximately 2,587 MW located in Alberta, Canada, the Unites States, and Western Australia, as well as battery storage facilities. The Gas segment has a net ownership interest of approximately 4834 MW located in Alberta, Canada, the Unites States, and Western Australia. The Energy Transition segment has a net ownership interest of approximately 671 MW located in the United States, as well as operates the Skookumchuck hydro facility in Centralia. The Energy Marketing segment is involved in the trading of electricity, natural gas, and environmental products. TransAlta Corporation was founded in 1909 and is headquartered in Calgary, Canada.",
 "ko": "Engages in the development, production, and sale of electric energy",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "TENB": {
 "name": "Tenable Holdings Inc.",
 "raw": "Tenable Holdings, Inc. provides cyber exposure management solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. Its platforms include Tenable AI Exposure, a solution that helps organizations identify, assess, and reduce security risks associated with the use of artificial intelligence technologies; Tenable Vulnerability Management, a cloud-delivered software as a service that provides organizations with a risk-based view of traditional and modern attack surfaces; Tenable Cloud Security, a cloud security solution for use in exposing and closing priority security gaps caused by misconfigurations, risky entitlements, and vulnerabilities; Tenable Identity Exposure, a solution for end-to-end protection from identity-based threats; and Tenable Web App Scanning, which provides configuration and management of web app scans. The company also provides Tenable Attack Surface Management, an external attack surface management solution; Tenable Security Center, an on-premises vulnerability management solution; and Tenable OT Security, a unified security solution for converged OT/IoT environments that provide threat detection, asset tracking, vulnerability management, and configuration control capabilities to protect OT environments, including industrial networks. In addition, it offers Nessus, a vulnerability assessment solution for cybersecurity industry and enterprise platform; and Nessus Expert, which enables users to programmatically detect cloud infrastructure misconfigurations and vulnerabilities in the design and build phase of the software development lifecycle. Tenable Holdings, Inc. was founded in 2002 and is headquartered in Columbia, Maryland.",
 "ko": "Provides cyber exposure management solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "TYRA": {
 "name": "Tyra Biosciences Inc.",
@@ -4092,7 +4092,7 @@
 "raw": "Welltower Inc., an S&P 500 company, is positioned at the center of the silver economy, focusing on rental housing for aging seniors across the United States, United Kingdom, and Canada. Their portfolio of 2,500+ seniors and wellness housing communities are positioned at the intersection of housing and hospitality, creating vibrant communities for mature renters and older adults. They believe our real estate portfolio is unmatched, located in highly attractive micro markets with stunning built environments. Yet, Welltower is an unusual real estate organization as they view themselves as an operating company in a real estate wrapper, driven by highly aligned partnerships and an unconventional culture. Through their disciplined approach to capital allocation powered by their Data Science platform and superior operating results driven by the Welltower Business System - their end-to-end operating platform - they aspire to deliver long-term compounding of per share growth for their existing investors, North Star. Welltower Inc. was incorporated in 1970 in Delaware and is based in Toledo, Ohio.",
 "ko": "Markets with stunning built environments",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "YUM": {
 "name": "Yum! Brands Inc.",
@@ -4127,7 +4127,7 @@
 "raw": "Liberty Global Ltd., together with its subsidiaries, provides broadband internet, video, fixed-line telephony, and mobile communications services to residential and business customers in Europe. It offers intelligent WiFi and broadband internet services, such as ONE Connect, which enables fast and flexible introductions of new hardware and services, as well as cloud-to-cloud open API integration; Smart Security that provides network security, safe browsing and fraud prevention measures; Smart Home, which provides enhanced entertainment and home automation and security services; and Connect Box, an intelligent WiFi and telephony gateway. The company provides various tiers of digital video programming and audio services, as well as digital video recorders and multimedia home gateway systems; Horizon 5, a cloud-based, multi-screen entertainment platform that combines linear television, including recording and replay features and video-on-demand services; Replay TV, a multimedia gateway service; video-on-demand that provides subscribers with access to a broad library of movies and television series; Horizon Go, an online mobile app; and channels, including general entertainment, sports, movies, series, documentaries, lifestyles, news, adult, children, and ethnic and foreign channels. In addition, it offers postpaid and prepaid mobile services; circuit-switched telephony services; and personal call manager, unified messaging, and multiple lines for additional fees. Further, the company offers business services comprising voice, advanced data, video, wireless, cloud-based services, and mobile and fixed-mobile convergence services to small businesses, and medium and large enterprises, as well as on a wholesale basis to other operators. It operates in Belgium, Ireland, Slovakia, and internationally. Liberty Global Ltd. was founded in 2004 and is based in Hamilton, Bermuda.",
 "ko": "Provides broadband internet, video, fixed-line telephony, and mobile communications services to residential and business customers in Europe",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "MMSI": {
 "name": "Merit Medical Systems Inc.",
@@ -4148,7 +4148,7 @@
 "raw": "PubMatic, Inc., a technology company, engages in the provision of a cloud infrastructure platform that enables real time programmatic advertising transactions for digital content creators, advertisers, agencies, agency trading desks, and demand side platforms worldwide. Its PubMatic SSP is a sell side platform for the purchase and sale of digital advertising inventory for publishers and buyers. The company also provides OpenWrap, a header bidding solution; Connect, a solution that provides additional data and insights to publishers and buyers; Activate, which allows buyers to execute direct deals on its platform across publisher inventory; Convert, a commerce media solution; and Identity Hub, an ID management tool for publishers that leverages specialized technology infrastructure to simplify alternative identifier marketplace. Its platform supports an array of ad formats and digital device types, including mobile app, mobile web, desktop, display, video, over the top video, connected television, and media. The company was incorporated in 2006 and is based in Redwood City, California.",
 "ko": "Engages in the provision of a cloud infrastructure platform that enables real time programmatic advertising transactions for digital content creators, adverti…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "RYDE": {
 "name": "Ryde Group Ltd. Class A Ordinary Shares",
@@ -4162,7 +4162,7 @@
 "raw": "A10 Networks, Inc. provides secure application and network infrastructure solutions in the United States, the rest of Americas, Japan, rest of the Asia Pacific, Europe, the Middle East, and Africa. The company offers security products, such as ThreatX, a web application protection platform; A10 Defend DDoS Detector, a network-wide anomaly detection product; A10 Defend DDoS Orchestrator, a defense, orchestration, and management product; A10 Defend DDoS Mitigator, a mitigation product with automation; A10 Defend Threat Control, an attack SaaS platform; and Defend Next-Gen WAF, an integrated application delivery and web application firewall. It also provides infrastructure products, including A10 Thunder ADC, an application delivery controller and load balancer; A10 Thunder CFW, a consolidated network security platform with stateful firewall, IPsec VPN, CGN, ADC, SSLi, and secure web gateway; A10 Thunder CGN, a NAT, IPv4 preservation and IPv6 migration product; and SSL insight in Thunder CFW, a TLS and SSL decryption for real-time visibility into encryption traffic under the SSLi brand. In addition, the company provides centralized management and analytics comprising A10 Control, a centralized, management, control, and analytics platform for agile operations and automation. It serves telecommunications, technology, financial services, public sector, industrial, retail, gaming, and education industries through distribution channels, distributors, value added resellers, and system integrators. The company was incorporated in 2004 and is headquartered in San Jose, California.",
 "ko": "Provides secure application and network infrastructure solutions in the United States, the rest of Americas, Japan, rest of the Asia Pacific, Europe, the Midd…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "BWLP": {
 "name": "BW LPG Limited Common Shares",
@@ -4183,7 +4183,7 @@
 "raw": "Criteo S.A., a technology company, provides platform to connects the commerce ecosystem for brands, agencies, retailers, and media owners to drive measurable business outcomes in North and South America, Europe, the Middle East, Africa, and the Asia-Pacific. It operates in two segments, Retail Media and Performance Media. The Retail Media segment connects brands to shoppers at the digital point of sale through personalized ads that appear on retailer websites and across the open internet. The Performance Media segment encompasses commerce activation, monetization, and services that enable advertisers to reach and convert consumers across channels. It also offers Commerce Max, a suite of retail media demand-side tools that allow brands, agencies, and retailers to plan and buy media across retailer and open internet inventory with closed-loop, product-level measurement, and return-on-ad-spend optimization; Commerce Growth, a solution for continuous customer acquisition and retention for performance marketers and agencies; and GO, an AI-driven solution that automates campaign creation and optimization. In addition, the company provides Commerce Yield, which offers monetization solutions that help retailers and marketplaces maximize the value of their digital assets through inventory and data management, packaging, and in-depth insights; Commerce Grid, a commerce-focused supply side platform for media owner data and inventory monetization; and Criteo Shopper Graph, which derives clients' proprietary commerce data, such as transaction activity on their digital properties. It serves retail, travel and marketplaces, and other commerce companies. Criteo S.A. was incorporated in 2005 and is headquartered in Paris, France.",
 "ko": "Provides platform to connects the commerce ecosystem for brands, agencies, retailers, and media owners to drive measurable business outcomes in North and Sout…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "INTA": {
 "name": "Intapp Inc.",
@@ -4232,7 +4232,7 @@
 "raw": "OUTFRONT Media Inc. is one of the largest and most trusted out-of-home media companies in the U.S., helping brands connect with audiences in the moments and environments that matter most. As OUTFRONT evolves, it's defining a new era of in-real-life marketing, turning public spaces into platforms for creativity, connection, and cultural relevance. With a nationwide footprint across billboards, digital displays, transit systems, and other out-of-home formats, OUTFRONT turns creative into powerful real-world experiences. Its in-house agency, OUTFRONT STUDIOS, and award-winning innovation team, XLabs, deliver standout storytelling, supported by advanced technology and data tools that can drive measurable impact. OUTFRONT Media Inc. was established in 2013 and was incorporated in Maryland.",
 "ko": "OUTFRONT Media Inc. is one of the largest and most trusted out-of-home media companies in the U.S., helping brands connect with audiences in the moments and e…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "QNST": {
 "name": "QuinStreet Inc.",
@@ -4253,7 +4253,7 @@
 "raw": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, it provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. The company provides its services under the Visa, Visa Electron, V PAY, Interlink, and PLUS brands. It serves consumers, sellers, financial institutions, and government entities. Visa Inc. was founded in 1958 and is headquartered in San Francisco, California.",
 "ko": "Operates as a payments technology company in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "WLY": {
 "name": "John Wiley & Sons Inc.",
@@ -4309,7 +4309,7 @@
 "raw": "Navan, Inc. operates an AI-powered software platform to simplify the travel and expense experience, benefiting users, customers, and suppliers. The company offers AI-powered travel, payments, and expense management solutions to streamline the travel lifecycle, from booking and policy enforcement to payment processing, expense reconciliation, and reporting. It serves finance, human resources, travel managers, inventory, and other markets. It has partnership with OpenTable Partner for AI-Powered Business Travel Planning. Navan, Inc. was formerly known as TripActions, Inc. and changed its name to Navan, Inc. in February 2023. The company was incorporated in 2015 and is based in Palo Alto, California.",
 "ko": "Operates an AI-powered software platform to simplify the travel and expense experience, benefiting users, customers, and suppliers",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "RELX": {
 "name": "RELX PLC PLC American Depositary Shares (Each representing One Ordinary Share)",
@@ -4330,7 +4330,7 @@
 "raw": "AMC Entertainment Holdings, Inc. engages in the theatrical exhibition business in the United States and internationally. It owns, operates, or has interests in theatres. The company was founded in 1920 and is headquartered in Leawood, Kansas.",
 "ko": "Engages in the theatrical exhibition business in the United States and internationally",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "AVAV": {
 "name": "AeroVironment Inc.",
@@ -4344,7 +4344,7 @@
 "raw": "Atlanta Braves Holdings, Inc., through its subsidiary, Braves Holdings, LLC, owns and operates the Atlanta Braves Major League Baseball Club in the United States. It operates through Baseball and Mixed-Use Development segments. The company also operates the Braves' ballpark located in Cobb County, a suburb of Atlanta. In addition, it is involved in the mixed-use development business, such as retail, office, hotel, and entertainment operations primarily within The Battery Atlanta. The company was incorporated in 2022 and is headquartered in Atlanta, Georgia.",
 "ko": "Owns and operates the Atlanta Braves Major League Baseball Club in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "CASY": {
 "name": "Casey's General Stores Inc.",
@@ -4505,7 +4505,7 @@
 "raw": "Lattice Semiconductor Corporation, together with its subsidiaries, develops and sells semiconductor, silicon-based and silicon-enabling, evaluation boards, and development hardware products in Asia, Europe, and the Americas. It offers field programmable gate arrays (FPGA), which are regular arrays of logic that can be custom-configured by the user through software. The company's products include small FPGA platforms, including Lattice Nexus and Lattice Nexus 2; Lattice Avant, a mid-range FPGA platform; general purpose FPGA, such as Lattice Avant-G, Certus-NX, CertusPro, and Certus-N2; and specialized FPGAs, which includes Lattice Avant-E, Avant-X, SCP, MachXO, iCE, CrossLink,and CrossLinkPlus. It also provides design software that includes Lattice Radiant to deliver tools that enable predictable design convergence; Lattice Propel for creating embedded processor-based designs; develops Lattice Automate for industrial automation and robotics; Lattice mVision forlow power embedded vision; Lattice ORAN for control data security, fronthaul synchronization, and low power hardware acceleration; Lattice sensAI for Edge AI applications; Lattice Sentry for hardware security implementation; and Lattice Drive for automotive system designs and applications. In addition, the company offers Glance, an edge AI application software that allows users to control the AI and computer vision experiences for various edge applications, including client computing, industrial, and automotive applications; and sells video connectivity application specific standard products. Further, it provides standard IP and IP core licensing, patent monetization, and IP services. The company serves communications and computing, industrial and automotive, and consumer markets. Lattice Semiconductor Corporation was incorporated in 1983 and is headquartered in Hillsboro, Oregon.",
 "ko": "Develops and sells semiconductor, silicon-based and silicon-enabling, evaluation boards, and development hardware products in Asia, Europe, and the Americas",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "PEN": {
 "name": "Penumbra Inc.",
@@ -4575,7 +4575,7 @@
 "raw": "American Tower Corporation one of the largest global REITs, is a leading independent owner, operator and developer of multitenant communications real estate with a portfolio of over 147,000 communications sites and a highly interconnected footprint of U.S. data center facilities. American Tower Corporation was incorporated in 1995 in Delaware and is based in Massachusetts, Boston.",
 "ko": "Is a leading independent owner, operator and developer of multitenant communications real estate with a portfolio of over 147,000 communications sites and a h…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "CTRI": {
 "name": "Centuri Holdings Inc.",
@@ -4645,14 +4645,14 @@
 "raw": "Crown Castle owns, operates and leases approximately 40,000 cell towers across the U.S. This nationwide portfolio serves as the foundation of wireless connectivity that provides cities and communities access to essential data, technology and wireless service  bringing information, ideas, innovations and the connectivity of modern life to help people and businesses thrive. Crown Castle Inc. was established in 1994 and was incorporated in Delaware.",
 "ko": "Owns, operates and leases approximately 40,000 cell towers across the U.S. This nationwide portfolio serves as the foundation of wireless connectivity that pr…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "CHEF": {
 "name": "The Chefs' Warehouse Inc.",
 "raw": "The Chefs' Warehouse, Inc., together with its subsidiaries, distributes specialty food and center-of-the-plate products in the United States, the Middle East, and Canada. It offers specialty food products, such as artisan charcuterie, specialty cheeses, unique oils and vinegars, truffles, caviar, chocolate, and pastry products and center-of-the-plate products that includes custom cut beef, seafood, and hormone-free poultry, as well as produce and broadline food products comprising cooking oils, butter, eggs, milk, and flour. The company serves menu-driven independent restaurants, fine dining establishments, country clubs, hotels, caterers, culinary schools, bakeries, patisseries, chocolatiers, cruise lines, casinos, and specialty food stores. It markets its center-of-the-plate products directly to consumers through a mail and e-commerce platform. The Chefs' Warehouse, Inc. was founded in 1985 and is headquartered in Ridgefield, Connecticut.",
 "ko": "Distributes specialty food and center-of-the-plate products in the United States, the Middle East, and Canada",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "CSCO": {
 "name": "Cisco Systems Inc. (DE)",
@@ -4722,21 +4722,21 @@
 "raw": "NGL Energy Partners LP engages in the crude oil, condensate, natural gas liquids, crude oil and produced water businesses in the United States. It operates through three segments: Water Solutions, Crude Oil Logistics, and Liquids Logistics. The Water Solutions segment transports, treats, recycles, and disposes produced and flowback water generated from crude oil and natural gas production; aggregates and sells recovered crude oil; disposes solids, such as tank bottoms, and drilling fluid and muds, as well as performs truck washouts; and sells produced water for reuse and recycle, and brackish non-potable water. The Crude Oil Logistics segment purchases crude oil from producers and marketers and transports it to refineries for resale at pipeline injection stations, storage terminals, barge loading facilities, rail facilities, refineries, and other trade hubs; and provides storage, terminaling, and transportation services through pipelines and storage tanks. The Liquids Logistics segment offers natural gas liquids to commercial, retail, and industrial customers across the United States and Canada through its five terminals, third-party storage and terminal facilities, nine common carrier pipelines and a fleet of leased railcars. This segment also provides services for marine exports of butane through its facility located in Chesapeake, Virginia; and owns a propane pipeline in Michigan. NGL Energy Holdings LLC serves as the general partner of the company. NGL Energy Partners LP was founded in 1940 and is headquartered in Tulsa, Oklahoma.",
 "ko": "Engages in the crude oil, condensate, natural gas liquids, crude oil and produced water businesses in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "PRG": {
 "name": "PROG Holdings Inc.",
 "raw": "PROG Holdings, Inc., a financial technology holding company, provides payment options to consumers in the United States. The company operates through two segments: Progressive Leasing and Four. It owns Progressive Leasing, an in-store, app-based, and e-commerce point-of-sale lease-to-own solutions provider; and Four, which enables consumers of all credit backgrounds to pay for purchases over time through short-term, interest-free instalment buy-now-pay-later BNPL plans. The company offers Purchasing Power, that provides these underserved customers with alternatives to traditional financing options. The company was formerly known as Aaron's Holdings Company, Inc. and changed its name to PROG Holdings, Inc. in December 2020. PROG Holdings, Inc. was founded in 1955 and is based in Draper, Utah.",
 "ko": "Provides payment options to consumers in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "RBRK": {
 "name": "Rubrik Inc. Class A",
 "raw": "Rubrik, Inc. provides data security solutions to individuals and businesses worldwide. The company offers enterprise data protection, unstructured data protection, cloud data protection, SaaS data protection solutions, and identity provider services protection; data threat analytics; data security posture; identity recovery and resilience services; and cyber recovery solutions. It also provides RUBY, an AI agent for cyber resilience designed to scale data security operations through automation; SENTRYAI, a proprietary AI deep learning-based platform for system health monitoring; and RUBRIK UNIVERSITY, which includes instructor-led training with hands-on labs, on-demand e-learning courses, and certification exams, as well as offers cloud services. It serves financial, retail, trade, transportation, energy, industrial, healthcare and life science, education, technology, media, communications, services, and public sectors. Rubrik, Inc. has strategic collaboration with MEDITECH to offer native cyber resilience to MEDITECH self-hosted cloud and on-premises solutions. Rubrik, Inc. was formerly known as Scaledata, Inc. and changed its name to Rubrik, Inc. in October 2014. The company was incorporated in 2013 and is based in Palo Alto, California.",
 "ko": "Provides data security solutions to individuals and businesses worldwide",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "RELY": {
 "name": "Remitly Global Inc.",
@@ -4750,7 +4750,7 @@
 "raw": "SBA Communications Corporation is a leading independent owner and operator of wireless communications infrastructure including towers, buildings, rooftops, distributed antenna systems (DAS) and small cells. With a portfolio of more than 45,000 communications sites throughout the Americas and in Africa. SBA Communications Corporation was established in 1989 and was incorporated in Florida.",
 "ko": "Is a leading independent owner and operator of wireless communications infrastructure including towers, buildings, rooftops, distributed antenna systems (DAS)…",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "SBRA": {
 "name": "Sabra Health Care REIT Inc.",
@@ -4778,14 +4778,14 @@
 "raw": "Talen Energy Corporation, an independent power producer and infrastructure company, produces and sells electricity, capacity, and ancillary services into wholesale power markets in the United States. The company's plants generate power using a variety of fuels, such as nuclear, fossil, oil, natural gas, and coal power plants. It owns and operates approximately 13.1 GW of power infrastructure. Talen Energy Corporation was incorporated in 2014 and is headquartered in Houston, Texas.",
 "ko": "Produces and sells electricity, capacity, and ancillary services into wholesale power markets in the United States",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "TRGP": {
 "name": "Targa Resources Inc.",
 "raw": "Targa Resources Corp., together with its subsidiaries, owns, operates, acquires, and develops a portfolio of complementary domestic infrastructure assets in North America. It operates in two segments, Gathering and Processing, and Logistics and Transportation. The company is involved in gathering, compressing, treating, processing, transporting, and selling natural gas; storing, fractionating, treating, transporting, and selling natural gas liquids (NGL) and NGL products, including services to liquefied petroleum gas exporters; and gathering, storing, terminaling, purchasing, and selling crude oil. It is involved in the purchase and resale of NGL products; and sale of propane, as well as provision of related logistics services to multi-state retailers, independent retailers, and other end-users. In addition, the company offers NGL balancing services; and transportation services to refineries and petrochemical companies in the Gulf Coast area, as well as purchases, markets, and resells natural gas. The company also leased and owned railcars, tractors, vacuum trucks and pressurized NGL barges. Targa Resources Corp. was incorporated in 2005 and is headquartered in Houston, Texas.",
 "ko": "Owns, operates, acquires, and develops a portfolio of complementary domestic infrastructure assets in North America",
 "fallback": true,
-"at": "2026-12-30T09:20:46+00:00"
+"at": "2026-12-31T02:01:17+00:00"
 },
 "WBI": {
 "name": "WaterBridge Infrastructure LLC Class A Shares Representing Limited Liability Company Interests",
@@ -4849,5 +4849,89 @@
 "ko": "Develops advanced modular, lead-cooled fast reactors and mixed oxide nuclear fuel from reprocessed nuclear materials",
 "fallback": true,
 "at": "2026-12-30T02:21:04+00:00"
+},
+"BEP": {
+"name": "Brookfield Renewable Partners L.P. Limited Partnership Units",
+"raw": "Brookfield Renewable Partners Inc. owns a portfolio of renewable power generating facilities in the North America, Colombia, and Brazil. The company generates electricity through hydroelectric, wind, solar, distributed generation, and pumped storage; and offers sustainable solutions, such as renewable natural gas, carbon capture and storage, recycling, cogeneration, biomass, nuclear services, eFuels, and power transformation. It operates as the general partner of Brookfield Renewable Partners L.P. Brookfield Renewable Partners Inc. was founded in 1999 and is based in Toronto, Canada.",
+"ko": "Owns a portfolio of renewable power generating facilities in the North America, Colombia, and Brazil",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"CMBT": {
+"name": "CMB.TECH NV Ordinary Shares",
+"raw": "Cmb.Tech NV engages in marine transportation business in Belgium. It operates through three divisions: Marine, H2 Infra, and H2 Industry. The Marine division designs, builds, owns, and operates various low and zero carbon ships and vessels, such as crew transfer vessels, ferries, commissioning service operations vessels, tugboats, ammonia-powered large bulk carriers, container ships, and chemical and crude oil tankers. The H2 Infra division develops and secures green molecule supplies; and produces and distributes green hydrogen and ammonia. The H2 Industry division provides scalable dual-fuel industrial applications. The company was formerly known as Euronav NV and changed its name to Cmb.Tech NV in October 2024. Cmb.Tech NV was founded in 1989 and is headquartered in Antwerp, Belgium. Cmb.Tech NV is a subsidiary of CMB NV.",
+"ko": "Engages in marine transportation business in Belgium",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"DRS": {
+"name": "Leonardo DRS Inc.",
+"raw": "Leonardo DRS, Inc., together with its subsidiaries, provides defense electronic products and systems, and military support services worldwide. It operates through Advanced Sensing and Computing and Integrated Mission Systems segments. The Advanced Sensing and Computing segment designs, develops, and manufacture sensing and network computing technology that enables real-time situational awareness required for enhanced operational decision making and execution; and offers sensing capabilities span applications, such as missions requiring advanced detection, precision targeting and surveillance sensing, long range electro-optic/infrared, signals intelligence, and other intelligence systems including electronic warfare, ground vehicle sensing, active electronically scanned array tactical radars, dismounted soldier, and space sensing. This segment also provides network computing, which are utilized across a range of mission applications, such as platform computing on ground and shipboard for advanced battle management, combat systems, radar, command and control, tactical networks, tactical computing, and communications. The Integrated Mission Systems segment offers electrical propulsion systems, which includes power conversion, control, distribution, and propulsion systems, as well as power dense permanent magnet motors, energy storage systems, associated rugged and compact power conversion, electrical actuation systems, as well as advanced thermal management technologies, motor controllers, and instrumentation and control equipment. Leonardo DRS, Inc. was incorporated in 1968 and is based in Arlington, Virginia. Leonardo DRS, Inc. operates as a subsidiary of Leonardo US Holding, LLC.",
+"ko": "Provides defense electronic products and systems, and military support services worldwide",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"EXTR": {
+"name": "Extreme Networks Inc.",
+"raw": "Extreme Networks, Inc., together with its subsidiaries, develops, markets, and sells network infrastructure equipment and related software in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. It offers ExtremeCloud IQ, a machine learning/AI powered, wired and wireless cloud network management solution that offers visibility and control over users, devices, and applications; ExtremeCloud IQ-Site Engine which extends cloud management to non-cloud native and multi-vendor devices; ExtremeCloud IQ Essentials provides wireless intrusion prevention system, location services, and guest management services; and ExtremeCloud SD-WAN, a software-defined wide area networks solution offered as an all-inclusive subscription, which includes hardware, the cloud-based SD-WAN service, support and maintenance, and customer success support. The company also provides indoor and outdoor Wi-Fi 7 and prior generation Aps; WIPS solutions; switch products; Cloud Native Platforms and Applications for Service Providers; and ExtremeCloud Universal ZTNA. In addition, the company offers customer and support services, such as support services for end-users, resellers, and distributors; and premier, professional, and education services. It sells its products through original equipment manufacturers, strategic relationships, distributors, resellers, and field sales. The company serves mid-market and enterprise customers, and services providers. Extreme Networks, Inc., was incorporated in 1996 and is headquartered in Morrisville, North Carolina.",
+"ko": "Develops, markets, and sells network infrastructure equipment and related software in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"HCSG": {
+"name": "Healthcare Services Group Inc.",
+"raw": "Healthcare Services Group, Inc. provides management, administrative, and operating services to the housekeeping, laundry, linen, facility maintenance, and dietary service departments of nursing homes, retirement complexes, rehabilitation centers, and hospitals in the United States. The company operates in two segments, Environmental Services and Dietary. Its Environmental Services segment engages in cleaning, disinfecting, and sanitizing of resident rooms and common areas of the customers' facilities, as well as the laundering and processing of the bed linens, uniforms, resident personal clothing, and other assorted linen items utilized at the customers' facilities. The Dietary segment is involved in the management of the customers' dietary departments, which focus on food purchasing, meal preparation, and professional dietitian services, such as the development of menus that meet the dietary needs of residents; and the provision of on-site management and clinical consulting services. It also offers provides hospitality and support services. The company serves long-term and post-acute care facilities, hospitals, and the healthcare industry through referrals and solicitation of target facilities. Healthcare Services Group, Inc. was incorporated in 1976 and is headquartered in Bensalem, Pennsylvania.",
+"ko": "Provides management, administrative, and operating services to the housekeeping, laundry, linen, facility maintenance, and dietary service departments of nurs…",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"HLIT": {
+"name": "Harmonic Inc.",
+"raw": "Harmonic Inc., together with its subsidiaries, provides broadband access solutions worldwide. The company provides software-based broadband access solution, including cOS software-based broadband access solutions to broadband operators, an end-to-end solution consisting of virtualized cloud-native software; hardware products include Oyster, Ripple and SeaStar DAA nodes; Reef and Wave PHY shelf products; pebble remote PHY Devices; and fin, pearl and pier OLT modules and devices; and cOS software-based broadband access solutions to broadband operators; and cOS central cloud services, a subscription service for cOS customers. It also provides technical support and professional services, such as maintenance and support, consulting, implementation, integration services, program management, technical design and planning, building and site preparation, integration and equipment installation, end-to-end system testing, and training, as well as SaaS-related support and deployment. It sells its products through its direct sales force, as well as through independent resellers and systems integrators. It also serves cable and telco operators. The company was incorporated in 1988 and is headquartered in San Jose, California.",
+"ko": "Provides broadband access solutions worldwide",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"LADR": {
+"name": "Ladder Capital Corp Class A",
+"raw": "Ladder Capital Corp operates as an internally-managed real estate investment trust in the United States. It operates through three segments: Loans, Securities, and Real Estate. The Loans segment originates and acquires balance sheet loans that provide interim financing to borrowers seeking short-term capital for the acquisition or transition of commercial real estate; originates conduit loans, which are first mortgage loans on commercial real estate properties for sale in commercial mortgage-backed securities securitizations; and invests in note purchase financings, subordinated debt, mezzanine debt, and other structured finance products related to commercial real estate. Its Securities segment invests in CMBS, U.S. Agency securities, corporate bonds, equity securities, and U.S. Treasury securities that are not classified as cash and cash equivalents. The Real Estate segment engages in net leased properties, other diversified real estate, and investments in unconsolidated ventures. The company qualifies as a real estate investment trust for federal income tax purposes. It generally would not be subject to federal corporate income taxes if it distributes at least 90% of its taxable income to its stockholders. Ladder Capital Corp was founded in 2008 and is headquartered in New York, New York.",
+"ko": "Operates as an internally-managed real estate investment trust in the United States",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"NMM": {
+"name": "Navios Maritime Partners LP Common Units Representing Limited Partner Interests",
+"raw": "Navios Maritime Partners L.P. owns and operates dry cargo and tanker vessels in Asia, Europe, North America, and Australia. The company offers seaborne transportation services for a range of liquid and dry cargo commodities, such as crude oil, refined petroleum, chemicals, iron ore, coal, grain, fertilizer, and containers. It charters its vessels under short, medium, and longer-term time charters. As of March 5, 2026, the company's fleet consisted of 66 dry bulk vessels, 51 containerships, and 53 tanker vessels. Navios Maritime Partners L.P. was founded in 2007 and is based in Piraeus, Greece.",
+"ko": "Owns and operates dry cargo and tanker vessels in Asia, Europe, North America, and Australia",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"OSPN": {
+"name": "OneSpan Inc.",
+"raw": "OneSpan Inc., together with its subsidiaries, provides digital solutions for security, authentication, identity, electronic signature, and digital workflow products in the Americas, Europe, the Middle East, Africa, and the Asia Pacific regions. It operates through Cybersecurity and Digital Agreements segments. The company offers Cloud Authentication, a cloud-based multifactor authentication solution; Mobile Security Suite, a software development kit that protects mobile transactions; Mobile Application Shielding that protects mobile applications from attacks by malware allowing secure usage of mobile applications even in hostile environments; and authentication servers that securely authenticate users and transactions. The company also provides Authentication Suite, a solution to protect organizations from cyber threats; Digipass Authenticator; and Digipass S3 Authentication software, an authentication platform designed to enable passwordless and phishing-resistant authentication across web and mobile applications. It also provides OneSpan Sign, a range of e-signature requirements for occasional agreement; OneSpan Notary, an online notary solution developed for organizations with in-house notaries; OneSpan Sign Identity Verification that enables banks and financial institutions identity verification services; Onespan Sign Authentication, a configurable authentication option to verify senders and signers by adding layers of security to e-signature transactions; and OneSpan Integration Platform, a platform that enables organizations to integrate e-signatures. It sells its solutions through its direct sales force, distributors, resellers, systems integrators, and original equipment manufacturers. The company was formerly known as VASCO Data Security International, Inc. and changed its name to OneSpan Inc. in August 1997. OneSpan Inc. was founded in 1991 and is headquartered in Boston, Massachusetts.",
+"ko": "Provides digital solutions for security, authentication, identity, electronic signature, and digital workflow products in the Americas, Europe, the Middle Eas…",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"SPH": {
+"name": "Suburban Propane Partners L.P.",
+"raw": "Suburban Propane Partners, L.P., through its subsidiaries, engages in the retail marketing and distribution of propane, renewable propane, renewable natural gas, fuel oil, and refined fuels in the United States. It operates through three segments: Propane; Renewable Natural Gas; and All Other. The company is involved in the retail distribution of propane for space heating, water heating, cooking, and clothes drying for use as a motor fuel in internal combustion engines to power over-the-road vehicles, forklifts, and stationary engines, as well as to fire furnaces as a cutting gas to the industrial customers; and for tobacco curing, crop drying, poultry brooding, and weed control in the agricultural markets. It also engages in the wholesale distribution of propane to industrial end users. In addition, it engages in the retail distribution of fuel oil, diesel, kerosene, and gasoline to residential and commercial customers for use in as a source of heat in homes and buildings. Further, it markets natural gas and electricity to residential and commercial customers in the deregulated energy markets. Additionally, it sells, installs, and services a range of home comfort equipment, including whole-house heating products, air cleaners, humidifiers, and space heaters. The company serves residential, commercial, industrial, and agricultural customers. Suburban Propane Partners, L.P. was founded in 1945 and is based in Whippany, New Jersey.",
+"ko": "Engages in the retail marketing and distribution of propane, renewable propane, renewable natural gas, fuel oil, and refined fuels in the United States",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"UTI": {
+"name": "Universal Technical Institute Inc",
+"raw": "Universal Technical Institute, Inc. provides transportation, skilled trades, energy, and healthcare education programs in the United States. It operates in two segments, UTI and Concorde. The company offers certificate, diploma, or degree programs. It also provides manufacturer specific advanced training programs, including student paid electives at its campuses; and manufacturer or dealer sponsored training at various campuses and dedicated training centers. The company serves students, partners, and communities by providing education and support services. Universal Technical Institute, Inc. was founded in 1965 and is based in Phoenix, Arizona.",
+"ko": "Provides transportation, skilled trades, energy, and healthcare education programs in the United States",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
+},
+"YOU": {
+"name": "Clear Secure Inc. Class A",
+"raw": "Clear Secure, Inc. operates a secure identity platform under the CLEAR brand name primarily in the United States. It provides secure identity platform, a multi-layered infrastructure consisting of front-end, including enrollment, verification, and linking, as well as back-end. The company also offers CLEAR Plus, a consumer aviation subscription service, which enables access to predictable entry lanes in airport security checkpoints, as well as access to broader network; and CLEAR mobile app, which is used to enroll new members and improve the experience for existing members. In addition, it provides RESERVE powered by CLEAR to reservation spot for airport locations; Home to Gate, a feature to help travelers plan and time their trip to the airport; CLEAR1, a B2B offering that extends secure identity platform to partners to create friction-free experiences for their customers; CLEAR ID, a free and mobile digital ID that allow any traveler to verify their identity; CLEAR Concierge which enhances the CLEAR value proposition for high-frequency and premium travelers, as well as travelers requiring additional assistance, such as families and senior citizens; CLEAR Perks, a suite of added benefits that help CLEAR members get an even more seamless experience; TSA PreCheck Enrollment Provided by CLEAR, as well as online renewal services; Sora ID, a one-click know your customer that enables adding know your customer services to platform offerings; and a virtual queuing technology. The company has a strategic collaboration with Samsung Electronics America, Inc. for the development of Samsung ID with CLEAR, a digital ID solution that allows users to add a US passport to Samsung Wallet and verify their identity. The company was founded in 2010 and is headquartered in New York, New York. Clear Secure, Inc. is a subsidiary of Alclear Investments, Llc.",
+"ko": "Operates a secure identity platform under the CLEAR brand name primarily in the United States",
+"fallback": true,
+"at": "2026-12-31T02:01:17+00:00"
 }
 }

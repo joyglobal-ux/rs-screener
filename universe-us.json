@@ -28520,6 +28520,18 @@
     "capAsOf": "2026-12-16"
   },
   {
+    "ticker": "OSPN",
+    "nasdaqSymbol": "OSPN",
+    "name": "OneSpan Inc.",
+    "sector": "Technology",
+    "industry": "Computer Software: Prepackaged Software",
+    "marketCap": 1071424704.0,
+    "country": "United States",
+    "ipoYear": "",
+    "capAsOf": "2026-12-30",
+    "source": "yahoo"
+  },
+  {
     "ticker": "CRON",
     "nasdaqSymbol": "CRON",
     "name": "Cronos Group Inc. Common Share",
